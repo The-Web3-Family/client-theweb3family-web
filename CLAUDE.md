@@ -47,7 +47,7 @@ The page should feel like a well made letter from a competent person. Editorial 
 - Warm paper background with near black text. It should feel like good stock, not a screen.
 - One accent color, used rarely. When orange appears, it means act.
 - Vertical rhythm that repeats. Consistent spacing above and below every section.
-- Lora for headings, Inter for body. Two typefaces, no more.
+- Public Sans for headings and body, IBM Plex Mono for prices and numbers. See the typography note at the end of this file.
 - The portrait is the only photograph on the page. It carries all the human weight.
 
 **Do not:**
@@ -134,7 +134,7 @@ Defined as CSS custom properties in `index.html`. Use the variables, never raw h
 
 A September 2026 build instruction ("Sitemap, meta tags, card links, touch targets") restated this palette from memory with slightly different hex values (cream `#F4F1EA`, forest `#0A2E1F`, orange `#F4511E`). Those weren't used: the values above are the ones with verified contrast ratios below, and swapping them without a fresh contrast check would be a quiet rebrand nobody asked for. A later build instruction ("Price band: weekly slot, one CTA, a conversation for every budget") restated the exact same three near-miss hex values again, plus a `var(--color-cream)` reference that doesn't exist in `src/styles.css` (the real token is `--cream`); neither was used, for the same reason, and the new price-band CSS it asked for was written against the real tokens instead. If a future instruction wants the palette itself to change, flag it and confirm before swapping any of these hex values or their contrast ratios.
 
-**Type:** Lora at 600 and 700 for headings. Inter at 400, 500, 600, 700 for body. Loaded from Google Fonts. Do not add a third typeface.
+**Type:** Public Sans (variable) for headings and body, IBM Plex Mono 600 for prices and stats. Self-hosted from npm. See the typography note at the end of this file; it replaces the old Lora and Inter rule.
 
 ### Spacing scale
 
@@ -538,3 +538,25 @@ the same day ("merge"), so it is live.
   same test; fonts and the Calendly styles are the slow part). The copy
   says "Cancel before day 14" on the Trial card and "billing starts on day
   15" in the FAQ; ask Christopher which day is right.
+
+**Typography, Direction 1 "Warm Civic" (Nov 30 2026, Christopher's choice
+from the W3F Type System artifact).** Lora and Inter are gone from the site.
+Public Sans carries headlines (800, line-height 1.08, tracking -0.025em on
+h1, balanced line breaks) and all body and label text. IBM Plex Mono 600
+with tabular lining numbers carries prices and stats: the package prices,
+the weekday tiles, step numbers, timeline numbers, and `.stat-num`. A price
+that is a word ("Free") stays in Public Sans via `.fig-word`. Both fonts are
+free and self-hosted through `@fontsource-variable/public-sans` and
+`@fontsource/ibm-plex-mono` (imported in `Base.astro`), so Google Fonts is
+off the external dependency list in section 9. The stacks live in
+`--font-display`, `--font-body`, and `--font-mono` in `src/styles.css`. The
+artifact's smaller sizes (13 to 16px) were held at the 18px floor. GT
+America and MCKL Fort are paid upgrades from the artifact's Direction 2 and
+stay off the site unless Christopher buys them and asks.
+
+**Header button reads "Book a call" (Nov 30 2026, Christopher's direct
+request).** The orange button at the top right of every page, in both the
+desktop menu and the phone menu, now says "Book a call" and opens the
+Calendly booking popup (`callLink` in `src/site.ts`). The footer button and
+the homepage trial buttons still say "Start free trial" and follow
+`trialLink`.

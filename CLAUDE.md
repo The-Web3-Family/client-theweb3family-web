@@ -560,3 +560,19 @@ desktop menu and the phone menu, now says "Book a call" and opens the
 Calendly booking popup (`callLink` in `src/site.ts`). The footer button and
 the homepage trial buttons still say "Start free trial" and follow
 `trialLink`.
+
+**Privacy bar removed (Nov 30 2026, Christopher's direct request: "I hate
+that privacy bar, can we remove it?").** The Accept/Decline bar, its script,
+its CSS, and the footer's "Privacy choices" link are gone from every page.
+This replaces the Nov 19 consent-banner setup above. PostHog now runs in
+`cookieless_mode: 'always'` with `disable_session_recording: true`: it counts
+every visit anonymously, sets zero cookies, and records zero sessions, so
+every visitor shows up in the count. Microsoft Clarity stays the one session
+recording tool. The `w3f_consent` localStorage key is retired. The reasoning
+given to Christopher (general guidance, with a lawyer as the final word): the
+CCPA's size thresholds leave a one-person studio outside it, EU cookie rules
+matter little for an LA audience, and the one real exposure, California
+lawsuits over session recordings, sits with recording tools, which is why
+PostHog's recordings went off with the bar. The Privacy page's PostHog
+paragraph was rewritten to match. Bringing a bar back, or putting Clarity
+and Google Analytics behind one, needs its own explicit request.

@@ -1,6 +1,9 @@
 ---
+import '@fontsource-variable/public-sans/wght.css';
+import '@fontsource-variable/public-sans/wght-italic.css';
+import '@fontsource/ibm-plex-mono/600.css';
 import '../styles.css';
-import { trialLink } from '../site';
+import { trialLink, callLink } from '../site';
 
 interface Props {
   title: string;
@@ -78,9 +81,6 @@ const person = `{
 <link rel="icon" type="image/png" sizes="32x32" href="/brand/favicon/W3F_logo_favicon_32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/brand/favicon/W3F_logo_favicon_180.png">
 <meta name="theme-color" content="#003223">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
 <script is:inline src="https://assets.calendly.com/assets/external/widget.js" async></script>
 <script is:inline type="text/javascript">
@@ -128,7 +128,7 @@ const person = `{
       <a href="/about/">About</a>
       <a href="/articles/">Articles</a>
       <a href="/contact/">Contact</a>
-      <a class="nav-cta" {...trialLink}>Start free trial</a>
+      <a class="nav-cta" {...callLink}>Book a call</a>
     </nav>
     <details class="nav-menu">
       <summary class="nav-toggle" aria-label="Menu">
@@ -139,7 +139,7 @@ const person = `{
         <a href="/about/">About</a>
         <a href="/articles/">Articles</a>
         <a href="/contact/">Contact</a>
-        <a class="nav-cta" {...trialLink}>Start free trial</a>
+        <a class="nav-cta" {...callLink}>Book a call</a>
       </nav>
     </details>
   </div>

@@ -10,30 +10,33 @@ const clientQuote = { text: '', name: '', role: '', org: '', googleReviewsUrl: '
 const clients = [
   {
     slug: 'love-aid-foundation',
-    key: 'love-aid',
     name: 'Love Aid Foundation',
-    summary: 'A nonprofit driving impact through music and charity',
+    tag: 'Website · Crisis resources · Donations',
+    desc: 'Driving impact through music and charity, with crisis help one tap away.',
     site: 'loveaid.foundation',
-    result: '',
-    person: '',
+    shot: 'loveaid',
+    alt: 'Love Aid Foundation homepage',
+    center: false,
   },
   {
     slug: 'ask-g-pop',
-    key: 'ask-g-pop',
     name: 'Ask G-Pop',
-    summary: "A nonprofit investing into America's future",
+    tag: 'Website · Mentoring app · Video',
+    desc: "Investing in America's future through mentorship for kids.",
     site: 'askgpop.online',
-    result: '',
-    person: '',
+    shot: 'askgpop',
+    alt: 'Ask G-Pop homepage',
+    center: false,
   },
   {
     slug: 'rap-frogs',
-    key: 'rap-frogs',
     name: 'Rap Frogs',
-    summary: 'An upcoming nonprofit spreading awareness to the youth about drugs and crime',
+    tag: 'Website · Book launch · Music video',
+    desc: 'An upcoming nonprofit teaching kids about drugs and crime through hip-hop.',
     site: 'rapfrogs.online',
-    result: '',
-    person: '',
+    shot: 'rapfrogs',
+    alt: 'The Rap Frogs Yo! homepage',
+    center: true,
   },
 ];
 
@@ -168,20 +171,25 @@ const weekdays = ['M', 'T', 'W', 'T'];
   </div>
 </section>
 
-<section class="band">
+<section class="band work" aria-labelledby="work-heading">
   <div class="wrap">
-    <h2>Nonprofits we've worked with</h2>
-    <div class="cards">
+    <h2 id="work-heading">Nonprofits we've <span class="work-u">worked with</span></h2>
+    <p class="work-sub">Real sites, built and kept fresh one Friday at a time.</p>
+    <div class="work-grid">
       {clients.map((client) => (
-        <div class={`card card--${client.key}`}>
-          <span class="card-watermark" aria-hidden="true"></span>
-          <span class="eyebrow-person"><span class="org-name">{client.name}</span></span>
-          {client.result && <p class="card-result">{client.result}</p>}
-          <h3>{client.summary}</h3>
-          {client.person && <p class="card-meta">{client.person}</p>}
-          <a class="card-btn card-btn--link" href={`/case-studies/${client.slug}/`} aria-label={`See the full story of the ${client.name} build`}>See the full story <span aria-hidden="true">&rarr;</span></a>
-          <div class="card-site"><a href={`https://${client.site}`} target="_blank" rel="noopener">{client.site}</a><span class="link-out-icon" aria-hidden="true">&#8599;</span></div>
-        </div>
+        <article class="work-card">
+          <a class={`work-shot${client.center ? ' work-shot--center' : ''}`} href={`/case-studies/${client.slug}/`} tabindex="-1" aria-hidden="true">
+            <span class="work-bar"><i></i><i></i><i></i><span>{client.site}</span></span>
+            <img src={`/clients/${client.shot}.jpg`} srcset={`/clients/${client.shot}-800.jpg 800w, /clients/${client.shot}.jpg 1568w`} sizes="(min-width:900px) 330px, 100vw" alt={client.alt} loading="lazy" width="1568" height="980">
+          </a>
+          <p class="work-tag">{client.tag}</p>
+          <h3 class="work-name">{client.name}</h3>
+          <p class="work-desc">{client.desc}</p>
+          <div class="work-links">
+            <a class="work-more" href={`/case-studies/${client.slug}/`} aria-label={`See the full story of the ${client.name} build`}>See the full story <span aria-hidden="true">&rarr;</span></a>
+            <a class="work-ext" href={`https://${client.site}`} target="_blank" rel="noopener">{client.site} <span aria-hidden="true">&#8599;</span></a>
+          </div>
+        </article>
       ))}
     </div>
   </div>

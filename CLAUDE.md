@@ -576,3 +576,21 @@ lawsuits over session recordings, sits with recording tools, which is why
 PostHog's recordings went off with the bar. The Privacy page's PostHog
 paragraph was rewritten to match. Bringing a bar back, or putting Clarity
 and Google Analytics behind one, needs its own explicit request.
+
+**Client work section redesign (Dec 1 2026, Christopher's brief in the
+"Client Work Section" artifact).** The homepage "Nonprofits we've worked
+with" band now shows each client as a screenshot card: a small browser frame
+holding a real screenshot of the client's live homepage
+(`public/clients/loveaid.jpg`, `askgpop.jpg`, `rapfrogs.jpg`, plus `-800`
+versions for phones, all from the screenshots Christopher supplied), a green
+tag line, the client name, a one-line description, "See the full story"
+(to the real `/case-studies/` page), and the client's own site. The heading
+carries an orange underline under "worked with" in place of the usual short
+orange bar, with the line "Real sites, built and kept fresh one Friday at a
+time." All copy is Christopher's, word for word. Classes are `.work-*` in
+`src/styles.css`; on desktop the three cards line up row by row through CSS
+subgrid. Text in the design that was set at 11.5 to 16.5px runs at 18px here,
+per the font-size rule. The old homepage card fields (`result`, `person`) and
+their CSS (`.card-result`, `.card-meta`, `.card-btn--link`) are gone; the
+`/case-studies/` index keeps its own cards, watermarks and orange top borders
+included, untouched.

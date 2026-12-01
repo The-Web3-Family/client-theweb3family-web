@@ -4,7 +4,11 @@
   "outputDirectory": "dist",
   "redirects": [
     { "source": "/proof", "destination": "/case-studies/", "permanent": true },
-    { "source": "/proof/", "destination": "/case-studies/", "permanent": true }
+    { "source": "/proof/", "destination": "/case-studies/", "permanent": true },
+    { "source": "/articles/nonprofit-website-cost-2026", "destination": "/articles/nonprofit-website-cost/", "permanent": true },
+    { "source": "/articles/nonprofit-website-cost-2026/", "destination": "/articles/nonprofit-website-cost/", "permanent": true },
+    { "source": "/articles/how-much-should-a-small-nonprofit-spend-on-a-website", "destination": "/articles/nonprofit-website-cost/", "permanent": true },
+    { "source": "/articles/how-much-should-a-small-nonprofit-spend-on-a-website/", "destination": "/articles/nonprofit-website-cost/", "permanent": true }
   ],
   "headers": [
     { "source": "/api/subscribe", "headers": [{ "key": "Cache-Control", "value": "no-store" }] }

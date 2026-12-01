@@ -51,7 +51,7 @@ const blogPosting = ld({
     name: 'The Web3 Family',
     logo: { '@type': 'ImageObject', url: 'https://theweb3family.com/brand/png/W3F_logo_icon_fullcolor_2x.png' },
   },
-  isPartOf: { '@type': 'Blog', name: 'The Friday Letter', url: 'https://theweb3family.com/articles/' },
+  isPartOf: { '@type': 'Blog', name: 'The Family Newsletter', url: 'https://theweb3family.com/articles/' },
   ...(keyword ? { keywords: keyword } : {}),
 });
 const breadcrumbs = ld({
@@ -108,13 +108,13 @@ const faqPage = faq && faq.length > 0 && ld({
       <p>Hi, I&rsquo;m Christopher. I run The Web3 Family, a creative studio for nonprofits in Inglewood, California. Every Friday I share what I learn building for founders like you.</p>
     </div>
 
-    <p class="article-letter">Want a new lesson every Friday? <a href="#newsletter-heading">Join The Friday Letter</a>, it&rsquo;s free.</p>
+    <p class="article-letter">Want a new lesson every Friday? <a href="#newsletter-heading">Join the Family Newsletter</a>, it&rsquo;s free.</p>
 
     <CallButton wrapClass="content-cta" />
 
     {more.length > 0 && (
       <>
-        <h2 class="crosslinks-heading">More from The Friday Letter</h2>
+        <h2 class="crosslinks-heading">More from the Family Newsletter</h2>
         <ul class="case-crosslinks">
           {more.map((other) => <li><a href={`/articles/${other.id}/`}>{other.data.title}</a></li>)}
         </ul>

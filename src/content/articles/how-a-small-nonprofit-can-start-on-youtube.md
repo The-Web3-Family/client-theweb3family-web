@@ -6,7 +6,7 @@ summary: I'm setting up YouTube channels for the nonprofits I work with, includi
 image: /images/articles/my-first-newsletter-truly.jpg
 imageAlt: 'A forest green card reading: The Friday Letter, My first newsletter, truly. A row of weekday tiles, Friday lit orange, and theweb3family.com.'
 ---
-*From The Friday Letter, my weekly email for nonprofit founders.*
+*From the Family Newsletter, my weekly email for nonprofit founders.*
 
 Had an amazing week here, and am slowly bringing everything to a home plate. I've noticed the power of having my emails connected to my Claude, and pacing myself every Friday to deliver to my clients, but also deliver to the general populace.
 
@@ -23,4 +23,4 @@ So along with branding and websites, I can say officially that we do social medi
 
 And one of the key things we're learning about social media is that 15-30 second videos are key, at least that's what I'm learning from the research.
 
-Either way, I'll keep everyone posted over time. If anyone needs any help, let me know. If you want a new letter every Friday, [join The Friday Letter here](#newsletter-heading).
+Either way, I'll keep everyone posted over time. If anyone needs any help, let me know. If you want a new letter every Friday, [join the Family Newsletter here](#newsletter-heading).

@@ -594,3 +594,33 @@ per the font-size rule. The old homepage card fields (`result`, `person`) and
 their CSS (`.card-result`, `.card-meta`, `.card-btn--link`) are gone; the
 `/case-studies/` index keeps its own cards, watermarks and orange top borders
 included, untouched.
+
+**Cost guide merge and the Family Newsletter (Dec 1 2026, Christopher's
+"Articles This Week" brief).** The two website-cost articles are one guide
+now: `src/content/articles/nonprofit-website-cost.md` at
+`/articles/nonprofit-website-cost/` (no year in the address; the year stays
+in the title). The Oct 17 Friday Letter piece about the old $500 and $3,000
+pricing is retired, along with its cover image. `vercel.json` sends four old
+addresses there permanently: `/articles/nonprofit-website-cost-2026` and
+`/articles/how-much-should-a-small-nonprofit-spend-on-a-website`, each with
+and without the trailing slash. The guide carries `updated: 2026-12-01`, its
+facts were re-verified by Christopher on Dec 1 2026, and only the lines his
+brief listed changed: the Family Package at $495 a month, a homepage link
+under that paragraph, Project Cost Estimator's typical costs and monthly
+running cost, the new HyperArts figures, TechSoup and Squarespace replacing
+The Nonprofit Guide, Stripe's 2.2% plus 30 cents rate, a donation fee table,
+three FAQ entries, and a six-item source list. The newsletter is now the
+Family Newsletter everywhere a reader sees it (the footer signup, the
+article page lines and Blog schema, the 404 card, and the two remaining
+newsletter articles). The two cover images still read "The Friday Letter"
+inside the art, and their alt text describes that art as it is.
+
+**Two drafts waiting on Christopher's words (Dec 1 2026).**
+`nonprofit-donation-page.md` (planned for Fri Dec 4) and
+`free-tools-for-nonprofits.md` (planned for Fri Dec 11) carry
+`draft: true`. Every "According to [source]" line, link, and source is his,
+word for word. Each "[Your words ...]" and "[Your sign-off]" spot sits in
+its own `.draft-slot` box, with any link that followed it moved to the next
+paragraph. When he sends his lines, put each one back into the "According
+to me" paragraph, rejoin the link, and remove `draft: true` only for the
+article he names.

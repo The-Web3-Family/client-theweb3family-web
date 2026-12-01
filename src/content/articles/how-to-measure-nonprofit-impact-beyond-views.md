@@ -6,7 +6,7 @@ summary: This week I set up Love Aid Foundation's first phone line, 903-LOVEAID.
 image: /images/articles/count-connections-not-views.jpg
 imageAlt: 'A forest green card reading: The Friday Letter, Count connections, not views. A row of weekday tiles, Friday lit orange, and theweb3family.com.'
 ---
-*From The Friday Letter, my weekly email for nonprofit founders.*
+*From the Family Newsletter, my weekly email for nonprofit founders.*
 
 This week we've gotten our first phone line up for one of our nonprofits, Love Aid Foundation: 903-LOVEAID.
 
@@ -18,4 +18,4 @@ Frankly... someone scrolling past your content is not something that shows that 
 
 When someone pushes past their monotony, and decides to take a step towards taking in more of your brand, and all that it produces, that's when you know you've truly hit the point of "impact."
 
-I would love to hear more about the impact you all made this week. Reply to The Friday Letter, or [join it here](#newsletter-heading) if you aren't on the list yet.
+I would love to hear more about the impact you all made this week. Reply to the Family Newsletter, or [join it here](#newsletter-heading) if you aren't on the list yet.

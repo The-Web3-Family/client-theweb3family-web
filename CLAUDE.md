@@ -560,3 +560,37 @@ desktop menu and the phone menu, now says "Book a call" and opens the
 Calendly booking popup (`callLink` in `src/site.ts`). The footer button and
 the homepage trial buttons still say "Start free trial" and follow
 `trialLink`.
+
+**Privacy bar removed (Nov 30 2026, Christopher's direct request: "I hate
+that privacy bar, can we remove it?").** The Accept/Decline bar, its script,
+its CSS, and the footer's "Privacy choices" link are gone from every page.
+This replaces the Nov 19 consent-banner setup above. PostHog now runs in
+`cookieless_mode: 'always'` with `disable_session_recording: true`: it counts
+every visit anonymously, sets zero cookies, and records zero sessions, so
+every visitor shows up in the count. Microsoft Clarity stays the one session
+recording tool. The `w3f_consent` localStorage key is retired. The reasoning
+given to Christopher (general guidance, with a lawyer as the final word): the
+CCPA's size thresholds leave a one-person studio outside it, EU cookie rules
+matter little for an LA audience, and the one real exposure, California
+lawsuits over session recordings, sits with recording tools, which is why
+PostHog's recordings went off with the bar. The Privacy page's PostHog
+paragraph was rewritten to match. Bringing a bar back, or putting Clarity
+and Google Analytics behind one, needs its own explicit request.
+
+**Client work section redesign (Dec 1 2026, Christopher's brief in the
+"Client Work Section" artifact).** The homepage "Nonprofits we've worked
+with" band now shows each client as a screenshot card: a small browser frame
+holding a real screenshot of the client's live homepage
+(`public/clients/loveaid.jpg`, `askgpop.jpg`, `rapfrogs.jpg`, plus `-800`
+versions for phones, all from the screenshots Christopher supplied), a green
+tag line, the client name, a one-line description, "See the full story"
+(to the real `/case-studies/` page), and the client's own site. The heading
+carries an orange underline under "worked with" in place of the usual short
+orange bar, with the line "Real sites, built and kept fresh one Friday at a
+time." All copy is Christopher's, word for word. Classes are `.work-*` in
+`src/styles.css`; on desktop the three cards line up row by row through CSS
+subgrid. Text in the design that was set at 11.5 to 16.5px runs at 18px here,
+per the font-size rule. The old homepage card fields (`result`, `person`) and
+their CSS (`.card-result`, `.card-meta`, `.card-btn--link`) are gone; the
+`/case-studies/` index keeps its own cards, watermarks and orange top borders
+included, untouched.

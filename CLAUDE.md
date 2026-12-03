@@ -624,3 +624,16 @@ its own `.draft-slot` box, with any link that followed it moved to the next
 paragraph. When he sends his lines, put each one back into the "According
 to me" paragraph, rejoin the link, and remove `draft: true` only for the
 article he names.
+
+**Content plan folder (Dec 2 2026, Christopher's direct request: "set up my
+December and toss it all in my GitHub repo for safe storage").** Monthly
+content plans live in `content-plan/`, one folder per month
+(`content-plan/2026-12/`): `calendar.md` (what publishes when), `fact-bank.md`
+(every verified fact with its source, by ID), `leave-out.md` (popular stats
+that stay off the site), `before-publishing.md` (holds and fixes), and
+`videos.md`. The folder sits outside `src/`, so Astro never builds it and
+none of it reaches the site. When writing an article from the plan, take
+facts only from that month's `fact-bank.md`, cite the source in the article,
+and keep everything in `leave-out.md` off the page. Christopher's own words
+rule still applies: the plan gives topics and facts, and his "According to
+me" lines still come from him.

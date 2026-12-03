@@ -289,7 +289,7 @@ Keep off this site: HIPAA, GLBA, PII, compliance, cybersecurity audits, CRM migr
 - Any promise that a grant will cover the cost, or that the service is free to the organization. No client has ever paid because of a grant. That model is untested.
 - Regulatory compliance capability claims of any kind.
 - Outcome metrics that have not been measured, such as hours saved or percentage increases in donations.
-- Any client name, organization, logo, or quote without that specific person and organization's written permission. Three clients (Love Aid Foundation, Howard Eley/Ask G-Pop, Anthony Taylor/Rap Frogs) have given that permission and are named on the site; nobody else associated with those organizations is automatically covered by it. A quote from someone whose okay hasn't been confirmed stays unpublished, even if the quote itself is real and on file. Love Aid Foundation's founder withdrew his own permission to be named (see section 8); his name must not reappear anywhere on the site without a fresh, explicit confirmation from him through Christopher.
+- Any client name, organization, logo, or quote without that specific person and organization's written permission. Four clients (Love Aid Foundation, Howard Eley/Ask G-Pop, Anthony Taylor/Rap Frogs, and School of Little Angels, confirmed by Christopher on Dec 3 2026) have given that permission and are named on the site; School of Little Angels has no case study page yet, so its one mention is its YouTube channel link in the donation page article; nobody else associated with those organizations is automatically covered by it. A quote from someone whose okay hasn't been confirmed stays unpublished, even if the quote itself is real and on file. Love Aid Foundation's founder withdrew his own permission to be named (see section 8); his name must not reappear anywhere on the site without a fresh, explicit confirmation from him through Christopher.
 - LLC status, DBA registration, certifications, UEI, or CAGE codes that are not yet actually granted. The LLC and DBA were still in formation as of August 2026. List nothing as pending that has no application on file.
 - Anything about cryptocurrency, tokens, or blockchain other than the FAQ's explicit denial.
 
@@ -657,8 +657,8 @@ the Zeffy answer itself links to the donation page article, so the separate
 "Read ..." line that used to follow that box was dropped to avoid the same
 link twice. His answers are saved word for word in `content-plan/answers.md`.
 School of Little Angels is linked in the donation article's YouTube answer on
-his direct request, while he confirms the school's okay; add it to section
-12's named-client list once he does.
+his direct request. He confirmed on Dec 3 2026 that the school is cleared to
+be named, and section 12's list now includes it.
 
 **The site speaks as "we" (Dec 2 2026, Christopher's direct request: "we for
 everything, since it's not me anymore").** Section 4's default is now first

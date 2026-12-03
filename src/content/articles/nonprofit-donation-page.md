@@ -1,7 +1,7 @@
 ---
 title: How Do I Set Up a Nonprofit Donation Page That Keeps More of Every Gift?
 date: 2026-12-04T12:00:00Z
-description: "What the 2026 research says about donation pages, phone giving, and fees, and what I set up for the small nonprofits I work with in Los Angeles."
+description: "What the 2026 research says about donation pages, phone giving, and fees, and what we set up for the small nonprofits we work with in Los Angeles."
 keyword: nonprofit donation page
 ---
 *By Christopher Clarke, founder of The Web3 Family, 20 years building websites · Inglewood, Los Angeles · Updated December 2026*
@@ -24,7 +24,7 @@ keyword: nonprofit donation page
 
 <span class="from-w3f"><img src="/brand/svg/W3F_logo_icon_fullcolor.svg" alt="" width="28" height="28">From The Web3 Family:</span> We set up clients on Zeffy because it's the best free tool for accepting donations. Though we dislike the tipping model, we get it.
 
-See the full fee table in my guide, <a href="/articles/nonprofit-website-cost/">How Much Does a Nonprofit Website Cost in 2026?</a>
+See the full fee table in our guide, <a href="/articles/nonprofit-website-cost/">How Much Does a Nonprofit Website Cost in 2026?</a>
 
 ## Can YouTube send people to my donation page?
 

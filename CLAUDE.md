@@ -680,3 +680,14 @@ its sign-off ("I'd love to hear about your mission... call or text me"),
 which sits outside the "From The Web3 Family" paragraphs; and the dated
 newsletter letters (YouTube, Oct 9; Impact, Oct 23) and the Dec dates news
 article. Each of those waits on his call.
+
+**Booking and trial clicks are tagged for PostHog (Dec 3 2026, Christopher's
+direct request).** Every "Book a call" link carries
+`data-ph-capture-attribute-cta="book_call"` and every "Start free trial" link
+carries `data-ph-capture-attribute-cta="start_trial"`. PostHog's autocapture
+reads these as a `cta` property on each click, so a click on either button
+counts as real interest, the clearest sign of a real visitor. They come from
+`callLink` and `trialLink` in `src/site.ts`, plus the three hand-written
+booking links in `CallButton.astro`, `about.astro` and `contact.astro`. They
+are plain HTML attributes and add no script. Any new booking or trial button
+gets the same attribute.

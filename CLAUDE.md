@@ -637,3 +637,25 @@ facts only from that month's `fact-bank.md`, cite the source in the article,
 and keep everything in `leave-out.md` off the page. Christopher's own words
 rule still applies: the plan gives topics and facts, and his "According to
 me" lines still come from him.
+
+**"From The Web3 Family" label and the two drafts filled in (Dec 2 2026,
+Christopher's "Article Answers" brief).** Every "According to me:" label in
+the articles now reads **From The Web3 Family:** with the small W3F icon
+(`public/brand/svg/W3F_logo_icon_fullcolor.svg`, 28px, `alt=""` since the
+words name the brand) right before it, so his take reads as the brand's and
+the logo is recognized. One shared class, `.from-w3f` in `src/styles.css`,
+keeps the icon and words on one line at 18px, bold, forest. It applies in
+`nonprofit-website-cost.md` (label only), `nonprofit-donation-page.md`, and
+`free-tools-for-nonprofits.md`. The "According to [source]" labels stay as
+they are. Both drafts now carry his own answers, written in "we" on his
+request, and end with the sign-off "Try us out." plus the free-trial link and
+phone line. `nonprofit-donation-page.md` is published (dated Dec 4 2026).
+`free-tools-for-nonprofits.md` keeps `draft: true` until the Zeffy, Stripe,
+Canva, and YouTube Nonprofit Program facts are re-checked on each vendor's own
+page (`content-plan/2026-12/before-publishing.md`). In the free tools draft,
+the Zeffy answer itself links to the donation page article, so the separate
+"Read ..." line that used to follow that box was dropped to avoid the same
+link twice. His answers are saved word for word in `content-plan/answers.md`.
+School of Little Angels is linked in the donation article's YouTube answer on
+his direct request, while he confirms the school's okay; add it to section
+12's named-client list once he does.

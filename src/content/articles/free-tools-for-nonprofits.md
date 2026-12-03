@@ -1,7 +1,7 @@
 ---
 title: What Free Tools Can a Small Nonprofit Get in 2026?
 date: 2026-12-11T12:00:00Z
-description: "Google, Canva, YouTube, and website builders all give verified nonprofits free or discounted tools. Here is what each one offers and how I use them with my clients."
+description: "Google, Canva, YouTube, and website builders all give verified nonprofits free or discounted tools. Here is what each one offers and how we use them with our clients."
 keyword: free tools for nonprofits
 draft: true
 ---

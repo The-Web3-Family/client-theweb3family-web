@@ -38,7 +38,7 @@ but you know my take.")
 **Channels we've set up.** We've set up a few: Love Aid Foundation
 (youtube.com/@loveaid2027), Ask G-Pop (youtube.com/@askgpop), and School of
 Little Angels (youtube.com/@school_of_little_angels_la). School of Little
-Angels is waiting on the school's okay to be named; see CLAUDE.md section 12.
+Angels is cleared to be named (confirmed Dec 3, 2026).
 
 **YouTube Nonprofit Program.** We believe the YouTube Nonprofit Program is
 great. As of date we haven't used it yet, but we do have partners who have and

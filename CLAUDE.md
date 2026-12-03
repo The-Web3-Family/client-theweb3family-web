@@ -82,7 +82,7 @@ The plain spoken voice is the positioning. Do not punch it up, polish it, or mak
 - Short sentences. Plain words. One idea per sentence.
 - Specifics over cleverness. Clear beats memorable.
 - Active voice. A button says exactly what happens when it is tapped.
-- First person singular as the default: Christopher is one person, not a team. Christopher called this an unhelpful rule, so it's no longer absolute; "we" is fine on his direct say-so for a specific line (see the FAQ's "Web3" answer), the way it now reads "You own everything we make." Don't take this as blanket license to swap "I" for "we" sitewide without a fresh, explicit request each time; the rest of the site's copy stays first person singular until told otherwise.
+- First person plural ("we", "us", "our") as the default, on Christopher's direct request (Dec 2, 2026: "we for everything, since it's not me anymore"): The Web3 Family is a team now. This replaces the old first-person-singular rule (Christopher is one person, not a team), which had already loosened line by line before this. Lines that are Christopher himself stay in "I": the About page's personal story ("Why I do this") and work history, "Where to find me," and every line that names him ("Hi, I'm Christopher..."). His dated Family Newsletter letters (Oct 9 YouTube, Oct 23 Impact) also stay in "I" until he decides otherwise.
 - Respect his experience where it is natural. "You spent a career building something."
 - Sentence case for buttons and labels.
 
@@ -254,7 +254,7 @@ This replaced an earlier anonymous, single-page version at `/proof/` (three card
   - Card images (a client's own logo or character art, or a screenshot of the built work) are planned but not implemented: none of that artwork has been supplied yet. Don't add placeholder art, a generated image, or a synthetic photo of a named client in the meantime; the cards stay text-only until real files exist.
   - Every name, quote, and organization must be real and attributed accurately. See section 8 for exactly who is covered and the Ask G-Pop quote correction.
   - The case-studies index cards' old circled corner-arrow affordance (`.card-arrow`) is gone, superseded by the card-btn anchor both pages' cards now share (see the "Some of my clients" bullet above for the current card design and button text).
-  - **Each case study opens with one or two plain sentences answering "what did The Web3 Family build for this client?"**, right after the `.case-facts` strip and before the two-column split, added on a September 2026 build instruction aimed at both search engines and AI assistants extracting the page. First person singular ("I built [client] a..."), pulled from real, already-published facts on that same page, not new claims. Immediately under it, a prominent link out to the client's own live site (reusing `.card-site` and `.link-out-icon`, the same treatment the homepage/index cards use for the same domains) with descriptive anchor text ("See Love Aid Foundation live at loveaid.foundation"), `target="_blank"` and `rel="noopener"`.
+  - **Each case study opens with one or two plain sentences answering "what did The Web3 Family build for this client?"**, right after the `.case-facts` strip and before the two-column split, added on a September 2026 build instruction aimed at both search engines and AI assistants extracting the page. First person plural since Dec 2, 2026 ("We built [client] a..."; it read "I built" before the switch to "we"), pulled from real, already-published facts on that same page, not new claims. Immediately under it, a prominent link out to the client's own live site (reusing `.card-site` and `.link-out-icon`, the same treatment the homepage/index cards use for the same domains) with descriptive anchor text ("See Love Aid Foundation live at loveaid.foundation"), `target="_blank"` and `rel="noopener"`.
   - **Page `<title>` and meta `description` for the homepage, the case-studies index, and all three case study pages were rewritten for SEO** on that same build instruction: more keyword-descriptive than the visible on-page headlines, which are untouched (the locked-copy rule in section 5 is about visible copy, not metadata). Don't further tune these without a fresh, explicit request; they're deliberately more conventional/keyword-forward than the plain-spoken on-page voice, which is an accepted tradeoff for a `<title>` tag specifically, not license to write body copy that way.
   - Follow the same rhythm when adding a case study: reuse `.prose`, `.log-*`, `.case-facts`, `.split`, `.promise`, `.breadcrumb`, `.author-note`, `.eyebrow-person`, and `.case-crosslinks` in `src/styles.css` rather than inventing new ones.
   - **`.promise` is explicitly excluded from the generic `.prose ul` rule** (`.prose ul:not(.promise)`), because the "Here is what landed" checklist sits inside a `.prose`-classed wrapper alongside real bulleted lists like `.proof-questions`. The generic prose-list rule adds a bullet-style indent and its own margin/max-width, meant for actual bulleted prose; `.promise` has its own custom layout (an outlined checkmark instead of a bullet) that don't need that indent, and the higher-specificity `.prose ul` selector was silently overriding `.promise`'s own margin, padding, and max-width, not just adding to them. This was a real reported bug (checklist visibly out of alignment with the rest of the page on a phone), not a style preference. If a new list gets added inside `.prose` with its own bespoke layout, exclude it the same way rather than letting the generic rule win by specificity.
@@ -289,7 +289,7 @@ Keep off this site: HIPAA, GLBA, PII, compliance, cybersecurity audits, CRM migr
 - Any promise that a grant will cover the cost, or that the service is free to the organization. No client has ever paid because of a grant. That model is untested.
 - Regulatory compliance capability claims of any kind.
 - Outcome metrics that have not been measured, such as hours saved or percentage increases in donations.
-- Any client name, organization, logo, or quote without that specific person and organization's written permission. Three clients (Love Aid Foundation, Howard Eley/Ask G-Pop, Anthony Taylor/Rap Frogs) have given that permission and are named on the site; nobody else associated with those organizations is automatically covered by it. A quote from someone whose okay hasn't been confirmed stays unpublished, even if the quote itself is real and on file. Love Aid Foundation's founder withdrew his own permission to be named (see section 8); his name must not reappear anywhere on the site without a fresh, explicit confirmation from him through Christopher.
+- Any client name, organization, logo, or quote without that specific person and organization's written permission. Four clients (Love Aid Foundation, Howard Eley/Ask G-Pop, Anthony Taylor/Rap Frogs, and School of Little Angels, confirmed by Christopher on Dec 3 2026) have given that permission and are named on the site; School of Little Angels has no case study page yet, so its one mention is its YouTube channel link in the donation page article; nobody else associated with those organizations is automatically covered by it. A quote from someone whose okay hasn't been confirmed stays unpublished, even if the quote itself is real and on file. Love Aid Foundation's founder withdrew his own permission to be named (see section 8); his name must not reappear anywhere on the site without a fresh, explicit confirmation from him through Christopher.
 - LLC status, DBA registration, certifications, UEI, or CAGE codes that are not yet actually granted. The LLC and DBA were still in formation as of August 2026. List nothing as pending that has no application on file.
 - Anything about cryptocurrency, tokens, or blockchain other than the FAQ's explicit denial.
 
@@ -657,5 +657,26 @@ the Zeffy answer itself links to the donation page article, so the separate
 "Read ..." line that used to follow that box was dropped to avoid the same
 link twice. His answers are saved word for word in `content-plan/answers.md`.
 School of Little Angels is linked in the donation article's YouTube answer on
-his direct request, while he confirms the school's okay; add it to section
-12's named-client list once he does.
+his direct request. He confirmed on Dec 3 2026 that the school is cleared to
+be named, and section 12's list now includes it.
+
+**The site speaks as "we" (Dec 2 2026, Christopher's direct request: "we for
+everything, since it's not me anymore").** Section 4's default is now first
+person plural. Switched to "we/us/our": the footer newsletter signup, the
+contact page (subhead, calendar card, form label, sent message), the 404 page
+cards and heading, the support page's "Our business phone line," the About
+page's intro and its "What we do" and "Nonprofits we work with" headings, the
+subscribed and subscribe-error pages, the homepage FAQ question "What do you
+need from us?", the Privacy page, the three case study openers ("We built
+..."), the "From The Web3 Family" paragraphs in the cost guide (plus its "See
+our packages" line), and the two new articles' descriptions and "our guide"
+line. Kept in "I" on purpose: the About page's personal story, work history,
+and "Where to find me"; every "Hi, I'm Christopher..." author note on the
+articles, case studies, and support page; the client quote on the Love Aid
+Foundation page; reader-voice lines like "How Do I Set Up..." and "Can I edit
+the site myself?"; the cost guide's "I've been building websites for 20
+years" (a fact about Christopher, since the studio itself began in 2024) and
+its sign-off ("I'd love to hear about your mission... call or text me"),
+which sits outside the "From The Web3 Family" paragraphs; and the dated
+newsletter letters (YouTube, Oct 9; Impact, Oct 23) and the Dec dates news
+article. Each of those waits on his call.

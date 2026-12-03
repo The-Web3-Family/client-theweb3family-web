@@ -8,13 +8,13 @@ const description = "Call, text, email, or schedule a call with Christopher Clar
 <section>
   <div class="wrap">
     <h1>Let&rsquo;s talk.</h1>
-    <p class="subhead">Pick whatever is easiest. Every message comes straight to me.</p>
+    <p class="subhead">Pick whatever is easiest. Every message comes straight to us.</p>
 
     <div class="contact-grid">
       <div class="contact-ways">
         <a class="way way-primary" href="https://calendly.com/aweb3dad/15-minute-greeting" onclick="Calendly.initPopupWidget({url:'https://calendly.com/aweb3dad/15-minute-greeting'});return false;">
           <span class="way-label">Schedule your call today</span>
-          <span class="way-detail">A free 15 minute call on my calendar</span>
+          <span class="way-detail">A free 15 minute call on our calendar</span>
           <span class="way-go" aria-hidden="true">&rarr;</span>
         </a>
         <a class="way" href="tel:+13107036003">
@@ -43,7 +43,7 @@ const description = "Call, text, email, or schedule a call with Christopher Clar
         <label><span>Organization <span class="optional">(optional)</span></span>
           <input type="text" name="organization" autocomplete="organization">
         </label>
-        <label>How can I help?
+        <label>How can we help?
           <textarea name="message" rows="5" required></textarea>
         </label>
         <div class="form-status" role="status" aria-live="polite"></div>
@@ -75,7 +75,7 @@ const description = "Call, text, email, or schedule a call with Christopher Clar
     .then(function(data) {
       if (data.success) {
         form.reset();
-        status.textContent = 'Sent. I’ll be in touch soon.';
+        status.textContent = 'Sent. We’ll be in touch soon.';
       } else {
         status.textContent = data.message || 'Something went wrong. Please try again.';
       }

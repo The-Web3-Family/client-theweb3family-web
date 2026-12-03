@@ -7,7 +7,7 @@ interface Props {
 const { wrapClass = 'actions', riskReversal = false, showPhone = true } = Astro.props;
 ---
 <div class={wrapClass}>
-  <a class="cta" href="https://calendly.com/aweb3dad/15-minute-greeting" onclick="Calendly.initPopupWidget({url:'https://calendly.com/aweb3dad/15-minute-greeting'});return false;">
+  <a class="cta" href="https://calendly.com/aweb3dad/15-minute-greeting" data-ph-capture-attribute-cta="book_call" onclick="Calendly.initPopupWidget({url:'https://calendly.com/aweb3dad/15-minute-greeting'});return false;">
     <span>Schedule your call today</span>
   </a>
   {showPhone && <p class="call-alt">or call or text at <a href="tel:+13107036003">(310) 703-6003</a></p>}

@@ -741,3 +741,17 @@ headline and step wording are Christopher's placeholders and may change. The
 page is in `sitemap.xml.ts` and stays out of the nav menu. Social captions
 and link-in-bio point here with
 `theweb3family.com/start/?utm_source=<instagram|facebook|linkedin|youtube|tiktok>&utm_medium=social&utm_campaign=start`.
+
+**New page: /founders/ (Dec 6 2026, Christopher's "W3F Site Update Build
+Brief", approved by him on Dec 6).** `src/pages/founders.astro` speaks to
+people who started a nonprofit after a full career: the rust "For nonprofit
+founders" label, "You spent a career building something. Now it's your
+mission.", "You bring the vision. We handle the website, the donation page,
+and the videos, so people can find you and give."; "What you get" as four
+`--land` checkmark lines (`.check-list`); the founder card ("Hi, I'm
+Christopher." / "I work one on one with founders. You text or call, and I
+pick up."); "Common questions" with three answers in the homepage's
+`.faq-list` style plus a matching `FAQPage` JSON-LD block; and the shared
+`BookCall.astro` button and call-or-text line. The headline and lines are
+Christopher's placeholders and may change. The page is in `sitemap.xml.ts`
+and stays out of the nav menu.

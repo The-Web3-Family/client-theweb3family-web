@@ -8,48 +8,47 @@ const description = "Call, text, email, or schedule a call with Christopher Clar
 <section>
   <div class="wrap">
     <h1>Let&rsquo;s talk.</h1>
-    <p class="subhead">Pick whatever is easiest. Every message comes straight to us.</p>
+    <p class="subhead">Pick one. Each way reaches Christopher directly.</p>
 
     <div class="contact-grid">
       <div class="contact-ways">
         <a class="way way-primary" href="https://calendly.com/aweb3dad/15-minute-greeting" data-ph-capture-attribute-cta="book_call" onclick="Calendly.initPopupWidget({url:'https://calendly.com/aweb3dad/15-minute-greeting'});return false;">
-          <span class="way-label">Schedule your call today</span>
-          <span class="way-detail">A free 15 minute call on our calendar</span>
+          <span class="way-label">Book a free 15-minute call</span>
+          <span class="way-detail">Pick a time that suits you.</span>
           <span class="way-go" aria-hidden="true">&rarr;</span>
         </a>
         <a class="way" href="tel:+13107036003">
           <span class="way-label">Call or text</span>
-          <span class="way-detail">(310) 703-6003</span>
+          <span class="way-detail way-number">(310) 703-6003</span>
           <span class="way-go" aria-hidden="true">&rarr;</span>
         </a>
         <a class="way" href="mailto:christopher@theweb3family.com">
           <span class="way-label">Email</span>
-          <span class="way-detail">christopher@theweb3family.com</span>
+          <span class="way-detail">christopher@<wbr>theweb3family.com</span>
           <span class="way-go" aria-hidden="true">&rarr;</span>
         </a>
-        <p class="contact-place">Based in Inglewood, California. Working with nonprofits everywhere.</p>
       </div>
 
       <form class="contact-form contact-card ph-no-capture" id="contact-form">
-        <h2 class="contact-card-title">Send a note</h2>
+        <h2 class="contact-card-title">Rather write it out?</h2>
         <input type="hidden" name="access_key" value="ef40ba3c1449496fb32d9c93756e1575">
         <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none">
-        <label>Name
+        <label>Your name
           <input type="text" name="name" autocomplete="name" required>
         </label>
-        <label>Email
-          <input type="email" name="email" autocomplete="email" required>
+        <label>Phone or email
+          <input type="text" name="phone_or_email" autocomplete="email" required>
         </label>
-        <label><span>Organization <span class="optional">(optional)</span></span>
-          <input type="text" name="organization" autocomplete="organization">
-        </label>
-        <label>How can we help?
+        <label>Tell us about your mission
           <textarea name="message" rows="5" required></textarea>
         </label>
         <div class="form-status" role="status" aria-live="polite"></div>
-        <button type="submit" class="cta"><span>Send</span></button>
+        <button type="submit" class="btn-forest"><span>Send message</span></button>
+        <p class="contact-note">Every message comes straight to us.</p>
       </form>
     </div>
+
+    <p class="contact-place">Based in Inglewood, California. Working with nonprofits across Los Angeles.</p>
   </div>
 </section>
 
@@ -80,12 +79,12 @@ const description = "Call, text, email, or schedule a call with Christopher Clar
         status.textContent = data.message || 'Something went wrong. Please try again.';
       }
       btn.disabled = false;
-      label.textContent = 'Send';
+      label.textContent = 'Send message';
     })
     .catch(function() {
       status.textContent = 'Couldn’t send. Please try again.';
       btn.disabled = false;
-      label.textContent = 'Send';
+      label.textContent = 'Send message';
     });
   });
 })();

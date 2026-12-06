@@ -755,3 +755,21 @@ pick up."); "Common questions" with three answers in the homepage's
 `BookCall.astro` button and call-or-text line. The headline and lines are
 Christopher's placeholders and may change. The page is in `sitemap.xml.ts`
 and stays out of the nav menu.
+
+**Article ending card and the AI voice note (Dec 6 2026, Christopher's "W3F
+Site Update Build Brief", approved by him on Dec 6).** Every article now ends
+with one combined card (`.end-card` in `src/pages/articles/[slug].astro`) in
+place of the separate "Hi, I'm Christopher" author note, the newsletter line,
+and the "Schedule your call today" button: a cream-light card with a hair
+border and a 4px orange top border; the 64px portrait with "Christopher
+Clarke" and "The Web3 Family"; "Want this done for your nonprofit?"; "We
+build it with you. A finished piece every Friday, $495 a month after a free
+2-week trial."; the shared `BookCall.astro` button and call-or-text line;
+and, over a hair rule, "Prefer to read more first? Join the Family
+Newsletter" linking to `#newsletter-heading`. The article text itself is
+unchanged, and the cost guide's own inline booking link stays. A new optional
+front matter field, `hasVideo: true`, shows a small cream-deep box right
+above the card: "The voice in our videos is an AI copy of Christopher's own
+voice, made with his permission." No article embeds one of our videos yet,
+so no article sets it today; add it to an article when its video goes in.
+`.article-letter` is gone from `src/styles.css`.

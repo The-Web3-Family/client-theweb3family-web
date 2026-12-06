@@ -723,3 +723,21 @@ section 5 item 2, and the "no sticky elements" notes in section 10.
   sticky bar directly; any other sticky element still needs its own request.
 - `.me` and `.reass` (the old hero's name line and checkmark list) are gone
   from `src/styles.css`.
+
+**New page: /start/ (Dec 6 2026, Christopher's "W3F Site Update Build
+Brief", approved by him on Dec 6).** `src/pages/start.astro` is a one-page
+summary for people arriving from our videos and social posts: the rust
+"Start here" label, "Saw us on a video? Welcome.", "Here is everything in one
+place, so you can decide in a few minutes."; "How it works" as three
+numbered steps (`.numbered-steps`, reusing the circled IBM Plex Mono
+`.step-num`); the forest price card (`.price-peek`, "The price", "$495 a
+month", "After the free 2-week trial. Month to month. Everything stays in
+your own Google Drive."); "Nonprofits we've worked with" as three lines
+linking to the case studies (`.client-lines`); and the booking button with
+the call-or-text line. That last pair is a new shared component,
+`src/components/BookCall.astro` ("Book a free 15-minute call", `callLink`,
+`book_call`, then "Or call or text Christopher: (310) 703-6003"). The
+headline and step wording are Christopher's placeholders and may change. The
+page is in `sitemap.xml.ts` and stays out of the nav menu. Social captions
+and link-in-bio point here with
+`theweb3family.com/start/?utm_source=<instagram|facebook|linkedin|youtube|tiktok>&utm_medium=social&utm_campaign=start`.

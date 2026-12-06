@@ -591,6 +591,22 @@ footer p:last-child{margin-bottom:0}
   .card:hover .card-watermark,.card:focus-within .card-watermark{opacity:.45}
 }
 
+.landing-top{padding-bottom:var(--space-5)}
+.landing-section{padding:var(--space-5) 0}
+.landing-end{padding-bottom:var(--gap)}
+.numbered-steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:var(--space-5);max-width:62ch}
+.numbered-steps li{display:flex;gap:var(--space-4);align-items:flex-start}
+.numbered-steps .step-num{flex:none;margin:0}
+.numbered-steps p{margin:0;padding-top:6px}
+.client-lines{list-style:none;margin:0;padding:0;max-width:62ch}
+.client-lines li{padding:var(--space-3) 0;border-top:1px solid var(--hair)}
+.client-lines li:last-child{border-bottom:1px solid var(--hair)}
+.client-lines a{font-weight:700}
+.client-lines span{color:var(--muted)}
+.book-call{max-width:420px}
+.book-call .call-alt{text-align:center}
+.price-peek{max-width:620px}
+
 .mobile-bar{
   position:fixed;left:0;right:0;bottom:0;z-index:30;
   display:grid;grid-template-columns:2fr 1fr;gap:var(--space-2);

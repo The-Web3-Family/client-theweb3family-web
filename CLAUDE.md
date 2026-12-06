@@ -691,3 +691,35 @@ counts as real interest, the clearest sign of a real visitor. They come from
 booking links in `CallButton.astro`, `about.astro` and `contact.astro`. They
 are plain HTML attributes and add no script. Any new booking or trial button
 gets the same attribute.
+
+**Homepage first two phone screens and the phone bottom bar (Dec 6 2026,
+Christopher's "W3F Site Update Build Brief", approved by him on Dec 6).**
+This replaces the Nov 25 hero, the "portrait before any claim" order in
+section 5 item 2, and the "no sticky elements" notes in section 10.
+- **Hero:** a rust "Creative Studio for Nonprofits" label (`.hero-label`),
+  the headline "Websites and donation pages for small nonprofits.", the lines
+  "A finished piece in your inbox every Friday." and "Everything we make is
+  yours to keep.", one orange "Book a free 15-minute call" button
+  (`callLink`, `book_call`), "Or call or text Christopher: (310) 703-6003" as
+  a real `tel:` link, and three chips (`.chips`): "Inglewood, CA", "No card
+  needed to chat", "Cancel anytime". At 390px the button and the phone number
+  both sit above the bottom bar on the first screen, 320px included.
+- **Screen two** (`.intro`, right after the hero): a founder card with the
+  portrait at 84px, "Hi, I'm Christopher." and "I've built websites for 20
+  years. Now our studio builds them for nonprofit founders, one Friday at a
+  time."; a forest price card, "$495 a month" in IBM Plex Mono with "After a
+  free 2-week trial. Month to month. Everything stays in your own Google
+  Drive." and a "See all packages" link to `#booking`; and the Love Aid
+  Foundation screenshot card, reusing the `.work-*` card. Love Aid Foundation
+  also stays in the "Nonprofits we've worked with" band lower down, since the
+  brief keeps everything below in its current order. On desktop (900px and
+  up) the three sit in one row.
+- **Phone bottom bar** (`.mobile-bar` in `Base.astro`, every page, below
+  760px only): "Book a free call" (orange, two thirds, `callLink`,
+  `book_call`) and "Call" with a phone icon (cream with a forest border, one
+  third, `tel:`, tagged `call_tap`). Plain CSS, `position: fixed`, zero new
+  JavaScript, 56px tall buttons. The footer carries extra bottom padding on
+  phones so its last line sits above the bar. Christopher approved this
+  sticky bar directly; any other sticky element still needs its own request.
+- `.me` and `.reass` (the old hero's name line and checkmark list) are gone
+  from `src/styles.css`.

@@ -79,32 +79,62 @@ const weekdays = ['M', 'T', 'W', 'T'];
 <script is:inline type="application/ld+json" set:html={faqLd} />
 <div class="hero hero-home">
   <div class="wrap">
-    <div class="me">
-      <img class="portrait" src="/christopher.jpg" alt="Christopher Clarke">
-      <div>
-        <b>Christopher Clarke</b>
-        <span>Inglewood, California</span>
-      </div>
-    </div>
+    <p class="hero-label">Creative Studio for Nonprofits</p>
 
-    <h1>Your nonprofit deserves an online presence worth funding.</h1>
+    <h1>Websites and donation pages for small nonprofits.</h1>
 
-    <p class="hero-sub">Websites, donation pages, decks, brand books, and videos for small Los Angeles nonprofits. A finished piece in your inbox every Friday.</p>
+    <p class="hero-sub">A finished piece in your inbox every Friday.</p>
+    <p class="hero-keep">Everything we make is yours to keep.</p>
 
     <div class="actions">
-      <a class="cta" {...trialLink}>
-        <span>Start your 2-week free trial</span>
+      <a class="cta" {...callLink}>
+        <span>Book a free 15-minute call</span>
       </a>
-      <p class="call-alt">or <a {...callLink}>book a free 15-minute call</a> &middot; <a href="tel:+13107036003">(310) 703-6003</a></p>
+      <p class="call-alt">Or call or text Christopher: <a href="tel:+13107036003">(310) 703-6003</a></p>
     </div>
 
-    <ul class="reass">
-      <li>Month to month</li>
+    <ul class="chips">
+      <li>Inglewood, CA</li>
+      <li>No card needed to chat</li>
       <li>Cancel anytime</li>
-      <li>You own everything</li>
     </ul>
   </div>
 </div>
+
+<section class="intro" aria-label="Who we are and what it costs">
+  <div class="wrap intro-grid">
+    <div class="founder-card">
+      <img class="portrait founder-photo" src="/christopher.jpg" alt="Christopher Clarke" width="84" height="84">
+      <div>
+        <p class="founder-hi">Hi, I&rsquo;m Christopher.</p>
+        <p>I&rsquo;ve built websites for 20 years. Now our studio builds them for nonprofit founders, one Friday at a time.</p>
+      </div>
+    </div>
+
+    <div class="price-peek">
+      <p class="price-peek-label">What it costs</p>
+      <p class="price-peek-figure"><span class="price-peek-num">$495</span> a month</p>
+      <p>After a free 2-week trial. Month to month. Everything stays in your own Google Drive.</p>
+      <a href="#booking">See all packages</a>
+    </div>
+
+    {clients.slice(0, 1).map((client) => (
+      <article class="work-card intro-work">
+        <a class="work-shot" href={`/case-studies/${client.slug}/`} tabindex="-1" aria-hidden="true">
+          <span class="work-bar"><i></i><i></i><i></i><span>{client.site}</span></span>
+          <img src={`/clients/${client.shot}.jpg`} srcset={`/clients/${client.shot}-800.jpg 800w, /clients/${client.shot}.jpg 1568w`} sizes="(min-width:900px) 330px, 100vw" alt={client.alt} width="1568" height="980">
+        </a>
+        <p class="work-tag">{client.tag}</p>
+        <h2 class="work-name">{client.name}</h2>
+        <p class="work-desc">{client.desc}</p>
+        <div class="work-links">
+          <a class="work-more" href={`/case-studies/${client.slug}/`} aria-label={`See the full story of the ${client.name} build`}>See the full story <span aria-hidden="true">&rarr;</span></a>
+          <a class="work-ext" href={`https://${client.site}`} target="_blank" rel="noopener">{client.site} <span aria-hidden="true">&#8599;</span></a>
+        </div>
+      </article>
+    ))}
+  </div>
+</section>
 
 {clientQuote.text && (
   <section class="band quote-band">

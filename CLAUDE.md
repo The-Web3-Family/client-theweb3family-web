@@ -697,13 +697,20 @@ Christopher's "W3F Site Update Build Brief", approved by him on Dec 6).**
 This replaces the Nov 25 hero, the "portrait before any claim" order in
 section 5 item 2, and the "no sticky elements" notes in section 10.
 - **Hero:** a rust "Creative Studio for Nonprofits" label (`.hero-label`),
-  the headline "Websites and donation pages for small nonprofits.", the lines
-  "A finished piece in your inbox every Friday." and "Everything we make is
-  yours to keep.", one orange "Book a free 15-minute call" button
-  (`callLink`, `book_call`), "Or call or text Christopher: (310) 703-6003" as
-  a real `tel:` link, and three chips (`.chips`): "Inglewood, CA", "No card
-  needed to chat", "Cancel anytime". At 390px the button and the phone number
-  both sit above the bottom bar on the first screen, 320px included.
+  the headline "Websites and donation pages for small nonprofits.", then
+  three green checkmark facts (`.hero-facts`): "A finished piece in your inbox
+  every Friday", "$495 a month after a free 2-week trial", and "Built for
+  Love Aid Foundation, Ask G-Pop, and Rap Frogs" (linked to
+  `/case-studies/`); then one orange "Book a free 15-minute call" button
+  (`callLink`, `book_call`) and "Or call or text Christopher: (310)
+  703-6003" as a real `tel:` link. The brief's first version carried three
+  chips ("Inglewood, CA", "No card needed to chat", "Cancel anytime") and the
+  line "Everything we make is yours to keep."; Christopher saw it on his
+  phone on Dec 7 and asked for true information at the top ("No true
+  information in the beginning?"), so the chips and that line gave way to
+  the three facts. Phone header padding is 12px and hero spacing is tight
+  so that at 390x664 (an iPhone in Safari with its toolbars) the button and
+  the phone number both sit above the bottom bar.
 - **Screen two** (`.intro`, right after the hero): a founder card with the
   portrait at 84px, "Hi, I'm Christopher." and "I've built websites for 20
   years. Now our studio builds them for nonprofit founders, one Friday at a

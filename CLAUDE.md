@@ -696,21 +696,24 @@ gets the same attribute.
 Christopher's "W3F Site Update Build Brief", approved by him on Dec 6).**
 This replaces the Nov 25 hero, the "portrait before any claim" order in
 section 5 item 2, and the "no sticky elements" notes in section 10.
-- **Hero:** a rust "Creative Studio for Nonprofits" label (`.hero-label`),
-  the headline "Websites and donation pages for small nonprofits.", then
-  three green checkmark facts (`.hero-facts`): "A finished piece in your inbox
-  every Friday", "$495 a month after a free 2-week trial", and "Built for
-  Love Aid Foundation, Ask G-Pop, and Rap Frogs" (linked to
-  `/case-studies/`); then one orange "Book a free 15-minute call" button
-  (`callLink`, `book_call`) and "Or call or text Christopher: (310)
-  703-6003" as a real `tel:` link. The brief's first version carried three
-  chips ("Inglewood, CA", "No card needed to chat", "Cancel anytime") and the
-  line "Everything we make is yours to keep."; Christopher saw it on his
-  phone on Dec 7 and asked for true information at the top ("No true
-  information in the beginning?"), so the chips and that line gave way to
-  the three facts. Phone header padding is 12px and hero spacing is tight
-  so that at 390x664 (an iPhone in Safari with its toolbars) the button and
-  the phone number both sit above the bottom bar.
+- **Hero** (rebuilt Dec 7 from the brief's revised "Screen one" after
+  Christopher asked on his phone, "No true information in the beginning?"):
+  a portrait row (`.hero-who`: the portrait as a 56px circle with a forest
+  ring, "Christopher Clarke" in bold, "Creative Studio for Nonprofits" in
+  rust); the headline "Websites and donation pages for small nonprofits." at
+  34px on phones; a proof strip (`.proof-strip`) of the three real client
+  screenshots (`/clients/*-800.jpg`), 120px tall, cropped to the top, forest
+  hair border, named Love Aid, Ask G-Pop, and Rap Frogs, each linking to its
+  case study; one line, "$495/mo" in IBM Plex Mono then "after a free 2-week
+  trial. A finished piece every Friday."; ONE full-width orange "Book a free
+  15-minute call" (`callLink`, `book_call`, placement `hero`); and the muted
+  line "A free chat with Christopher. Card details stay with you." The hero
+  carries no separate phone line and no chip row: the bottom bar's Call
+  button covers the phone. "Start free trial" lives in the packages section
+  and the footer only, so the first screen has exactly one action. At 390x844
+  the founder card's top edge peeks above the bottom bar, and at 390x664 (an
+  iPhone in Safari with its toolbars) the button still clears the bar. Phone
+  header padding is 12px.
 - **Screen two** (`.intro`, right after the hero): a founder card with the
   portrait at 84px, "Hi, I'm Christopher." and "I've built websites for 20
   years. Now our studio builds them for nonprofit founders, one Friday at a
@@ -730,3 +733,10 @@ section 5 item 2, and the "no sticky elements" notes in section 10.
   sticky bar directly; any other sticky element still needs its own request.
 - `.me` and `.reass` (the old hero's name line and checkmark list) are gone
   from `src/styles.css`.
+- **Click tracking:** every `tel:` and `sms:` link on the site carries
+  `data-ph-capture-attribute-cta="call_tap"` (bottom bar, footer, the shared
+  call buttons, About, Support, 404, Privacy, Contact), since phone taps count
+  as real interest. Booking buttons also carry
+  `data-ph-capture-attribute-placement`: `hero` on the homepage hero button
+  and `bottom_bar` on the bar's two buttons, so PostHog can show which spot
+  gets used. Any new phone, text, or booking link gets the same attributes.

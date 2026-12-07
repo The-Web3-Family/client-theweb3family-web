@@ -11,6 +11,7 @@ const clients = [
   {
     slug: 'love-aid-foundation',
     name: 'Love Aid Foundation',
+    short: 'Love Aid',
     tag: 'Website · Crisis resources · Donations',
     desc: 'Driving impact through music and charity, with crisis help one tap away.',
     site: 'loveaid.foundation',
@@ -21,6 +22,7 @@ const clients = [
   {
     slug: 'ask-g-pop',
     name: 'Ask G-Pop',
+    short: 'Ask G-Pop',
     tag: 'Website · Mentoring app · Video',
     desc: "Investing in America's future through mentorship for kids.",
     site: 'askgpop.online',
@@ -31,6 +33,7 @@ const clients = [
   {
     slug: 'rap-frogs',
     name: 'Rap Frogs',
+    short: 'Rap Frogs',
     tag: 'Website · Book launch · Music video',
     desc: 'An upcoming nonprofit teaching kids about drugs and crime through hip-hop.',
     site: 'rapfrogs.online',
@@ -79,22 +82,30 @@ const weekdays = ['M', 'T', 'W', 'T'];
 <script is:inline type="application/ld+json" set:html={faqLd} />
 <div class="hero hero-home">
   <div class="wrap">
-    <p class="hero-label">Creative Studio for Nonprofits</p>
+    <div class="hero-who">
+      <img class="hero-photo" src="/christopher.jpg" alt="Christopher Clarke" width="56" height="56">
+      <p><b>Christopher Clarke</b><span>Creative Studio for Nonprofits</span></p>
+    </div>
 
     <h1>Websites and donation pages for small nonprofits.</h1>
 
-    <ul class="hero-facts">
-      <li>A finished piece in your inbox every Friday</li>
-      <li><strong>$495 a month</strong> after a free 2-week trial</li>
-      <li>Built for <a href="/case-studies/">Love Aid Foundation, <span class="nowrap">Ask G-Pop</span>, and Rap Frogs</a></li>
+    <ul class="proof-strip" aria-label="Websites we built">
+      {clients.map((client) => (
+        <li>
+          <a href={`/case-studies/${client.slug}/`}>
+            <img class={client.center ? 'proof-center' : undefined} src={`/clients/${client.shot}-800.jpg`} alt={`${client.name} website`} width="800" height="500">
+            <span>{client.short}</span>
+          </a>
+        </li>
+      ))}
     </ul>
 
-    <div class="actions">
-      <a class="cta" {...callLink}>
-        <span>Book a free 15-minute call</span>
-      </a>
-      <p class="call-alt">Or call or text Christopher: <a href="tel:+13107036003">(310) 703-6003</a></p>
-    </div>
+    <p class="hero-price"><span class="hero-price-num">$495/mo</span> after a free 2-week trial. A finished piece every Friday.</p>
+
+    <a class="cta hero-cta" {...callLink} data-ph-capture-attribute-placement="hero">
+      <span>Book a free 15-minute call</span>
+    </a>
+    <p class="hero-note">A free chat with Christopher. Card details stay with you.</p>
   </div>
 </div>
 
@@ -348,7 +359,7 @@ const weekdays = ['M', 'T', 'W', 'T'];
     <a class="cta" {...trialLink}>
       <span>Start your 2-week free trial</span>
     </a>
-    <p class="call-alt">or call or text <a href="tel:+13107036003">(310) 703-6003</a> &middot; <a href="mailto:christopher@theweb3family.com?subject=Booking%20a%20call">email directly</a></p>
+    <p class="call-alt">or call or text <a href="tel:+13107036003" data-ph-capture-attribute-cta="call_tap">(310) 703-6003</a> &middot; <a href="mailto:christopher@theweb3family.com?subject=Booking%20a%20call">email directly</a></p>
   </div>
 </section>
 </Base>

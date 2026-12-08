@@ -53,16 +53,8 @@ td,th{overflow-wrap:anywhere}
 .reply-ok:hover{background:#4a3196}
 .reply-change{background:#fff;color:var(--accent);border:2px solid var(--accent)}
 .reply-change:hover{background:var(--soft)}
-.reply-panel{margin:0 0 10px}
-.reply-panel form{display:flex;flex-direction:column;gap:6px}
-.reply-panel label{font-weight:700;color:var(--ink)}
-.reply-panel .opt{font-weight:400;color:var(--mute)}
-.reply-panel textarea,.reply-panel input{font:1.05rem/1.5 system-ui,sans-serif;padding:10px 12px;border:2px solid var(--brand);border-radius:8px;background:var(--bg);color:var(--ink)}
-.reply-panel button{min-height:56px;font-size:1.05rem}
-.reply-status{margin:0;font-weight:700;color:var(--accent)}
-.reply-status:empty{display:none}
-.reply-bar a:focus-visible,.reply-bar button:focus-visible,.reply-bar textarea:focus-visible,.reply-bar input:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
-body{padding-bottom:160px}
+.reply-bar a:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+body{padding-bottom:140px}
 @media (min-width:700px){.reply-row{grid-template-columns:1fr auto auto;gap:12px}.reply-q{grid-column:auto}.reply-row a{min-width:190px}}
 </style>
 </head>
@@ -72,7 +64,7 @@ body{padding-bottom:160px}
 <p class="ui" style="margin:6px 0 0;color:var(--mute)">Prepared for Once Safe Foundation</p>
 <p class="ui" style="margin:0;color:var(--mute);font-size:.85rem">PREVIEW FOR ONCE SAFE FOUNDATION · DEC 2026</p>
 <h1>Your first four articles, and the short that goes with them</h1>
-<p class="intro">Tap a tab to read each article. Each one has its SEO title, keywords, photos, and a copy button. When you are ready, tap Approve or Ask for changes at the bottom of your screen.</p>
+<p class="intro">Tap a tab to read each article. Each one has its SEO title, keywords, photos, and a copy button. When you are ready, tap a button at the bottom of your screen to email Christopher.</p>
 <nav class="ui tabs" role="tablist"><a href="#targets">Keywords</a><a href="#signs">Article 1</a><a href="#report">Article 2</a><a href="#compact">Article 3</a><a href="#narc">Article 4</a><a href="#short">Short</a></nav>
 
 <article id="targets">
@@ -333,48 +325,14 @@ body{padding-bottom:160px}
   if(c&&cap)c.addEventListener('click',function(){copy(cap.textContent,c)});
 })();
 </script>
-<div class="reply-bar" id="reply-bar">
+<div class="reply-bar">
 <div class="reply-in">
-<div class="reply-panel" id="reply-panel" hidden>
-<form id="reply-form">
-<label for="reply-msg">What would you like changed?</label>
-<textarea id="reply-msg" name="message" rows="3" required></textarea>
-<label for="reply-email">Your email, so we can reply <span class="opt">(optional)</span></label>
-<input id="reply-email" name="email" type="email" autocomplete="email">
-<button type="submit">Send to Christopher</button>
-</form>
-</div>
-<p class="reply-status" id="reply-status" role="status" aria-live="polite"></p>
-<div class="reply-row" id="reply-row">
-<p class="reply-q">Happy with these?</p>
-<a class="reply-ok" id="reply-ok" href="mailto:christopher@theweb3family.com?subject=Once%20Safe%20preview%3A%20Approved&amp;body=We%20approve%20the%20preview.%20Go%20ahead%20and%20publish." data-ph-capture-attribute-cta="preview_approve">Approve</a>
-<a class="reply-change" id="reply-change" href="mailto:christopher@theweb3family.com?subject=Once%20Safe%20preview%3A%20Changes%20requested&amp;body=Here%20is%20what%20we%20would%20like%20changed%3A" data-ph-capture-attribute-cta="preview_changes">Ask for changes</a>
+<div class="reply-row">
+<p class="reply-q">What do you think?</p>
+<a class="reply-ok" href="mailto:christopher@theweb3family.com?subject=Once%20Safe%20preview%3A%20I%20like%20it&amp;body=I%20like%20it." data-ph-capture-attribute-cta="preview_like">I like it</a>
+<a class="reply-change" href="mailto:christopher@theweb3family.com?subject=Once%20Safe%20preview%3A%20Can%20you%20switch%20it%20up%3F&amp;body=Can%20you%20switch%20it%20up%3F%20Here%20is%20what%20I%20would%20change%3A" data-ph-capture-attribute-cta="preview_switch">Can you switch it up?</a>
 </div>
 </div>
 </div>
-<script>
-(function(){
-  var KEY='ef40ba3c1449496fb32d9c93756e1575';
-  var status=document.getElementById('reply-status'),panel=document.getElementById('reply-panel'),row=document.getElementById('reply-row');
-  function send(decision,message,email){
-    var d=new FormData();
-    d.append('access_key',KEY);
-    d.append('subject','Once Safe preview: '+decision);
-    d.append('from_name','Once Safe Foundation preview');
-    d.append('name','Once Safe Foundation');
-    if(email)d.append('email',email);
-    d.append('message',decision+'\n\n'+(message||'(no note)')+'\n\nPage: '+location.href);
-    status.textContent='Sending\u2026';
-    return fetch('https://splitforms.com/api/submit',{method:'POST',headers:{Accept:'application/json'},body:d})
-      .then(function(r){return r.json()}).then(function(j){if(!j.success)throw 0});
-  }
-  function done(msg){row.hidden=true;panel.hidden=true;status.textContent=msg}
-  function fallback(a){status.textContent='Opening your email app instead.';location.href=a.href}
-  var ok=document.getElementById('reply-ok'),ch=document.getElementById('reply-change');
-  ok.addEventListener('click',function(e){e.preventDefault();send('Approved','We approve the preview.').then(function(){done('Thank you. Christopher has your approval and will be in touch.')}).catch(function(){fallback(ok)})});
-  ch.addEventListener('click',function(e){e.preventDefault();panel.hidden=!panel.hidden;if(!panel.hidden)document.getElementById('reply-msg').focus()});
-  document.getElementById('reply-form').addEventListener('submit',function(e){e.preventDefault();send('Changes requested',document.getElementById('reply-msg').value,document.getElementById('reply-email').value).then(function(){done('Thank you. Christopher has your notes and will send an update.')}).catch(function(){fallback(ch)})});
-})();
-</script>
 </body>
 </html>

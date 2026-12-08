@@ -698,15 +698,14 @@ with its own photos and video) shows Once Safe Foundation its four draft
 articles, the keyword table, and the short as tabs, in Once Safe's own purple,
 with the W3F logo at the top. It is a private review page: `noindex` in the
 page and an `X-Robots-Tag` header for `/preview/*` in `vercel.json`, out of
-the sitemap, linked from nowhere; Christopher sends the link himself. Since
-it shows Once Safe's name only to Once Safe, it sits outside the section 12
-rule about naming clients in public. A fixed bar at the bottom asks "Happy
-with these?" with "Approve" and "Ask for changes". Approve emails Christopher
-through the same Splitforms key the contact form uses (subject "Once Safe
-preview: Approved"); Ask for changes opens a note box with an optional reply
-email ("Once Safe preview: Changes requested"). If Splitforms fails, each
-button opens a prefilled email to christopher@theweb3family.com. Its small
-inline scripts (tabs, copy buttons, the reply bar) are a named exception to
-the zero-JavaScript rule for preview pages. Wide tables scroll inside their
-own box on phones. For a new client preview, copy the folder and change the
-content and colors.
+the sitemap, linked from nowhere; Christopher sends the link himself. Since it
+shows Once Safe's name only to Once Safe, it sits outside the section 12 rule
+about naming clients in public. A fixed bar at the bottom asks "What do you
+think?" with two plain email links, "I like it" and "Can you switch it up?",
+each opening the visitor's email app with a message to
+christopher@theweb3family.com already filled in. Christopher asked for plain
+email links only (no form service, so nothing arrives unless the client sends
+it). The page's small inline scripts (tabs, copy buttons) are a named
+exception to the zero-JavaScript rule for preview pages. Wide tables scroll
+inside their own box on phones. For a new client preview, copy the folder and
+change the content and colors.

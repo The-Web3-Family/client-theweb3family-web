@@ -38,16 +38,20 @@ table{border-collapse:collapse;width:100%;font:1rem/1.4 system-ui,sans-serif}
 td,th{border:1px solid var(--line);padding:8px 10px;text-align:left}
 video{width:100%;max-width:360px;border-radius:12px;display:block;margin:16px 0}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+img.w3f{width:240px;max-width:70%;height:auto;display:block;margin:8px 0 0}
+article{display:none}
+article.on{display:block;margin-top:8px;border-top:0;padding-top:0}
+nav.tabs a[aria-current=true]{background:var(--accent);color:#fff;border-color:var(--accent)}
 </style>
 </head>
 <body>
 <div class="wrap">
+<img class="w3f" src="/brand/svg/W3F_logo_horizontal_fullcolor.svg" alt="The Web3 Family" width="240" height="auto">
+<p class="ui" style="margin:6px 0 0;color:var(--mute)">Prepared for Once Safe Foundation</p>
 <p class="ui" style="margin:0;color:var(--mute);font-size:.85rem">PREVIEW FOR ONCE SAFE FOUNDATION · DEC 2026</p>
 <h1>Your first four articles, and the short that goes with them</h1>
-<p class="intro">Order follows demand and fit: the Counseling Compact term has the biggest search volume, while the Signs guide serves the unsure survivor and pairs with the short video. Keyword numbers come from DataForSEO (US, Google, Nov 2026). Photos are free Unsplash photos with credits under each image. Each article has a copy button for pasting into the site.</p>
-<nav class="ui">
-<a href="#signs">1 · Signs of abuse</a><a href="#report">2 · How to report</a><a href="#compact">3 · Counseling Compact</a><a href="#narc">4 · Narcissistic therapist</a><a href="#short">Short + caption</a>
-</nav>
+<p class="intro">Tap a tab to read each article. Each one has its SEO title, keywords, photos, and a copy button.</p>
+<nav class="ui tabs" role="tablist"><a href="#signs">Article 1</a><a href="#report">Article 2</a><a href="#compact">Article 3</a><a href="#narc">Article 4</a><a href="#short">Short</a></nav>
 
 <!-- ARTICLE 1 -->
 <article id="signs" data-title="Signs of Therapist Abuse: When Therapy Crosses a Line">
@@ -260,6 +264,8 @@ video{width:100%;max-width:360px;border-radius:12px;display:block;margin:16px 0}
 </article>
 </div>
 <script>
+(function(){var ids=['signs','report','compact','narc','short'];function show(){var h=(location.hash||'#signs').slice(1);if(ids.indexOf(h)<0)h='signs';ids.forEach(function(i){document.getElementById(i).classList.toggle('on',i===h)});document.querySelectorAll('nav.tabs a').forEach(function(a){a.setAttribute('aria-current',a.getAttribute('href')==='#'+h?'true':'false')});window.scrollTo(0,0)}window.addEventListener('hashchange',show);show()})();
+
 (function(){
   function say(btn,msg){var o=btn.textContent;btn.textContent=msg;setTimeout(function(){btn.textContent=o},1600)}
   function copy(text,btn){

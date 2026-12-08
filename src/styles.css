@@ -590,3 +590,55 @@ footer p:last-child{margin-bottom:0}
 .article-cover figcaption{font-size:18px;color:var(--muted);margin-top:8px}
 .article-letter{font-size:20px;margin:0 0 24px}
 
+
+.os-hero{padding-bottom:var(--space-6)}
+.os-label{font-weight:700;color:var(--rust);margin:0 0 var(--space-2)}
+.os-contents{margin:var(--space-4) 0 0;padding-left:1.4em;display:flex;flex-direction:column;gap:var(--space-2)}
+.os-contents a{font-weight:700}
+.os-article{border-top:1px solid var(--hair)}
+.os-article h2{scroll-margin-top:var(--space-4)}
+.os-meta{background:var(--cream-light);border:1px solid var(--hair);border-left:4px solid var(--forest);border-radius:3px;padding:var(--space-4);margin:0 0 var(--space-5);max-width:62ch}
+.os-meta div{margin:0 0 var(--space-2)}
+.os-meta div:last-child{margin-bottom:0}
+.os-meta b{display:block;color:var(--forest);font-weight:800}
+.os-meta .chips span{display:inline-block;background:var(--cream-deep);border-radius:3px;padding:2px var(--space-2);margin:2px var(--space-1) 2px 0}
+.os-article figure{margin:var(--space-5) 0;max-width:680px}
+.os-article figure img{display:block;width:100%;height:auto;border-radius:3px}
+.os-article figcaption{font-size:18px;color:var(--muted);margin-top:var(--space-2)}
+.os-note{background:var(--cream-deep);border-left:4px solid var(--rust);border-radius:3px;padding:var(--space-4);max-width:62ch}
+.os-article details{border:1px solid var(--hair);border-radius:3px;padding:var(--space-3) var(--space-4);margin:0 0 var(--space-3);background:var(--cream-light);max-width:62ch}
+.os-article summary{cursor:pointer;font-weight:700;color:var(--forest);min-height:32px}
+.os-article details p{margin:var(--space-3) 0 0}
+.os-article .src{color:var(--muted)}
+.os-top{margin:var(--space-5) 0 0}
+.os-video{display:block;width:100%;max-width:360px;height:auto;border-radius:3px;margin:var(--space-4) 0;background:var(--forest)}
+.os-bar{
+  position:fixed;left:0;right:0;bottom:0;z-index:40;
+  background:var(--forest);color:var(--cream);
+  padding:var(--space-3) var(--space-4) calc(var(--space-3) + env(safe-area-inset-bottom));
+  box-shadow:0 -2px 0 rgba(24,28,27,.15);
+}
+.os-bar-row{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-2);max-width:680px;margin:0 auto;align-items:center}
+.os-bar-q{grid-column:1/-1;margin:0;font-weight:700;color:var(--cream)}
+.os-approve,.os-change{display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:3px;font-weight:800;text-decoration:none;text-align:center;padding:0 var(--space-3)}
+.os-approve{background:var(--orange);color:var(--charcoal);border:2px solid var(--cream)}
+.os-approve:hover{background:#ff5f18;color:var(--charcoal)}
+.os-change{background:var(--cream-light);color:var(--forest);border:2px solid var(--cream-light)}
+.os-change:hover{background:var(--cream-deep);color:var(--forest)}
+.os-bar-status{max-width:680px;margin:0 auto;color:var(--cream);font-weight:700}
+.os-bar-status:empty{display:none}
+.os-bar-panel{max-width:680px;margin:0 auto var(--space-3)}
+.os-bar-panel form{display:flex;flex-direction:column;gap:var(--space-2)}
+.os-bar-panel label{font-weight:700;color:var(--cream)}
+.os-bar-panel .optional{font-weight:500;color:#cbbfb3}
+.os-bar-panel textarea,.os-bar-panel input{font:inherit;font-size:18px;padding:10px 12px;border:2px solid var(--cream);border-radius:3px;background:var(--cream);color:var(--charcoal)}
+.os-bar-panel textarea:focus-visible,.os-bar-panel input:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.os-send{min-height:56px;padding:0 var(--space-5);font:inherit;font-size:18px;font-weight:800;background:var(--orange);color:var(--charcoal);border:2px solid var(--cream);border-radius:3px;cursor:pointer}
+.os-send:hover{background:#ff5f18}
+.os-bar a:focus-visible,.os-bar button:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+body:has(.os-bar) footer{padding-bottom:calc(44px + 150px)}
+@media (min-width:760px){
+  .os-bar-row{grid-template-columns:1fr auto auto;gap:var(--space-3)}
+  .os-bar-q{grid-column:auto;font-size:20px}
+  .os-approve,.os-change{min-width:200px}
+}

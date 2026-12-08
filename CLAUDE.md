@@ -691,3 +691,26 @@ counts as real interest, the clearest sign of a real visitor. They come from
 booking links in `CallButton.astro`, `about.astro` and `contact.astro`. They
 are plain HTML attributes and add no script. Any new booking or trial button
 gets the same attribute.
+
+**Client preview pages (Dec 8 2026, Christopher's direct request: "I'm making
+a preview page... with my branding. Trying to get their approval... Allow them
+to resend me an email in the fixed footer").** `/preview/once-safe-foundation/`
+(`src/pages/preview/once-safe-foundation.astro`, files in
+`public/preview/once-safe-foundation/`) shows Once Safe Foundation its four
+draft articles, the keyword table, and the 20-second short, inside this
+site's header, footer, and type. It is a private review page for that client:
+`noindex, nofollow`, left out of `sitemap.xml.ts`, and linked from nowhere on
+the site; Christopher sends the link himself. It shows Once Safe's name only
+to Once Safe, so it is outside the section 12 rule about naming clients in
+public; Once Safe joins the public client list only after they give written
+permission. The articles' Unsplash photos are their content, a named
+exception to the no-stock-photo rule for this page only. A fixed forest bar
+at the bottom (`.os-bar`) asks "Happy with these?" with "Approve" and "Ask for
+changes". Approve sends Christopher an email through the same Splitforms key
+the contact form uses (subject "Once Safe preview: Approved"); Ask for changes
+opens a short note box (with an optional reply email) and sends "Once Safe
+preview: Changes requested". If Splitforms fails, each button falls back to a
+prefilled email to christopher@theweb3family.com. That small inline script is
+a named exception to the zero-JavaScript rule, scoped to preview pages. The
+buttons carry `preview_approve` and `preview_changes` for PostHog. For a new
+client preview, copy this page and its folder and change the content.

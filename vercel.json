@@ -11,6 +11,7 @@
     { "source": "/articles/how-much-should-a-small-nonprofit-spend-on-a-website/", "destination": "/articles/nonprofit-website-cost/", "permanent": true }
   ],
   "headers": [
-    { "source": "/api/subscribe", "headers": [{ "key": "Cache-Control", "value": "no-store" }] }
+    { "source": "/api/subscribe", "headers": [{ "key": "Cache-Control", "value": "no-store" }] },
+    { "source": "/preview/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive" }, { "key": "Cache-Control", "value": "no-store" }] }
   ]
 }

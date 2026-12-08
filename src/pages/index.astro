@@ -43,19 +43,19 @@ const clients = [
 const faqs = [
   {
     q: 'How does the free trial work?',
-    a: 'You get two full weeks of the Family Package. Your card is saved through Stripe, and billing starts on day 15. Cancel before then and you pay nothing.',
+    a: 'You get two weeks of the Family Package. Your card is saved through Stripe and billing starts on day 15. Cancel before then and you pay nothing.',
   },
   {
-    q: "What if I'm new to all this tech?",
-    a: "You know your mission and your people. That's all we need. If you can answer a call or open a link, we handle the rest.",
+    q: 'What do you need from me?',
+    a: 'Just your thoughts. You tell us your mission and we handle the rest.',
   },
   {
     q: 'Who owns what you make?',
-    a: "You do. Every page, post, video and file lives in your nonprofit's own accounts and Google Drive.",
+    a: "You do. Everything lives in your nonprofit's own accounts and Google Drive.",
   },
   {
     q: 'How does cancelling work?',
-    a: 'Month to month. Cancel anytime and keep everything we created.',
+    a: 'Month to month. Cancel anytime and keep everything we made.',
   },
 ].filter((item) => item.a);
 
@@ -81,16 +81,16 @@ const weekdays = ['M', 'T', 'W', 'T'];
       <span><b>Christopher Clarke</b><span>Creative Studio for Nonprofits</span></span>
     </a>
 
-    <h1>You can see it. Now everyone else will too.</h1>
+    <h1>We help you share your nonprofit&rsquo;s mission.</h1>
 
-    <p class="hero-sub">You bring the vision for your nonprofit. We turn it into something real, one finished piece every Friday.</p>
+    <p class="hero-sub">With progress shared to you and your team every Friday.</p>
 
     <p class="hero-price"><span class="hero-price-num">$495/mo</span> after a free 2-week trial.</p>
 
     <a class="cta hero-cta" {...callLink} data-ph-capture-attribute-placement="hero" data-hides-bar>
-      <span>See what your first Friday looks like</span>
+      <span>Book a free 15-minute call</span>
     </a>
-    <p class="hero-note">A free 15-minute call with Christopher. Nothing to pay.</p>
+    <p class="hero-note">Talk with Christopher about your mission. It&rsquo;s free.</p>
   </div>
 </div>
 
@@ -113,7 +113,7 @@ const weekdays = ['M', 'T', 'W', 'T'];
 <section class="band work" aria-labelledby="work-heading">
   <div class="wrap">
     <h2 id="work-heading">Nonprofits we've <span class="work-u">worked with</span></h2>
-    <p class="work-sub">Each one started as a picture in a founder&rsquo;s head. Now anyone can see it.</p>
+    <p class="work-sub">These founders share their missions with these sites every day.</p>
     <div class="work-grid">
       {clients.map((client) => (
         <article class="work-card">
@@ -137,7 +137,7 @@ const weekdays = ['M', 'T', 'W', 'T'];
 <section id="booking" class="ink ink-watermark">
   <div class="wrap">
     <h2>Available Packages</h2>
-    <p class="packages-intro">Pick how much support you want. Month to month, and everything stays yours.</p>
+    <p class="packages-intro">Pick how much help you want. Stay month to month and keep everything we make.</p>
 
     <div class="price-cards">
       <article class="price-card p1">
@@ -218,61 +218,61 @@ const weekdays = ['M', 'T', 'W', 'T'];
 
 <section class="section-tight">
   <div class="wrap">
-    <h2>Everything your vision needs to be seen</h2>
+    <h2>Everything you need to share your mission</h2>
     <div class="info-cards info-cards--six">
       <div class="info-card">
         <svg class="info-icon" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="4" y="7" width="32" height="26" rx="2"/><path d="M4 15h32M9 11h.01M13 11h.01"/></svg>
         <h3>Website</h3>
-        <p>When someone looks you up, they find the mission you see.</p>
+        <p>Send people one link that tells your whole story.</p>
       </div>
       <div class="info-card">
         <svg class="info-icon" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M20 33S6 24.5 6 15a7.5 7.5 0 0 1 14-3.7A7.5 7.5 0 0 1 34 15c0 9.500-14 18-14 18z"/></svg>
         <h3>Donation page</h3>
-        <p>A few taps, and a supporter&rsquo;s gift is done.</p>
+        <p>Supporters tap give and finish their gift in seconds.</p>
       </div>
       <div class="info-card">
         <svg class="info-icon" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="12" y="4" width="16" height="32" rx="3"/><path d="M18 31h4"/></svg>
         <h3>App</h3>
-        <p>Your program in people&rsquo;s pockets, like the Ask G-Pop mentoring app.</p>
+        <p>Put your program right on people&rsquo;s phones.</p>
       </div>
       <div class="info-card">
         <svg class="info-icon" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M7 9h26a2 2 0 0 1 2 2v15a2 2 0 0 1-2 2H17l-7 6v-6H7a2 2 0 0 1-2-2V11a2 2 0 0 1 2-2z"/></svg>
         <h3>Social media posts</h3>
-        <p>Fresh posts every week, so supporters see your mission in their feed.</p>
+        <p>Post every week so supporters see what you&rsquo;re doing.</p>
       </div>
       <div class="info-card">
         <svg class="info-icon" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="4" y="8" width="32" height="24" rx="2"/><path d="M17 15l8 5-8 5z"/></svg>
         <h3>Videos</h3>
-        <p>Your story in your voice, ready for your site and your socials.</p>
+        <p>Share your story in your own voice.</p>
       </div>
       <div class="info-card">
         <svg class="info-icon" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="5" y="6" width="30" height="21" rx="2"/><path d="M11 13h18M11 19h11M20 27v7M13 34h14"/></svg>
         <h3>Deck and brand book</h3>
-        <p>Materials you&rsquo;re proud to hand a funder.</p>
+        <p>Hand funders something you&rsquo;re proud of.</p>
       </div>
     </div>
-    <p class="section-note">Everything is saved to your nonprofit's own Google Drive.</p>
+    <p class="section-note">Everything lives in your nonprofit&rsquo;s own Google Drive.</p>
   </div>
 </section>
 
 <section class="band">
   <div class="wrap">
-    <h2>How it comes to life</h2>
+    <h2>How it works</h2>
     <ol class="steps">
       <li>
         <span class="step-num" aria-hidden="true">1</span>
-        <h3>Tell us what you see.</h3>
-        <p>A free 15-minute call. You describe the vision, and we ask good questions.</p>
+        <h3>Tell us your mission.</h3>
+        <p>Book a free 15-minute call and tell us what you want people to know.</p>
       </li>
       <li>
         <span class="step-num" aria-hidden="true">2</span>
-        <h3>Watch it take shape every Friday.</h3>
-        <p>One finished piece lands in your inbox and your Google Drive.</p>
+        <h3>Get something to share every Friday.</h3>
+        <p>A finished page or video or post shows up in your inbox.</p>
       </li>
       <li>
         <span class="step-num" aria-hidden="true">3</span>
-        <h3>Keep building, month to month.</h3>
-        <p>Each Friday adds to the last, until everyone can see what you saw.</p>
+        <h3>Keep sharing month to month.</h3>
+        <p>Every Friday adds to the last so more people see your mission.</p>
       </li>
     </ol>
     <ol class="log-timeline stops-timeline" aria-label="What the first six months look like">
@@ -280,27 +280,27 @@ const weekdays = ['M', 'T', 'W', 'T'];
         <span class="log-timeline-num" aria-hidden="true">1</span>
         <div>
           <p class="log-timeline-date">Week one</p>
-          <p class="log-timeline-text">You open a link on your phone, and your mission has a home.</p>
+          <p class="log-timeline-text">You text your board a link to your new home page.</p>
         </div>
       </li>
       <li class="log-timeline-item">
         <span class="log-timeline-num" aria-hidden="true">2</span>
         <div>
           <p class="log-timeline-date">Month one</p>
-          <p class="log-timeline-text">A donor asks where to learn more, and you send one link with pride.</p>
+          <p class="log-timeline-text">A donor asks about your work and you send them one link.</p>
         </div>
       </li>
       <li class="log-timeline-item">
         <span class="log-timeline-num" aria-hidden="true">3</span>
         <div>
           <p class="log-timeline-date">Month six</p>
-          <p class="log-timeline-text">Your site, videos, posts and deck all working together, and all yours.</p>
+          <p class="log-timeline-text">People find your mission on your site and in their feed every week.</p>
         </div>
       </li>
     </ol>
     <div class="steps-note">
       <img class="portrait steps-photo" src="/christopher.jpg" alt="Christopher Clarke" width="48" height="48" loading="lazy">
-      <p>Hi, I&rsquo;m Christopher. You text or call, and I pick up.</p>
+      <p>Hi, I&rsquo;m Christopher. Text or call me anytime and I&rsquo;ll pick up.</p>
     </div>
   </div>
 </section>
@@ -322,12 +322,12 @@ const weekdays = ['M', 'T', 'W', 'T'];
 
 <section class="band closing">
   <div class="wrap">
-    <h2>Ready to see it come to life?</h2>
-    <p class="closing-sub">Two weeks free. One finished piece every Friday.</p>
+    <h2>Ready to share your mission?</h2>
+    <p class="closing-sub">Two weeks free and something new to share every Friday.</p>
     <a class="cta" {...callLink} data-ph-capture-attribute-placement="closing" data-hides-bar>
-      <span>See what your first Friday looks like</span>
+      <span>Book a free 15-minute call</span>
     </a>
-    <p class="call-alt">Or call or text Christopher: <a href="tel:+13107036003" data-ph-capture-attribute-cta="call_tap">(310) 703-6003</a></p>
+    <p class="call-alt">Or call or text Christopher at <a href="tel:+13107036003" data-ph-capture-attribute-cta="call_tap">(310) 703-6003</a></p>
   </div>
 </section>
 </Base>

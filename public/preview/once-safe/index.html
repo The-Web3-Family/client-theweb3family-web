@@ -51,8 +51,35 @@ nav.tabs a[aria-current=true]{background:var(--accent);color:#fff;border-color:v
 <p class="ui" style="margin:0;color:var(--mute);font-size:.85rem">PREVIEW FOR ONCE SAFE FOUNDATION · DEC 2026</p>
 <h1>Your first four articles, and the short that goes with them</h1>
 <p class="intro">Tap a tab to read each article. Each one has its SEO title, keywords, photos, and a copy button.</p>
-<nav class="ui tabs" role="tablist"><a href="#signs">Article 1</a><a href="#report">Article 2</a><a href="#compact">Article 3</a><a href="#narc">Article 4</a><a href="#short">Short</a></nav>
+<nav class="ui tabs" role="tablist"><a href="#targets">Keywords</a><a href="#signs">Article 1</a><a href="#report">Article 2</a><a href="#compact">Article 3</a><a href="#narc">Article 4</a><a href="#short">Short</a></nav>
 
+<article id="targets">
+<h1>What each article targets</h1>
+<p class="intro">These are the Google searches each article is built to answer. "Searches a month" is how many people in the US type that phrase. "Difficulty" runs 0 to 100, and a low number means it is easier to rank. Source: DataForSEO, US, Google, Nov 2026.</p>
+<table>
+<tr><th>Article</th><th>Search phrase</th><th>Searches a month</th><th>Difficulty</th></tr>
+<tr><td rowspan="4">1 · Signs of therapist abuse</td><td>therapist abuse</td><td>390</td><td>12</td></tr>
+<tr><td>therapy abuse</td><td>390</td><td>15</td></tr>
+<tr><td>bad therapist signs</td><td>210</td><td>7</td></tr>
+<tr><td>toxic therapist</td><td>90</td><td>n/a</td></tr>
+<tr><td rowspan="4">2 · How to report a therapist</td><td>how to report a therapist</td><td>170</td><td>15</td></tr>
+<tr><td>report a therapist for unethical behavior</td><td>70</td><td>23</td></tr>
+<tr><td>file complaint against therapist</td><td>50</td><td>27</td></tr>
+<tr><td>how to report a therapist in california</td><td>30</td><td>n/a</td></tr>
+<tr><td rowspan="2">3 · Counseling Compact</td><td>counseling compact</td><td>5,400</td><td>3</td></tr>
+<tr><td>counseling compact states</td><td>1,000</td><td>22</td></tr>
+<tr><td rowspan="3">4 · Narcissistic therapist</td><td>narcissistic therapist</td><td>720</td><td>13</td></tr>
+<tr><td>therapist manipulation</td><td>30</td><td>9</td></tr>
+<tr><td>signs of a narcissistic therapist</td><td>20</td><td>6</td></tr>
+</table>
+<h2>Why these</h2>
+<ul>
+<li><b>Article 3</b> aims at the biggest search, "counseling compact," with only 3 out of 100 difficulty.</li>
+<li><b>Articles 1 and 4</b> reach people who are unsure if their therapist crossed a line.</li>
+<li><b>Article 2</b> reaches people ready to file a complaint.</li>
+<li><b>The short</b> sends viewers to article 1.</li>
+</ul>
+</article>
 <!-- ARTICLE 1 -->
 <article id="signs" data-title="Signs of Therapist Abuse: When Therapy Crosses a Line">
 <div class="meta">
@@ -264,7 +291,7 @@ nav.tabs a[aria-current=true]{background:var(--accent);color:#fff;border-color:v
 </article>
 </div>
 <script>
-(function(){var ids=['signs','report','compact','narc','short'];function show(){var h=(location.hash||'#signs').slice(1);if(ids.indexOf(h)<0)h='signs';ids.forEach(function(i){document.getElementById(i).classList.toggle('on',i===h)});document.querySelectorAll('nav.tabs a').forEach(function(a){a.setAttribute('aria-current',a.getAttribute('href')==='#'+h?'true':'false')});window.scrollTo(0,0)}window.addEventListener('hashchange',show);show()})();
+(function(){var ids=['targets','signs','report','compact','narc','short'];function show(){var h=(location.hash||'#targets').slice(1);if(ids.indexOf(h)<0)h='targets';ids.forEach(function(i){document.getElementById(i).classList.toggle('on',i===h)});document.querySelectorAll('nav.tabs a').forEach(function(a){a.setAttribute('aria-current',a.getAttribute('href')==='#'+h?'true':'false')});window.scrollTo(0,0)}window.addEventListener('hashchange',show);show()})();
 
 (function(){
   function say(btn,msg){var o=btn.textContent;btn.textContent=msg;setTimeout(function(){btn.textContent=o},1600)}

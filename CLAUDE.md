@@ -692,54 +692,82 @@ booking links in `CallButton.astro`, `about.astro` and `contact.astro`. They
 are plain HTML attributes and add no script. Any new booking or trial button
 gets the same attribute.
 
-**Homepage first two phone screens and the phone bottom bar (Dec 6 2026,
-Christopher's "W3F Site Update Build Brief", approved by him on Dec 6).**
-This replaces the Nov 25 hero, the "portrait before any claim" order in
-section 5 item 2, and the "no sticky elements" notes in section 10.
-- **Hero** (rebuilt Dec 7 from the brief's revised "Screen one" after
-  Christopher asked on his phone, "No true information in the beginning?"):
-  a portrait row (`.hero-who`: the portrait as a 56px circle with a forest
-  ring, "Christopher Clarke" in bold, "Creative Studio for Nonprofits" in
-  rust); the headline "Websites and donation pages for small nonprofits." at
-  34px on phones; a proof strip (`.proof-strip`) of the three real client
-  screenshots (`/clients/*-800.jpg`), 120px tall, cropped to the top, forest
-  hair border, named Love Aid, Ask G-Pop, and Rap Frogs, each linking to its
-  case study; one line, "$495/mo" in IBM Plex Mono then "after a free 2-week
-  trial. A finished piece every Friday."; ONE full-width orange "Book a free
-  15-minute call" (`callLink`, `book_call`, placement `hero`); and the muted
-  line "A free chat with Christopher. Card details stay with you." The hero
-  carries no separate phone line and no chip row: the bottom bar's Call
-  button covers the phone. "Start free trial" lives in the packages section
-  and the footer only, so the first screen has exactly one action. At 390x844
-  the founder card's top edge peeks above the bottom bar, and at 390x664 (an
-  iPhone in Safari with its toolbars) the button still clears the bar. Phone
-  header padding is 12px.
-- **Screen two** (`.intro`, right after the hero): a founder card with the
-  portrait at 84px, "Hi, I'm Christopher." and "I've built websites for 20
-  years. Now our studio builds them for nonprofit founders, one Friday at a
-  time."; a forest price card, "$495 a month" in IBM Plex Mono with "After a
-  free 2-week trial. Month to month. Everything stays in your own Google
-  Drive." and a "See all packages" link to `#booking`; and the Love Aid
-  Foundation screenshot card, reusing the `.work-*` card. Love Aid Foundation
-  also stays in the "Nonprofits we've worked with" band lower down, since the
-  brief keeps everything below in its current order. On desktop (900px and
-  up) the three sit in one row.
+**Homepage: seven sections, each used once, and the phone bottom bar (Dec 6
+to Dec 8 2026, Christopher's "W3F Site Update Build Brief", approved by him on
+Dec 6 and Dec 7).** This replaces the Nov 25 section order, the "portrait
+before any claim" order in section 5 item 2, and the "no sticky elements"
+notes in section 10. Why, per the brief: half of phone visitors stop around
+41% of the page, so price, proof, and the button sit in the first stretch,
+and repeating one action beats offering several different ones. The order:
+1. **Hero:** a portrait row (`.hero-who`: the portrait as a 56px circle with
+   a forest ring, "Christopher Clarke" in bold, "Creative Studio for
+   Nonprofits" in rust); "Websites and donation pages for small
+   nonprofits." (34px on phones); "$495/mo" in IBM Plex Mono then "after a
+   free 2-week trial. A finished piece every Friday."; ONE full-width orange
+   "Book a free 15-minute call" (`callLink`, `book_call`, placement `hero`);
+   and "A free chat with Christopher. Card details stay with you." No phone
+   line and no chips: the bottom bar's Call button covers the phone. Phone
+   header padding is 12px. (A Dec 7 version had three small client
+   screenshots in the hero; the Dec 8 brief moved the client work to section
+   2 instead.)
+2. **Nonprofits we've worked with:** the `.work-*` screenshot cards, moved up.
+   On phones each screenshot is 160px tall.
+3. **Available Packages** (`id="booking"`), moved up. The Trial card keeps
+   "Start free trial" (`start_trial`); the Family Package and Coaching cards
+   both say "Book a free 15-minute call" (`book_call`). The "Need more
+   one-on-one time?" box stays.
+4. **What we build:** the four service cards, reworded: Website "Built to
+   earn donor, partner, and funder trust at first glance."; Donation page
+   "Clear, one-tap giving that helps supporters finish every gift."; Deck and
+   brand book "Grant-ready materials funders and partners take seriously.";
+   Videos "Warm, clear stories ready for your website and social channels.";
+   plus "Everything is saved to your nonprofit's own Google Drive." This
+   absorbs the old "Donors check your website before they give." section,
+   which is gone.
+5. **How it works** (on the `.band` ground for alternation): "Book a free
+   15-minute call" / "Tell us about your mission."; "Your first piece arrives
+   Friday" / "A finished page, deck, or video in your inbox."; "Keep going
+   month to month" / "Stay as long as it's working for you."; then a 48px
+   portrait beside "Hi, I'm Christopher. You text or call, and I pick up."
+   (`.steps-note`).
+6. **Have Questions?:** four answers (free trial, who owns the website,
+   cancelling, Web3 meaning), with the `FAQPage` data matching. "What do you
+   need from us?" left the homepage; /founders/ already ends with it.
+7. **Closing band:** "Ready to be found and funded?", "Two weeks free. A
+   finished piece every Friday.", the same orange "Book a free 15-minute
+   call" (placement `closing`), and "Or call or text Christopher: (310)
+   703-6003". Then the footer, as it is.
+Removed from the homepage: the "Hi, I'm Christopher" card, the "What it
+costs" card, the standalone Love Aid Foundation card, the "Donors check your
+website" section, and the closing "Start your 2-week free trial" button.
+`.founder-card` and `.price-peek` stay in `src/styles.css` for /start/ and
+/founders/.
 - **Phone bottom bar** (`.mobile-bar` in `Base.astro`, every page, below
   760px only): "Book a free call" (orange, two thirds, `callLink`,
-  `book_call`) and "Call" with a phone icon (cream with a forest border, one
-  third, `tel:`, tagged `call_tap`). Plain CSS, `position: fixed`, zero new
-  JavaScript, 56px tall buttons. The footer carries extra bottom padding on
-  phones so its last line sits above the bar. Christopher approved this
-  sticky bar directly; any other sticky element still needs its own request.
-- `.me` and `.reass` (the old hero's name line and checkmark list) are gone
-  from `src/styles.css`.
+  `book_call`, placement `bottom_bar`) and "Call" with a phone icon (one
+  third, `tel:`, `call_tap`, placement `bottom_bar`). 56px buttons. On the
+  homepage it stays hidden while the hero button or the closing button is on
+  screen (each carries `data-hides-bar`), so only one booking button shows at
+  a time; on every other page it appears after the first screen of
+  scrolling. It also hides while any form field has focus, so it never
+  covers what someone types (WCAG 2.4.11), and `html` carries
+  `scroll-padding-bottom` equal to its height. It slides with a 200ms
+  transform, which the sitewide `prefers-reduced-motion` rule turns off.
+  Hidden, it carries `inert`, so it leaves the tab order. The footer has
+  extra bottom padding on phones so its last line sits above the bar.
+  Christopher approved this sticky bar directly; any other sticky element
+  still needs its own request.
+- **The bar's script is a named exception to the zero-JavaScript rule in
+  section 9**, approved by Christopher on Dec 7 2026: one small inline
+  `IntersectionObserver` script right after the bar in `Base.astro`. Without
+  JavaScript the bar simply stays visible. No other page script comes with it.
 - **Click tracking:** every `tel:` and `sms:` link on the site carries
   `data-ph-capture-attribute-cta="call_tap"` (bottom bar, footer, the shared
   call buttons, About, Support, 404, Privacy, Contact), since phone taps count
   as real interest. Booking buttons also carry
-  `data-ph-capture-attribute-placement`: `hero` on the homepage hero button
-  and `bottom_bar` on the bar's two buttons, so PostHog can show which spot
-  gets used. Any new phone, text, or booking link gets the same attributes.
+  `data-ph-capture-attribute-placement`: `hero`, `closing`, and `bottom_bar`,
+  so PostHog can show which spot gets used. Any new phone, text, or booking
+  link gets the same attributes.
 
 **New page: /start/ (Dec 6 2026, Christopher's "W3F Site Update Build
 Brief", approved by him on Dec 6).** `src/pages/start.astro` is a one-page

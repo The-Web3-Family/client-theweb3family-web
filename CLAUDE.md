@@ -742,41 +742,54 @@ costs" card, the standalone Love Aid Foundation card, the "Donors check your
 website" section, and the closing "Start your 2-week free trial" button.
 `.founder-card` and `.price-peek` stay in `src/styles.css` for /start/ and
 /founders/.
-- **Homepage copy, "You can see it" (Dec 8 2026, approved by Christopher on
-  Dec 7; this copy wins over the section text above wherever they differ,
-  and it replaces the locked headline in section 5).** One story: the founder
-  already sees the vision, and we make it real one Friday at a time, until
-  everyone else can see it too. Used exactly as written:
-  - Hero: the portrait row now links to `/about/`; H1 "You can see it. Now
-    everyone else will too."; subhead "You bring the vision for your
-    nonprofit. We turn it into something real, one finished piece every
-    Friday."; "$495/mo" (IBM Plex Mono) "after a free 2-week trial."; button
-    "See what your first Friday looks like" (`book_call`, placement `hero`);
-    under it "A free 15-minute call with Christopher. Nothing to pay."
-  - Nonprofits we've worked with: subline "Each one started as a picture in a
-    founder's head. Now anyone can see it." On a 390px phone "See the full
+- **Homepage copy, "Share your nonprofit's mission" (Dec 8 2026, approved by
+  Christopher on Dec 7; the headline and subhead are his own words; this copy
+  wins over the section text above wherever they differ, and it replaces the
+  locked headline in section 5).** Every line points back to one idea: we
+  help founders share their nonprofit's mission. It replaced a same-day "You
+  can see it" draft. Written with one thought per sentence, plain words, real
+  objects (a link, a phone, an inbox), hand verbs (send, tap, post, hand), few
+  commas, and zero long dashes. Used exactly as written:
+  - Hero: the portrait row links to `/about/`; H1 "We help you share your
+    nonprofit's mission."; subhead "With progress shared to you and your team
+    every Friday."; "$495/mo" (IBM Plex Mono) "after a free 2-week trial.";
+    button "Book a free 15-minute call" (`book_call`, placement `hero`);
+    under it "Talk with Christopher about your mission. It's free."
+  - Nonprofits we've worked with: subline "These founders share their
+    missions with these sites every day." On a 390px phone "See the full
     story" and the client's site link share one line (`.link-arrow` keeps the
     arrows snug); on narrower phones the pair wraps.
-  - Available Packages: intro line "Pick how much support you want. Month to
-    month, and everything stays yours." Card copy unchanged.
-  - "Everything your vision needs to be seen": six cards (`.info-cards--six`,
-    3 x 2 on desktop): Website, Donation page, App (new phone-outline icon),
-    Social media posts (new speech-bubble icon), Videos, Deck and brand book,
-    each with the brief's one line, then the Google Drive line.
-  - "How it comes to life" (replaces "How it works"): "Tell us what you see.",
-    "Watch it take shape every Friday.", "Keep building, month to month.",
-    each with its line; then a three-stop timeline (Week one, Month one, Month
-    six) in the case-study timeline style (`.log-timeline.stops-timeline`,
-    stacked down the page on phones, across on desktop); then the portrait
-    line.
-  - Have Questions?: "How does the free trial work?", "What if I'm new to all
-    this tech?", "Who owns what you make?", "How does cancelling work?", with
-    the `FAQPage` data matching. "What does the Web3 in Web3 Family mean?"
-    moved to the About page, as its own short section before "Let's talk
-    about your mission".
-  - Closing band: "Ready to see it come to life?", "Two weeks free. One
-    finished piece every Friday.", "See what your first Friday looks like"
-    (placement `closing`), and the call-or-text line.
+  - Available Packages: intro line "Pick how much help you want. Stay month to
+    month and keep everything we make." Card copy unchanged.
+  - "Everything you need to share your mission": six cards
+    (`.info-cards--six`, 3 x 2 on desktop): Website "Send people one link that
+    tells your whole story."; Donation page "Supporters tap give and finish
+    their gift in seconds."; App (phone-outline icon) "Put your program right
+    on people's phones."; Social media posts (speech-bubble icon) "Post every
+    week so supporters see what you're doing."; Videos "Share your story in
+    your own voice."; Deck and brand book "Hand funders something you're proud
+    of."; then "Everything lives in your nonprofit's own Google Drive."
+  - How it works: "Tell us your mission." / "Book a free 15-minute call and
+    tell us what you want people to know."; "Get something to share every
+    Friday." / "A finished page or video or post shows up in your inbox.";
+    "Keep sharing month to month." / "Every Friday adds to the last so more
+    people see your mission."; then a three-stop timeline in the case-study
+    timeline style (`.log-timeline.stops-timeline`, stacked on phones, across
+    on desktop): Week one "You text your board a link to your new home page.",
+    Month one "A donor asks about your work and you send them one link.",
+    Month six "People find your mission on your site and in their feed every
+    week."; then the 48px portrait line "Hi, I'm Christopher. Text or call me
+    anytime and I'll pick up."
+  - Have Questions?: "How does the free trial work?", "What do you need from
+    me?" ("Just your thoughts. You tell us your mission and we handle the
+    rest."), "Who owns what you make?", "How does cancelling work?", with the
+    `FAQPage` data matching. "What does the Web3 in Web3 Family mean?" moved to
+    the About page, as its own short section before "Let's talk about your
+    mission".
+  - Closing band: "Ready to share your mission?", "Two weeks free and
+    something new to share every Friday.", "Book a free 15-minute call"
+    (placement `closing`), and "Or call or text Christopher at (310)
+    703-6003".
   - Buttons across the site: the header button (desktop and phone menu) reads
     "Book a free call"; the footer button reads "Book a free call" (`callLink`,
     placement `footer`) in place of "Start free trial". "Start free trial" now

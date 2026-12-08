@@ -3,7 +3,7 @@ import '@fontsource-variable/public-sans/wght.css';
 import '@fontsource-variable/public-sans/wght-italic.css';
 import '@fontsource/ibm-plex-mono/600.css';
 import '../styles.css';
-import { trialLink, callLink } from '../site';
+import { callLink } from '../site';
 
 interface Props {
   title: string;
@@ -124,7 +124,7 @@ const person = `{
       <a href="/about/">About</a>
       <a href="/articles/">Articles</a>
       <a href="/contact/">Contact</a>
-      <a class="nav-cta" {...callLink}>Book a call</a>
+      <a class="nav-cta" {...callLink}>Book a free call</a>
     </nav>
     <details class="nav-menu">
       <summary class="nav-toggle" aria-label="Menu">
@@ -135,7 +135,7 @@ const person = `{
         <a href="/about/">About</a>
         <a href="/articles/">Articles</a>
         <a href="/contact/">Contact</a>
-        <a class="nav-cta" {...callLink}>Book a call</a>
+        <a class="nav-cta" {...callLink}>Book a free call</a>
       </nav>
     </details>
   </div>
@@ -184,8 +184,8 @@ const person = `{
       <p class="footer-line"><a href="https://rapfrogs.online" target="_blank" rel="noopener">rapfrogs.online<span class="link-out-icon" aria-hidden="true">&#8599;</span></a></p>
     </div>
     <div class="footer-cta actions">
-      <a class="cta" {...trialLink}>
-        <span>Start free trial</span>
+      <a class="cta" {...callLink} data-ph-capture-attribute-placement="footer">
+        <span>Book a free call</span>
       </a>
       <p class="call-alt">or call or text at <a href="tel:+13107036003" data-ph-capture-attribute-cta="call_tap">(310) 703-6003</a></p>
       <p class="call-alt">or <a href="mailto:christopher@theweb3family.com?subject=Booking%20a%20call">email directly</a></p>

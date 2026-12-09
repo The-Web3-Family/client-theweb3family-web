@@ -794,6 +794,17 @@ website" section, and the closing "Start your 2-week free trial" button.
     "Book a free call"; the footer button reads "Book a free call" (`callLink`,
     placement `footer`) in place of "Start free trial". "Start free trial" now
     lives only on the Trial package card.
+- **Dec 9 2026 edits (Christopher's direct request, over the copy above):**
+  the line under his name in the hero reads "Creative studio for your
+  nonprofit" (hero only; the footer, `<title>`, and schema keep "Creative
+  Studio for Nonprofits"); the line under the hero button reads "Talk with me
+  about your mission. It's free."; the client band heading reads "Nonprofits
+  we're working with." (he typed "Nonprofit's", read as the same stray
+  apostrophe fixed once before in section 5); and the whole "How it works"
+  section (three steps, the Week one / Month one / Month six timeline, and the
+  portrait line) is gone, with its CSS (`.steps`, `.stops-timeline`,
+  `.steps-note`, `.steps-photo`). The six build cards now sit on the `.band`
+  ground so the page still alternates: hero, band, ink, band, plain, band.
 - **Phone bottom bar** (`.mobile-bar` in `Base.astro`, every page, below
   760px only): "Book a free call" (orange, two thirds, `callLink`,
   `book_call`, placement `bottom_bar`) and "Call" with a phone icon (one

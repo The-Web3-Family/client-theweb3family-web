@@ -805,6 +805,16 @@ website" section, and the closing "Start your 2-week free trial" button.
   portrait line) is gone, with its CSS (`.steps`, `.stops-timeline`,
   `.steps-note`, `.steps-photo`). The six build cards now sit on the `.band`
   ground so the page still alternates: hero, band, ink, band, plain, band.
+  Same day, a second round: the hero line is title case, "Creative Studio
+  for Your Nonprofit"; the orange underline covers "we're working with." in
+  the client heading; and a spacing pass made every section symmetric. Each
+  content section has 48px above and below its content on phones and 96px
+  from 760px up (`--gap`); the hero has 24px on phones and 64px from 760px
+  up, kept tighter so the button stays on the first screen. The build cards
+  had lost their top padding (`.section-tight`, made for a section that
+  follows one of the same color) and sat flush against the forest packages
+  band; that class is gone. The closing line under the last button no longer
+  adds 14px of extra space at the bottom.
 - **Phone bottom bar** (`.mobile-bar` in `Base.astro`, every page, below
   760px only): "Book a free call" (orange, two thirds, `callLink`,
   `book_call`, placement `bottom_bar`) and "Call" with a phone icon (one

@@ -821,3 +821,24 @@ website" section, and the closing "Start your 2-week free trial" button.
   so PostHog can show which spot gets used. Any new phone, text, or booking
   link gets the same attributes.
 
+**Client preview pages (Dec 8 2026, Christopher's direct request).**
+`/preview/once-safe/` (`public/preview/once-safe/index.html`, a static page
+with its own photos and video) shows Once Safe Foundation the short and its
+four draft articles as tabs (Short first and open by default; the keyword tab
+was removed on Dec 9 on Christopher's request), in Once Safe's own purple,
+with the W3F logo at the top. It is a private review page: `noindex` in the
+page and an `X-Robots-Tag` header for `/preview/*` in `vercel.json`, out of
+the sitemap, linked from nowhere; Christopher sends the link himself. Since it
+shows Once Safe's name only to Once Safe, it sits outside the section 12 rule
+about naming clients in public. A fixed bar at the bottom asks "What do you
+think?" with two plain email links, "I like it" and "Can you switch it up?",
+each opening the visitor's email app with a message to
+christopher@theweb3family.com already filled in. Christopher asked for plain
+email links only (no form service, so nothing arrives unless the client sends
+it). The page's small inline scripts (tabs, copy buttons) are a named
+exception to the zero-JavaScript rule for preview pages. Wide tables scroll
+inside their own box on phones. The short carries a poster thumbnail
+(`video/short-thumbnail.jpg`, 1080x1920: the boardwalk sunrise photo, "3 signs
+your therapist crossed a line" in Public Sans, a Once Safe purple label, and
+"20 seconds" and oncesafe.org kept above the player controls). For a new
+client preview, copy the folder and change the content and colors.

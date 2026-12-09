@@ -694,8 +694,9 @@ gets the same attribute.
 
 **Client preview pages (Dec 8 2026, Christopher's direct request).**
 `/preview/once-safe/` (`public/preview/once-safe/index.html`, a static page
-with its own photos and video) shows Once Safe Foundation its four draft
-articles, the keyword table, and the short as tabs, in Once Safe's own purple,
+with its own photos and video) shows Once Safe Foundation the short and its
+four draft articles as tabs (Short first and open by default; the keyword tab
+was removed on Dec 9 on Christopher's request), in Once Safe's own purple,
 with the W3F logo at the top. It is a private review page: `noindex` in the
 page and an `X-Robots-Tag` header for `/preview/*` in `vercel.json`, out of
 the sitemap, linked from nowhere; Christopher sends the link himself. Since it
@@ -707,5 +708,8 @@ christopher@theweb3family.com already filled in. Christopher asked for plain
 email links only (no form service, so nothing arrives unless the client sends
 it). The page's small inline scripts (tabs, copy buttons) are a named
 exception to the zero-JavaScript rule for preview pages. Wide tables scroll
-inside their own box on phones. For a new client preview, copy the folder and
-change the content and colors.
+inside their own box on phones. The short carries a poster thumbnail
+(`video/short-thumbnail.jpg`, 1080x1920: the boardwalk sunrise photo, "3 signs
+your therapist crossed a line" in Public Sans, a Once Safe purple label, and
+"20 seconds" and oncesafe.org kept above the player controls). For a new
+client preview, copy the folder and change the content and colors.

@@ -36,7 +36,7 @@ button{font:600 1rem system-ui,sans-serif;padding:12px 18px;min-height:48px;bord
 .src{font:1rem/1.5 system-ui,sans-serif;color:var(--mute)}
 table{border-collapse:collapse;width:100%;font:1rem/1.4 system-ui,sans-serif}
 td,th{border:1px solid var(--line);padding:8px 10px;text-align:left}
-video{width:100%;max-width:360px;border-radius:12px;display:block;margin:16px 0}
+video{width:100%;max-width:360px;height:auto;border-radius:12px;display:block;margin:16px 0;background:#241a40}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 img.w3f{width:240px;max-width:70%;height:auto;display:block;margin:8px 0 0}
 article{display:none}
@@ -64,36 +64,9 @@ body{padding-bottom:140px}
 <p class="ui" style="margin:6px 0 0;color:var(--mute)">Prepared for Once Safe Foundation</p>
 <p class="ui" style="margin:0;color:var(--mute);font-size:.85rem">PREVIEW FOR ONCE SAFE FOUNDATION · DEC 2026</p>
 <h1>Your first four articles, and the short that goes with them</h1>
-<p class="intro">Tap a tab to read each article. Each one has its SEO title, keywords, photos, and a copy button. When you are ready, tap a button at the bottom of your screen to email Christopher.</p>
-<nav class="ui tabs" role="tablist"><a href="#targets">Keywords</a><a href="#signs">Article 1</a><a href="#report">Article 2</a><a href="#compact">Article 3</a><a href="#narc">Article 4</a><a href="#short">Short</a></nav>
+<p class="intro">Start with the short video, then tap a tab to read each article. Each one has its SEO title, keywords, photos, and a copy button. When you are ready, tap a button at the bottom of your screen to email Christopher.</p>
+<nav class="ui tabs" role="tablist"><a href="#short">Short</a><a href="#signs">Article 1</a><a href="#report">Article 2</a><a href="#compact">Article 3</a><a href="#narc">Article 4</a></nav>
 
-<article id="targets">
-<h1>What each article targets</h1>
-<p class="intro">These are the Google searches each article is built to answer. "Searches a month" is how many people in the US type that phrase. "Difficulty" runs 0 to 100, and a low number means it is easier to rank. Source: DataForSEO, US, Google, Nov 2026.</p>
-<table>
-<tr><th>Article</th><th>Search phrase</th><th>Searches a month</th><th>Difficulty</th></tr>
-<tr><td rowspan="4">1 · Signs of therapist abuse</td><td>therapist abuse</td><td>390</td><td>12</td></tr>
-<tr><td>therapy abuse</td><td>390</td><td>15</td></tr>
-<tr><td>bad therapist signs</td><td>210</td><td>7</td></tr>
-<tr><td>toxic therapist</td><td>90</td><td>n/a</td></tr>
-<tr><td rowspan="4">2 · How to report a therapist</td><td>how to report a therapist</td><td>170</td><td>15</td></tr>
-<tr><td>report a therapist for unethical behavior</td><td>70</td><td>23</td></tr>
-<tr><td>file complaint against therapist</td><td>50</td><td>27</td></tr>
-<tr><td>how to report a therapist in california</td><td>30</td><td>n/a</td></tr>
-<tr><td rowspan="2">3 · Counseling Compact</td><td>counseling compact</td><td>5,400</td><td>3</td></tr>
-<tr><td>counseling compact states</td><td>1,000</td><td>22</td></tr>
-<tr><td rowspan="3">4 · Narcissistic therapist</td><td>narcissistic therapist</td><td>720</td><td>13</td></tr>
-<tr><td>therapist manipulation</td><td>30</td><td>9</td></tr>
-<tr><td>signs of a narcissistic therapist</td><td>20</td><td>6</td></tr>
-</table>
-<h2>Why these</h2>
-<ul>
-<li><b>Article 3</b> aims at the biggest search, "counseling compact," with only 3 out of 100 difficulty.</li>
-<li><b>Articles 1 and 4</b> reach people who are unsure if their therapist crossed a line.</li>
-<li><b>Article 2</b> reaches people ready to file a complaint.</li>
-<li><b>The short</b> sends viewers to article 1.</li>
-</ul>
-</article>
 <!-- ARTICLE 1 -->
 <article id="signs" data-title="Signs of Therapist Abuse: When Therapy Crosses a Line">
 <div class="meta">
@@ -293,7 +266,7 @@ body{padding-bottom:140px}
 <article id="short">
 <h1>The short that goes with article 1</h1>
 <p>"Signs of Therapist Abuse" fits a short best: three clear signs read well on screen, and the end card sends viewers to the guide. Here is the 20-second vertical video, ready to post.</p>
-<video controls playsinline preload="metadata" src="/preview/once-safe/video/short-signs-of-therapist-abuse.mp4"></video>
+<video controls playsinline preload="metadata" poster="/preview/once-safe/video/short-thumbnail.jpg" width="1080" height="1920" src="/preview/once-safe/video/short-signs-of-therapist-abuse.mp4"></video>
 <div class="meta">
 <div><b>Voiceover</b>Mia, a warm narration voice (ElevenLabs)</div>
 <div><b>Visuals</b>Slow zoom on free Unsplash photos, captions on screen, end card with oncesafe.org</div>
@@ -305,7 +278,7 @@ body{padding-bottom:140px}
 </article>
 </div>
 <script>
-(function(){var ids=['targets','signs','report','compact','narc','short'];function show(){var h=(location.hash||'#targets').slice(1);if(ids.indexOf(h)<0)h='targets';ids.forEach(function(i){document.getElementById(i).classList.toggle('on',i===h)});document.querySelectorAll('nav.tabs a').forEach(function(a){a.setAttribute('aria-current',a.getAttribute('href')==='#'+h?'true':'false')});window.scrollTo(0,0)}window.addEventListener('hashchange',show);show()})();
+(function(){var ids=['short','signs','report','compact','narc'];function show(){var h=(location.hash||'#short').slice(1);if(ids.indexOf(h)<0)h='short';ids.forEach(function(i){document.getElementById(i).classList.toggle('on',i===h)});document.querySelectorAll('nav.tabs a').forEach(function(a){a.setAttribute('aria-current',a.getAttribute('href')==='#'+h?'true':'false')});window.scrollTo(0,0)}window.addEventListener('hashchange',show);show()})();
 
 (function(){
   function say(btn,msg){var o=btn.textContent;btn.textContent=msg;setTimeout(function(){btn.textContent=o},1600)}

@@ -967,3 +967,15 @@ and start a free 2-week trial on our homepage" became "See how it works and
 start a free 2-week trial on our homepage." Every fact and source line stays
 word for word. The guide's FAQ answer "I charge my nonprofit clients as
 little as $200 for a website" stays as written for now, waiting on his call.
+
+**Scheduled publishing (Dec 10 2026, Christopher's direct request).**
+`.github/workflows/scheduled-publish.yml` runs every 12 hours (midnight and
+noon UTC, which is 4 PM and 4 AM Pacific) and can also be run by hand from
+the Actions tab. It merges every open, non-draft pull request that carries
+the `scheduled-publish` label once the date on its `Publish on: YYYY-MM-DD`
+line (in the pull request description, Pacific time) has arrived. Merging to
+main deploys through Vercel as usual, so a scheduled article goes live about
+4 AM Pacific on its date. One article goes in one pull request, and each
+article's `date` front matter matches its publish date. To hold an article,
+remove the label or turn the pull request into a draft. To publish one early,
+merge it by hand.

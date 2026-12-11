@@ -1,6 +1,6 @@
 ---
 title: What Should a Nonprofit Donation Receipt Say? A Free Template for 2026
-date: 2026-12-14T12:00:00Z
+date: 2026-12-13T12:00:00Z
 description: "The IRS rules for nonprofit donation receipts in plain words: the $250 rule, the $75 rule, timing, and a free template you can copy."
 summary: "A donor needs a written receipt from you to deduct any single gift of $250 or more. It must show the amount and say whether you gave anything back. For payments over $75 where the donor gets something, like a dinner, you must tell them what it was worth. Email receipts work."
 keyword: donation receipt template

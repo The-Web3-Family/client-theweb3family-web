@@ -4,6 +4,9 @@ date: 2026-12-20T12:00:00Z
 description: "What video production costs in 2026, from a freelancer's filming day to an animated explainer, and how a small nonprofit can make video for less."
 summary: "In 2026, a freelance videographer charges about $600 to $1,200 per filming day, and a production company about $2,500 to $8,000. A 60-second animated nonprofit video starts around $2,400. With photos of your own place and today's editing tools, a small nonprofit can make steady video for far less."
 keyword: nonprofit video production
+image: /images/articles/nonprofit-video-production.jpg
+imageAlt: 'A nonprofit founder giving an interview to a phone on a small tripod.'
+imageCaption: 'Illustration created with AI.'
 ---
 *By Christopher Clarke, founder of The Web3 Family · Inglewood, Los Angeles · December 2026*
 

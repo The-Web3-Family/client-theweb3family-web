@@ -935,3 +935,15 @@ call" button (`BookCall.astro`) stays as it is.
 description and its "What does it cost?" answer (shown on the page and
 repeated in its FAQ data) both read "Plans start at $495 a month, with a
 free 2-week trial."
+
+**Scheduled publishing (Dec 10 2026, Christopher's direct request).**
+`.github/workflows/scheduled-publish.yml` runs every 12 hours (midnight and
+noon UTC, which is 4 PM and 4 AM Pacific) and can also be run by hand from
+the Actions tab. It merges every open, non-draft pull request that carries
+the `scheduled-publish` label once the date on its `Publish on: YYYY-MM-DD`
+line (in the pull request description, Pacific time) has arrived. Merging to
+main deploys through Vercel as usual, so a scheduled article goes live about
+4 AM Pacific on its date. One article goes in one pull request, and each
+article's `date` front matter matches its publish date. To hold an article,
+remove the label or turn the pull request into a draft. To publish one early,
+merge it by hand.

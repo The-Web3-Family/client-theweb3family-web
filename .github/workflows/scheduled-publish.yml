@@ -1,0 +1,35 @@
+name: Scheduled publish
+
+on:
+  schedule:
+    - cron: "0 0,12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  merge-due:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Merge pull requests whose publish date has arrived
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          today=$(TZ=America/Los_Angeles date +%F)
+          echo "Today in Los Angeles: $today"
+          gh pr list --repo "$REPO" --label scheduled-publish --state open --limit 100 \
+            --json number,body,isDraft \
+            --jq '.[] | select(.isDraft | not) | [.number, (try ((.body // "") | capture("Publish on: (?<d>[0-9]{4}-[0-9]{2}-[0-9]{2})").d) catch "")] | @tsv' |
+          while IFS=$'\t' read -r num day; do
+            if [ -z "$day" ]; then
+              echo "PR #$num has no Publish on date, skipping"
+            elif [[ "$day" > "$today" ]]; then
+              echo "PR #$num waits for $day"
+            else
+              echo "PR #$num is due ($day), merging"
+              gh pr merge "$num" --repo "$REPO" --merge || echo "PR #$num could not be merged"
+            fi
+          done

@@ -4,6 +4,9 @@ date: 2026-12-24T12:00:00Z
 description: "What Wix, Squarespace and Webflow cost a nonprofit in 2026, the catch in Webflow's nonprofit discount, and when to have someone build it for you."
 summary: "In 2026, Wix runs $17 to $159 a month and Squarespace $19 to $99 a month, billed yearly. Webflow gives nonprofits 50% off its Premium Site plan for 12 months, then it renews at full price. We recommend having someone build it, so the founder's time goes to the mission."
 keyword: nonprofit website builder
+image: /images/articles/nonprofit-website-builder.jpg
+imageAlt: 'A messy desk of sticky notes and cables beside a tidy laptop showing a finished website.'
+imageCaption: 'Illustration created with AI.'
 ---
 *By Christopher Clarke, founder of The Web3 Family · Inglewood, Los Angeles · December 2026*
 

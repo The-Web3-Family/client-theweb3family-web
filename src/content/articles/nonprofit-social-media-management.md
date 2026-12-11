@@ -1,6 +1,6 @@
 ---
 title: How Often Should a Small Nonprofit Post on Social Media?
-date: 2026-12-22T12:00:00Z
+date: 2026-12-21T12:00:00Z
 description: "A simple social media plan for a small nonprofit: how often to post, which platform to start with, and why we start with YouTube."
 summary: "A small nonprofit can post two to three times a week and stay active in the algorithms. We start with YouTube, because it works with Google search and lets you do real keyword research. Approved nonprofits can also add clickable donation links inside their videos through the free YouTube Nonprofit Program."
 keyword: nonprofit social media management

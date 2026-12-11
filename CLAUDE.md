@@ -859,6 +859,20 @@ page is in `sitemap.xml.ts` and stays out of the nav menu. Social captions
 and link-in-bio point here with
 `theweb3family.com/start/?utm_source=<instagram|facebook|linkedin|youtube|tiktok>&utm_medium=social&utm_campaign=start`.
 
+**New page: /founders/ (Dec 6 2026, Christopher's "W3F Site Update Build
+Brief", approved by him on Dec 6).** `src/pages/founders.astro` speaks to
+people who started a nonprofit after a full career: the rust "For nonprofit
+founders" label, "You spent a career building something. Now it's your
+mission.", "You bring the vision. We handle the website, the donation page,
+and the videos, so people can find you and give."; "What you get" as four
+`--land` checkmark lines (`.check-list`); the founder card ("Hi, I'm
+Christopher." / "I work one on one with founders. You text or call, and I
+pick up."); "Common questions" with three answers in the homepage's
+`.faq-list` style plus a matching `FAQPage` JSON-LD block; and the shared
+`BookCall.astro` button and call-or-text line. The headline and lines are
+Christopher's placeholders and may change. The page is in `sitemap.xml.ts`
+and stays out of the nav menu.
+
 **Client preview pages (Dec 8 2026, Christopher's direct request).**
 `/preview/once-safe/` (`public/preview/once-safe/index.html`, a static page
 with its own photos and video) shows Once Safe Foundation the short and its
@@ -916,6 +930,11 @@ the phone bottom bar still read "Book a free 15-minute call."
 same card the homepage shows, on the page's plain cream ground. The
 `.price-peek` CSS is removed. The page's closing "Book a free 15-minute
 call" button (`BookCall.astro`) stays as it is.
+
+**/founders/ uses the same price line (Dec 11 2026).** The page's
+description and its "What does it cost?" answer (shown on the page and
+repeated in its FAQ data) both read "Plans start at $495 a month, with a
+free 2-week trial."
 
 **Scheduled publishing (Dec 10 2026, Christopher's direct request).**
 `.github/workflows/scheduled-publish.yml` runs every 12 hours (midnight and

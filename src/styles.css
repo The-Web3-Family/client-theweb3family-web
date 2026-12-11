@@ -560,6 +560,10 @@ footer p:last-child{margin-bottom:0}
 .client-lines span{color:var(--muted)}
 .book-call{max-width:420px}
 .book-call .call-alt{text-align:center}
+.check-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:var(--space-3);max-width:62ch}
+.check-list li{position:relative;padding-left:32px}
+.check-list li::before{content:"\2713";position:absolute;left:0;color:var(--land);font-weight:800}
+.founder-card--solo{max-width:620px}
 
 .mobile-bar{
   position:fixed;left:0;right:0;bottom:0;z-index:30;transition:transform .2s ease;

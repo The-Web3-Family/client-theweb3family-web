@@ -1,0 +1,81 @@
+---
+import Base from '../layouts/Base.astro';
+import BookCall from '../components/BookCall.astro';
+
+const title = "For Nonprofit Founders | The Web3 Family, Creative Studio for Nonprofits";
+const description = "You spent a career building something. Now it's your mission. A website, a donation page, and videos for your nonprofit. Plans start at $495 a month, with a free 2-week trial.";
+
+const gets = [
+  'A website donors can trust.',
+  "A donation page that's simple to use.",
+  'A finished piece every Friday.',
+  'Everything saved in your own Google Drive.',
+];
+
+const faqs = [
+  { q: 'What does it cost?', a: 'Plans start at $495 a month, with a free 2-week trial.' },
+  { q: 'Can I stop anytime?', a: "Yes. It's month to month, and you keep everything we made." },
+  { q: 'What do you need from me?', a: 'Just your thoughts.' },
+];
+
+const faqLd = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((item) => ({
+    '@type': 'Question',
+    name: item.q,
+    acceptedAnswer: { '@type': 'Answer', text: item.a },
+  })),
+}, null, 2).replace(/</g, '\\u003c');
+---
+<Base title={title} description={description}>
+<script is:inline type="application/ld+json" set:html={faqLd} />
+<section class="landing-top">
+  <div class="wrap">
+    <p class="hero-label">For nonprofit founders</p>
+    <h1>You spent a career building something. Now it&rsquo;s your mission.</h1>
+    <p class="subhead">You bring the vision. We handle the website, the donation page, and the videos, so people can find you and give.</p>
+  </div>
+</section>
+
+<section class="landing-section">
+  <div class="wrap">
+    <h2>What you get</h2>
+    <ul class="check-list">
+      {gets.map((line) => <li>{line}</li>)}
+    </ul>
+  </div>
+</section>
+
+<section class="landing-section">
+  <div class="wrap">
+    <div class="founder-card founder-card--solo">
+      <img class="portrait founder-photo" src="/christopher.jpg" alt="Christopher Clarke" width="84" height="84">
+      <div>
+        <p class="founder-hi">Hi, I&rsquo;m Christopher.</p>
+        <p>I work one on one with founders. You text or call, and I pick up.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="landing-section">
+  <div class="wrap">
+    <h2>Common questions</h2>
+    <div class="faq-list">
+      {faqs.map((item) => (
+        <div class="faq-item">
+          <h3>{item.q}</h3>
+          <p>{item.a}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="landing-section landing-end">
+  <div class="wrap">
+    <BookCall />
+  </div>
+</section>
+</Base>

@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
-import { trialLink, callLink } from '../site';
+import { callLink } from '../site';
+import CostCard from '../components/CostCard.astro';
 
 const title = "The Web3 Family | Websites and Donation Pages for LA Nonprofits";
 const description = "Your nonprofit deserves an online presence worth funding. Websites, donation pages, decks, brand books, and videos for small Los Angeles nonprofits. Start with a 2-week free trial.";
@@ -43,7 +44,7 @@ const clients = [
 const faqs = [
   {
     q: 'How does the free trial work?',
-    a: 'You get two weeks of the Family Package. Your card is saved through Stripe and billing starts on day 15. Cancel before then and you pay nothing.',
+    a: 'You get two weeks free. Your card is saved through Stripe, and billing starts on day 15. Cancel before then and you pay nothing.',
   },
   {
     q: 'What do you need from me?',
@@ -69,8 +70,6 @@ const faqLd = JSON.stringify({
   })),
 }, null, 2).replace(/</g, '\\u003c');
 
-const squiggle = 'M16 18 C26 16 36 16 45 16 C36 22 26 28 16 33 C26 32 36 31 45 31 C36 36 26 41 16 45 C26 44 36 43 45 43';
-const weekdays = ['M', 'T', 'W', 'T'];
 ---
 <Base title={title} description={description}>
 <script is:inline type="application/ld+json" set:html={faqLd} />
@@ -85,7 +84,7 @@ const weekdays = ['M', 'T', 'W', 'T'];
 
     <p class="hero-sub">With progress shared to you and your team every Friday.</p>
 
-    <p class="hero-price"><span class="hero-price-num">$495/mo</span> after a free 2-week trial.</p>
+    <p class="hero-price">Plans start at <span class="hero-price-num">$495</span> a month, with a free 2&#8209;week trial.</p>
 
     <a class="cta hero-cta" {...callLink} data-ph-capture-attribute-placement="hero" data-hides-bar>
       <span>Book a free 15-minute call</span>
@@ -136,83 +135,7 @@ const weekdays = ['M', 'T', 'W', 'T'];
 
 <section id="booking" class="ink ink-watermark">
   <div class="wrap">
-    <h2>Available Packages</h2>
-    <p class="packages-intro">Pick how much help you want. Stay month to month and keep everything we make.</p>
-
-    <div class="price-cards">
-      <article class="price-card p1">
-        <h3>Trial</h3>
-        <p class="price-card-desc">Try the full Family experience</p>
-        <p class="price-figure">
-          <span class="sr-only">Free for 2 weeks</span>
-          <span aria-hidden="true" class="fig-lining fig-word">Free</span>
-          <span aria-hidden="true" class="price-per">for 2 weeks</span>
-        </p>
-        <div class="price-tiles" aria-hidden="true">
-          {weekdays.map((day) => <span class="price-tile"><b>{day}</b></span>)}
-          <span class="price-tile lit"><b>F</b></span>
-        </div>
-        <ul class="price-features">
-          <li>A finished piece every Friday</li>
-          <li>Websites, donation pages, decks, brand books, and videos</li>
-          <li>Everything saved to your Google Drive</li>
-        </ul>
-        <a class="price-card-cta is-trial" {...trialLink}>Start free trial</a>
-        <p class="price-fine">Card on file through Stripe. Cancel before day 14 and pay nothing.</p>
-      </article>
-
-      <article class="price-card rec p1">
-        <span class="price-badge">Most popular</span>
-        <h3>Family Package</h3>
-        <p class="price-card-desc">Text and call anytime</p>
-        <p class="price-figure">
-          <span class="sr-only">495 dollars per month</span>
-          <span aria-hidden="true" class="fig-lining">$495</span>
-          <span aria-hidden="true" class="price-per">/ month</span>
-        </p>
-        <div class="price-tiles" aria-hidden="true">
-          {weekdays.map((day) => <span class="price-tile"><b>{day}</b></span>)}
-          <span class="price-tile lit"><b>F</b></span>
-        </div>
-        <ul class="price-features">
-          <li>A finished piece every Friday</li>
-          <li>Websites, donation pages, decks, brand books, and videos</li>
-          <li>Everything saved to your Google Drive</li>
-          <li>Month to month, cancel anytime</li>
-        </ul>
-        <a class="price-card-cta" {...callLink}>Book a free 15-minute call<span class="sr-only"> about the Family Package</span></a>
-      </article>
-
-      <article class="price-card p2">
-        <h3>Family Package + Coaching</h3>
-        <p class="price-card-desc">Dedicated one-on-one time</p>
-        <p class="price-figure">
-          <span class="sr-only">1,495 dollars per month</span>
-          <span aria-hidden="true" class="fig-lining">$1,495</span>
-          <span aria-hidden="true" class="price-per">/ month</span>
-        </p>
-        <div class="price-tiles" aria-hidden="true">
-          {weekdays.map((day, i) => (
-            <span class={`price-tile t${i}`}><svg class="price-sq" viewBox="0 0 60 60" focusable="false"><path d={squiggle}/></svg><b>{day}</b></span>
-          ))}
-          <span class="price-tile lit"><b>F</b></span>
-        </div>
-        <ul class="price-features">
-          <li>Everything in the Family Package</li>
-          <li>Dedicated one-on-one time with Christopher</li>
-          <li>Strategy for growth, funding, and visibility</li>
-        </ul>
-        <a class="price-card-cta" {...callLink}>Book a free 15-minute call<span class="sr-only"> about Family Package + Coaching</span></a>
-      </article>
-    </div>
-
-    <div class="price-more">
-      <div>
-        <h3>Need more one-on-one time?</h3>
-        <p>Extra coaching hours are available on any package.</p>
-      </div>
-      <a class="btn-cream" {...callLink}>Let's talk</a>
-    </div>
+    <CostCard placement="packages" />
   </div>
 </section>
 

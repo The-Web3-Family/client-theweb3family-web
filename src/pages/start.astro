@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import BookCall from '../components/BookCall.astro';
+import CostCard from '../components/CostCard.astro';
 
 const title = "Start Here | The Web3 Family, Creative Studio for Nonprofits";
 const description = "Saw us on a video? How The Web3 Family works, what it costs, who we've built for, and how to book a free 15-minute call.";
@@ -33,11 +34,7 @@ const clients = [
 
 <section class="landing-section">
   <div class="wrap">
-    <div class="price-peek">
-      <p class="price-peek-label">The price</p>
-      <p class="price-peek-figure"><span class="price-peek-num">$495</span> a month</p>
-      <p>After the free 2-week trial. Month to month. Everything stays in your own Google Drive.</p>
-    </div>
+    <CostCard placement="start" />
   </div>
 </section>
 

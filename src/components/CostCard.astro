@@ -1,0 +1,24 @@
+---
+import TrialCta from './TrialCta.astro';
+interface Props {
+  placement: string;
+}
+const { placement } = Astro.props;
+const weekdays = ['M', 'T', 'W', 'T'];
+const headingId = `cost-heading-${placement}`;
+---
+<article class="cost-card" aria-labelledby={headingId}>
+  <h2 id={headingId}>What it costs</h2>
+  <p class="cost-line">Plans start at <span class="cost-num">$495</span> a month, with a free 2&#8209;week trial.</p>
+  <div class="price-tiles" aria-hidden="true">
+    {weekdays.map((day) => <span class="price-tile"><b>{day}</b></span>)}
+    <span class="price-tile lit"><b>F</b></span>
+  </div>
+  <ul class="price-features">
+    <li>A finished piece every Friday</li>
+    <li>Websites, donation pages, decks, brand books, and videos</li>
+    <li>Everything saved to your own Google Drive</li>
+    <li>Month to month, billing starts on day 15</li>
+  </ul>
+  <TrialCta placement={placement} />
+</article>

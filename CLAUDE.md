@@ -740,8 +740,8 @@ and repeating one action beats offering several different ones. The order:
 Removed from the homepage: the "Hi, I'm Christopher" card, the "What it
 costs" card, the standalone Love Aid Foundation card, the "Donors check your
 website" section, and the closing "Start your 2-week free trial" button.
-`.founder-card` and `.price-peek` stay in `src/styles.css` for /start/ and
-/founders/.
+`.founder-card` stays in `src/styles.css` for /start/ and /founders/;
+`.price-peek` was removed on Dec 11 2026 (see the price line note).
 - **Homepage copy, "Share your nonprofit's mission" (Dec 8 2026, approved by
   Christopher on Dec 7; the headline and subhead are his own words; this copy
   wins over the section text above wherever they differ, and it replaces the
@@ -848,9 +848,8 @@ summary for people arriving from our videos and social posts: the rust
 "Start here" label, "Saw us on a video? Welcome.", "Here is everything in one
 place, so you can decide in a few minutes."; "How it works" as three
 numbered steps (`.numbered-steps`, reusing the circled IBM Plex Mono
-`.step-num`); the forest price card (`.price-peek`, "The price", "$495 a
-month", "After the free 2-week trial. Month to month. Everything stays in
-your own Google Drive."); "Nonprofits we've worked with" as three lines
+`.step-num`); the shared "What it costs" card (`CostCard.astro`,
+since Dec 11 2026; it replaced the forest `.price-peek` card); "Nonprofits we've worked with" as three lines
 linking to the case studies (`.client-lines`); and the booking button with
 the call-or-text line. That last pair is a new shared component,
 `src/components/BookCall.astro` ("Book a free 15-minute call", `callLink`,
@@ -913,3 +912,42 @@ inside their own box on phones. The short carries a poster thumbnail
 your therapist crossed a line" in Public Sans, a Once Safe purple label, and
 "20 seconds" and oncesafe.org kept above the player controls). For a new
 client preview, copy the folder and change the content and colors.
+
+**One simple price line (Dec 11 2026, Christopher's direct request).** The
+site shows one price line everywhere: "Plans start at $495 a month, with a
+free 2-week trial." The full package details are saved for the 15-minute
+call. On the homepage, one forest band (`id="booking"`) holds one cream card,
+"What it costs" (`.cost-card`): the price line, the weekday tiles, four
+checkmarks (a finished piece every Friday; websites, donation pages, decks,
+brand books, and videos; everything saved to your own Google Drive; month to
+month, billing starts on day 15), and the trial button with the phone line.
+This replaces the Trial, Family Package, and Family Package + Coaching cards,
+the "Need more one-on-one time?" box, and the "Pick how much help you want"
+intro line; their CSS (`.price-card*`, `.price-badge`, `.price-figure`,
+`.price-sq` and its squiggle animation, `.price-more`, `.btn-cream`,
+`.packages-intro`) is removed. The hero's price line reads the same.
+The trial wording is "billing starts on day 15" everywhere, so the old
+"Cancel before day 14" line is gone, and the homepage FAQ answer now opens
+"You get two weeks free." The Organization schema `priceRange` is "From
+$495". Every trial button reads "Start my free 2-week trial" (header, phone
+menu, footer, and the price blocks), with a non-breaking hyphen (`&#8209;`)
+so "2-week" stays on one line. The price blocks use one shared component,
+`src/components/TrialCta.astro` (inside `src/components/CostCard.astro`, the whole "What it costs" card): the trial button, then "or call or text
+(310) 703-6003". While `STRIPE_TRIAL_LINK` in `src/site.ts` is empty, that
+is the only button, since the trial button opens the Calendly popup until
+then. Once the Stripe link is pasted there, a small "Book a free 15-minute
+call" link appears under the trial button in every price block and in the
+footer, with no other edit. The hero button, the closing band button, and
+the phone bottom bar still read "Book a free 15-minute call."
+
+**/start/ uses the same price block (Dec 11 2026).** The page's forest
+"$495 a month" card is replaced by the shared "What it costs" card
+(`src/components/CostCard.astro`, `placement="start"` on its clicks), the
+same card the homepage shows, on the page's plain cream ground. The
+`.price-peek` CSS is removed. The page's closing "Book a free 15-minute
+call" button (`BookCall.astro`) stays as it is.
+
+**/founders/ uses the same price line (Dec 11 2026).** The page's
+description and its "What does it cost?" answer (shown on the page and
+repeated in its FAQ data) both read "Plans start at $495 a month, with a
+free 2-week trial."

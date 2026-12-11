@@ -1,6 +1,6 @@
 ---
 title: What Does a Good Small Nonprofit Website Look Like? 3 Real Examples
-date: 2026-12-18T12:00:00Z
+date: 2026-12-17T12:00:00Z
 description: "Three real small nonprofit websites we built in Los Angeles: Love Aid Foundation, Ask G-Pop and Rap Frogs, and what each one does well."
 summary: "A good small nonprofit website tells the story fast, makes giving easy, and gives funders what they need. Here are three we built: Love Aid Foundation pairs artists with charities, Ask G-Pop puts a mentor's wisdom in an app, and Rap Frogs reaches kids through a song and music video."
 keyword: nonprofit website examples

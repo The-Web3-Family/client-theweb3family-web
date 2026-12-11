@@ -928,3 +928,8 @@ the phone bottom bar still read "Book a free 15-minute call."
 same card the homepage shows, on the page's plain cream ground. The
 `.price-peek` CSS is removed. The page's closing "Book a free 15-minute
 call" button (`BookCall.astro`) stays as it is.
+
+**/founders/ uses the same price line (Dec 11 2026).** The page's
+description and its "What does it cost?" answer (shown on the page and
+repeated in its FAQ data) both read "Plans start at $495 a month, with a
+free 2-week trial."

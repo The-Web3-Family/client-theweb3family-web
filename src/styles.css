@@ -564,6 +564,18 @@ footer p:last-child{margin-bottom:0}
 .check-list li{position:relative;padding-left:32px}
 .check-list li::before{content:"\2713";position:absolute;left:0;color:var(--land);font-weight:800}
 .founder-card--solo{max-width:620px}
+.voice-note{background:var(--cream-deep);border-radius:3px;padding:var(--space-4);color:var(--muted);margin:var(--space-6) 0 var(--space-5)}
+.end-card{background:var(--cream-light);border:1px solid var(--hair);border-top:4px solid var(--orange);border-radius:3px;padding:var(--space-5) var(--space-4);margin:var(--space-6) 0 var(--space-7);max-width:640px}
+@media (min-width:760px){.end-card{padding:var(--space-6)}}
+.end-card-who{display:flex;align-items:center;gap:var(--space-4);margin-bottom:var(--space-4)}
+.end-card-who p{margin:0;line-height:1.35}
+.end-card-who strong{display:block;font-weight:800}
+.end-card-who span{color:var(--muted)}
+.prose .end-card h2{margin:0 0 var(--space-3);font-size:clamp(26px,5vw,30px)}
+.end-card h2::after{content:none}
+.end-card .trial-cta .cta{min-height:60px;padding:14px 12px}
+.end-card .trial-cta .call-alt:last-child{margin-bottom:0}
+.end-card-news{margin:var(--space-4) 0 0;padding-top:var(--space-4);border-top:1px solid var(--hair)}
 
 .mobile-bar{
   position:fixed;left:0;right:0;bottom:0;z-index:30;transition:transform .2s ease;
@@ -605,5 +617,4 @@ html{scroll-padding-bottom:calc(76px + env(safe-area-inset-bottom))}
 .article-cover{margin:0 0 28px}
 .article-cover img{display:block;width:100%;height:auto;border-radius:8px}
 .article-cover figcaption{font-size:18px;color:var(--muted);margin-top:8px}
-.article-letter{font-size:20px;margin:0 0 24px}
 

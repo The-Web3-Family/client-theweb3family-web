@@ -20,6 +20,7 @@ const articles = defineCollection({
     shareImage: z.string().nullish(),
     faq: z.array(z.object({ question: z.string(), answer: z.string() })).nullish(),
     draft: z.boolean().nullish(),
+    hasVideo: z.boolean().nullish(),
   }),
 });
 

@@ -873,6 +873,26 @@ pick up."); "Common questions" with three answers in the homepage's
 Christopher's placeholders and may change. The page is in `sitemap.xml.ts`
 and stays out of the nav menu.
 
+**Article ending card and the AI voice note (Dec 6 2026, Christopher's "W3F
+Site Update Build Brief", approved by him on Dec 6).** Every article now ends
+with one combined card (`.end-card` in `src/pages/articles/[slug].astro`) in
+place of the separate "Hi, I'm Christopher" author note, the newsletter line,
+and the "Schedule your call today" button: a cream-light card with a hair
+border and a 4px orange top border; the 64px portrait with "Christopher
+Clarke" and "The Web3 Family"; "Want this done for your nonprofit?"; "We
+build it with you. You get a finished piece every Friday. Plans start at $495
+a month, with a free 2-week trial." (since Dec 11 2026); the shared
+`TrialCta.astro` trial button and call-or-text line (since Dec 11 2026; it
+was `BookCall.astro` before);
+and, over a hair rule, "Prefer to read more first? Join the Family
+Newsletter" linking to `#newsletter-heading`. The article text itself is
+unchanged, and the cost guide's own inline booking link stays. A new optional
+front matter field, `hasVideo: true`, shows a small cream-deep box right
+above the card: "The voice in our videos is an AI copy of Christopher's own
+voice, made with his permission." No article embeds one of our videos yet,
+so no article sets it today; add it to an article when its video goes in.
+`.article-letter` is gone from `src/styles.css`.
+
 **Client preview pages (Dec 8 2026, Christopher's direct request).**
 `/preview/once-safe/` (`public/preview/once-safe/index.html`, a static page
 with its own photos and video) shows Once Safe Foundation the short and its
@@ -935,6 +955,18 @@ call" button (`BookCall.astro`) stays as it is.
 description and its "What does it cost?" answer (shown on the page and
 repeated in its FAQ data) both read "Plans start at $495 a month, with a
 free 2-week trial."
+
+**Article ending card and cost guide use the one price line (Dec 11 2026,
+Christopher's direct request).** The ending card on every article carries the
+same price line as the homepage and the same trial block
+(`TrialCta.astro`, `placement="article_end"`). In the cost guide
+(`nonprofit-website-cost.md`), only two lines changed, both on his request:
+"grow each client into our Family Package at $495 a month" became "grow each
+client into a monthly plan, starting at $495 a month", and "See our packages
+and start a free 2-week trial on our homepage" became "See how it works and
+start a free 2-week trial on our homepage." Every fact and source line stays
+word for word. The guide's FAQ answer "I charge my nonprofit clients as
+little as $200 for a website" stays as written for now, waiting on his call.
 
 **Scheduled publishing (Dec 10 2026, Christopher's direct request).**
 `.github/workflows/scheduled-publish.yml` runs every 12 hours (midnight and

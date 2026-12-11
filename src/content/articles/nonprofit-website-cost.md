@@ -22,9 +22,9 @@ faq:
 
 **According to <a href="https://projectcostestimator.com/nonprofit-website-cost" target="_blank" rel="noopener">Project Cost Estimator</a> (2026):** A small site with up to 5 pages costs $3,750–$7,500 with a freelancer ($5,350 typical) and $6,500–$13,000 with an agency ($9,300 typical), plus about $112.50 a month to keep it running.
 
-<span class="from-w3f"><img src="/brand/svg/W3F_logo_icon_fullcolor.svg" alt="" width="28" height="28">From The Web3 Family:</span> We charge our nonprofit clients as little as $200 for a website. A website is just the start, though. Our goal is to grow each client into our Family Package at $495 a month, because that's where the real work happens: articles that bring in search engine traffic and videos that bring in social media traffic. A website alone sits still. A website that's fed every week grows.
+<span class="from-w3f"><img src="/brand/svg/W3F_logo_icon_fullcolor.svg" alt="" width="28" height="28">From The Web3 Family:</span> We charge our nonprofit clients as little as $200 for a website. A website is just the start, though. Our goal is to grow each client into a monthly plan, starting at $495 a month, because that's where the real work happens: articles that bring in search engine traffic and videos that bring in social media traffic. A website alone sits still. A website that's fed every week grows.
 
-See our packages and start a free 2-week trial on our <a href="/#booking">homepage</a>.
+See how it works and start a free 2-week trial on our <a href="/#booking">homepage</a>.
 
 ## Should a nonprofit pay monthly or all at once?
 

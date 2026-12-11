@@ -740,8 +740,8 @@ and repeating one action beats offering several different ones. The order:
 Removed from the homepage: the "Hi, I'm Christopher" card, the "What it
 costs" card, the standalone Love Aid Foundation card, the "Donors check your
 website" section, and the closing "Start your 2-week free trial" button.
-`.founder-card` and `.price-peek` stay in `src/styles.css` for /start/ and
-/founders/.
+`.founder-card` stays in `src/styles.css` for /start/ and /founders/;
+`.price-peek` was removed on Dec 11 2026 (see the price line note).
 - **Homepage copy, "Share your nonprofit's mission" (Dec 8 2026, approved by
   Christopher on Dec 7; the headline and subhead are his own words; this copy
   wins over the section text above wherever they differ, and it replaces the
@@ -848,9 +848,8 @@ summary for people arriving from our videos and social posts: the rust
 "Start here" label, "Saw us on a video? Welcome.", "Here is everything in one
 place, so you can decide in a few minutes."; "How it works" as three
 numbered steps (`.numbered-steps`, reusing the circled IBM Plex Mono
-`.step-num`); the forest price card (`.price-peek`, "The price", "$495 a
-month", "After the free 2-week trial. Month to month. Everything stays in
-your own Google Drive."); "Nonprofits we've worked with" as three lines
+`.step-num`); the shared "What it costs" card (`CostCard.astro`,
+since Dec 11 2026; it replaced the forest `.price-peek` card); "Nonprofits we've worked with" as three lines
 linking to the case studies (`.client-lines`); and the booking button with
 the call-or-text line. That last pair is a new shared component,
 `src/components/BookCall.astro` ("Book a free 15-minute call", `callLink`,
@@ -908,3 +907,10 @@ then. Once the Stripe link is pasted there, a small "Book a free 15-minute
 call" link appears under the trial button in every price block and in the
 footer, with no other edit. The hero button, the closing band button, and
 the phone bottom bar still read "Book a free 15-minute call."
+
+**/start/ uses the same price block (Dec 11 2026).** The page's forest
+"$495 a month" card is replaced by the shared "What it costs" card
+(`src/components/CostCard.astro`, `placement="start"` on its clicks), the
+same card the homepage shows, on the page's plain cream ground. The
+`.price-peek` CSS is removed. The page's closing "Book a free 15-minute
+call" button (`BookCall.astro`) stays as it is.

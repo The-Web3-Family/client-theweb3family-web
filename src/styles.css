@@ -154,12 +154,6 @@ a.hero-who:hover b{text-decoration:underline;text-decoration-thickness:2px}
 .founder-card p{margin:0}
 .founder-photo{width:84px;height:84px;border-width:2px}
 .founder-hi{font-weight:800;color:var(--forest);margin-bottom:var(--space-1)!important}
-.price-peek{padding:var(--space-5);background:var(--forest);color:var(--cream);border-radius:3px}
-.price-peek p{margin:0 0 var(--space-2)}
-.price-peek-label{font-weight:700}
-.price-peek-num{font-family:var(--font-mono);font-variant-numeric:tabular-nums lining-nums;font-weight:600;font-size:34px;line-height:1.2;color:var(--cream-light)}
-.price-peek a{display:inline-flex;align-items:center;min-height:48px;color:var(--cream-light);font-weight:700}
-.price-peek a:hover{color:var(--cream-deep)}
 
 .actions{margin-bottom:14px}
 .cta{
@@ -564,7 +558,6 @@ footer p:last-child{margin-bottom:0}
 .client-lines span{color:var(--muted)}
 .book-call{max-width:420px}
 .book-call .call-alt{text-align:center}
-.price-peek{max-width:620px}
 
 .mobile-bar{
   position:fixed;left:0;right:0;bottom:0;z-index:30;transition:transform .2s ease;

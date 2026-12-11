@@ -863,3 +863,30 @@ inside their own box on phones. The short carries a poster thumbnail
 your therapist crossed a line" in Public Sans, a Once Safe purple label, and
 "20 seconds" and oncesafe.org kept above the player controls). For a new
 client preview, copy the folder and change the content and colors.
+
+**One simple price line (Dec 11 2026, Christopher's direct request).** The
+site shows one price line everywhere: "Plans start at $495 a month, with a
+free 2-week trial." The full package details are saved for the 15-minute
+call. On the homepage, one forest band (`id="booking"`) holds one cream card,
+"What it costs" (`.cost-card`): the price line, the weekday tiles, four
+checkmarks (a finished piece every Friday; websites, donation pages, decks,
+brand books, and videos; everything saved to your own Google Drive; month to
+month, billing starts on day 15), and the trial button with the phone line.
+This replaces the Trial, Family Package, and Family Package + Coaching cards,
+the "Need more one-on-one time?" box, and the "Pick how much help you want"
+intro line; their CSS (`.price-card*`, `.price-badge`, `.price-figure`,
+`.price-sq` and its squiggle animation, `.price-more`, `.btn-cream`,
+`.packages-intro`) is removed. The hero's price line reads the same.
+The trial wording is "billing starts on day 15" everywhere, so the old
+"Cancel before day 14" line is gone, and the homepage FAQ answer now opens
+"You get two weeks free." The Organization schema `priceRange` is "From
+$495". Every trial button reads "Start my free 2-week trial" (header, phone
+menu, footer, and the price blocks), with a non-breaking hyphen (`&#8209;`)
+so "2-week" stays on one line. The price blocks use one shared component,
+`src/components/TrialCta.astro`: the trial button, then "or call or text
+(310) 703-6003". While `STRIPE_TRIAL_LINK` in `src/site.ts` is empty, that
+is the only button, since the trial button opens the Calendly popup until
+then. Once the Stripe link is pasted there, a small "Book a free 15-minute
+call" link appears under the trial button in every price block and in the
+footer, with no other edit. The hero button, the closing band button, and
+the phone bottom bar still read "Book a free 15-minute call."

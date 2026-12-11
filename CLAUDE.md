@@ -898,8 +898,10 @@ The trial wording is "billing starts on day 15" everywhere, so the old
 "Cancel before day 14" line is gone, and the homepage FAQ answer now opens
 "You get two weeks free." The Organization schema `priceRange` is "From
 $495". Every trial button reads "Start my free 2-week trial" (header, phone
-menu, footer, and the price blocks), with a non-breaking hyphen (`&#8209;`)
-so "2-week" stays on one line. The price blocks use one shared component,
+menu, footer, and the price blocks), with "2-week" wrapped in `<span class="nowrap">`
+so it stays on one line. (A true non-breaking hyphen, `&#8209;`, was tried
+first: Public Sans has no glyph for it, so the browser drew that one
+character in a fallback font.) The price blocks use one shared component,
 `src/components/TrialCta.astro` (inside `src/components/CostCard.astro`, the whole "What it costs" card): the trial button, then "or call or text
 (310) 703-6003". While `STRIPE_TRIAL_LINK` in `src/site.ts` is empty, that
 is the only button, since the trial button opens the Calendly popup until

@@ -9,7 +9,7 @@ const headingId = `cost-heading-${placement}`;
 ---
 <article class="cost-card" aria-labelledby={headingId}>
   <h2 id={headingId}>What it costs</h2>
-  <p class="cost-line">Plans start at <span class="cost-num">$495</span> a month, with a free 2&#8209;week trial.</p>
+  <p class="cost-line">Plans start at <span class="cost-num">$495</span> a month, with a free <span class="nowrap">2-week</span> trial.</p>
   <div class="price-tiles" aria-hidden="true">
     {weekdays.map((day) => <span class="price-tile"><b>{day}</b></span>)}
     <span class="price-tile lit"><b>F</b></span>

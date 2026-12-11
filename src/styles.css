@@ -194,7 +194,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-off
 }
 .ink .cost-card h2{color:var(--forest)}
 .ink .cost-card p{color:var(--charcoal)}
-.cost-line{font-size:21px;font-weight:700;line-height:1.4;margin:0 0 var(--space-4)}
+.cost-line{font-size:21px;font-weight:700;line-height:1.4;margin:0 0 var(--space-4);color:var(--forest)}
 .ink .cost-card .cost-line{color:var(--forest)}
 .cost-num{font-family:var(--font-mono);font-variant-numeric:tabular-nums lining-nums;font-weight:600}
 .price-tiles{display:flex;gap:8px;padding:var(--space-4) 0;border-block:1px solid var(--hair);margin:0 0 var(--space-4)}

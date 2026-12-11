@@ -11,6 +11,7 @@ const pages = [
   '/case-studies/rap-frogs/',
   '/contact/',
   '/privacy/',
+  '/start/',
   '/support/',
 ];
 

@@ -1,6 +1,6 @@
 ---
 title: How Should a Small Nonprofit Thank Donors So They Give Again?
-date: 2026-12-16T12:00:00Z
+date: 2026-12-15T12:00:00Z
 description: "What the research says about thanking donors: why a quick phone call matters, how retention changes, and a simple thank-you routine for a small team."
 summary: "Fewer than half of donors give again the next year. Research from Bloomerang found that one thank-you phone call within 90 days lifted first-time donor retention from about 33% to 41%, and more than one call lifted it to 58%. A short call and a warm note go a long way."
 keyword: thank you letter to donors

@@ -533,26 +533,35 @@ footer p:last-child{margin-bottom:0}
 }
 .contact-form textarea{min-height:120px;resize:vertical}
 .contact-form input:focus-visible,.contact-form textarea:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
-.contact-form button.cta{align-self:flex-start;min-width:160px;cursor:pointer;font-family:inherit}
-.contact-form button.cta:disabled{opacity:.6;cursor:default}
 .form-status{font-size:18px;color:var(--forest);min-height:1.5em}
 
 .contact-grid{display:grid;gap:var(--space-7);margin-top:var(--space-6)}
+.contact-grid>*{min-width:0}
+.way-label,.way-detail{overflow-wrap:anywhere}
 .contact-ways{display:flex;flex-direction:column;gap:var(--space-4)}
 .way{
   position:relative;display:flex;flex-direction:column;gap:2px;
-  padding:20px 56px 20px 24px;
+  padding:20px 44px 20px 20px;
   background:var(--cream-deep);border:2px solid var(--forest);border-radius:3px;
   text-decoration:none;color:var(--charcoal);
 }
 .way:hover{border-color:var(--rust)}
 .way-label{font-family:var(--font-display);font-weight:700;font-size:22px;color:var(--forest)}
 .way-detail{font-size:18px}
-.way-go{position:absolute;right:22px;top:50%;transform:translateY(-50%);font-size:22px;color:var(--forest)}
+.way-go{position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:22px;color:var(--forest)}
 .way-primary{background:var(--orange)}
 .way-primary .way-label,.way-primary .way-detail,.way-primary .way-go{color:var(--charcoal)}
 .way-primary:hover{background:#ff5f18;border-color:var(--forest)}
-.contact-place{margin:var(--space-2) 0 0;color:var(--muted)}
+.contact-place{margin:var(--space-6) 0 0;color:var(--muted)}
+.way-number{font-family:var(--font-mono);font-variant-numeric:tabular-nums lining-nums;font-weight:600}
+.btn-forest{
+  display:flex;align-items:center;justify-content:center;min-height:56px;padding:0 var(--space-5);
+  background:var(--forest);color:var(--cream-light);border:2px solid var(--forest);border-radius:3px;
+  font:inherit;font-size:18px;font-weight:800;cursor:pointer;
+}
+.btn-forest:hover{background:var(--charcoal);border-color:var(--charcoal)}
+.btn-forest:disabled{opacity:.6;cursor:default}
+.contact-note{margin:0;color:var(--muted)}
 .contact-card{margin:0;max-width:none;background:var(--cream-deep);border:1px solid var(--hair);border-radius:3px;padding:28px}
 .contact-card-title{font-size:26px}
 .contact-card-title::after{margin:10px 0 var(--space-4)}

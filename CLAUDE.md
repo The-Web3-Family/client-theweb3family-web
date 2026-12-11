@@ -692,6 +692,24 @@ booking links in `CallButton.astro`, `about.astro` and `contact.astro`. They
 are plain HTML attributes and add no script. Any new booking or trial button
 gets the same attribute.
 
+**Contact page, three tap cards then the form (Dec 6 2026, Christopher's
+"W3F Site Update Build Brief", approved by him on Dec 6).** `src/pages/contact.astro`
+now reads: "Let's talk." and "Pick one. Each way reaches Christopher
+directly."; three full-width `.way` cards, "Book a free 15-minute call" /
+"Pick a time that suits you." (orange, Calendly popup, `book_call`), "Call or
+text" / (310) 703-6003 in IBM Plex Mono (`.way-number`, `tel:`), and "Email" /
+the address (`mailto:`, with a `<wbr>` after the @ so it breaks cleanly on a
+phone); then the form card, "Rather write it out?", with Your name, Phone or
+email (`name="phone_or_email"`), and Tell us about your mission, a forest
+"Send message" button (`.btn-forest`, cream-light on forest) and "Every
+message comes straight to us."; then "Based in Inglewood, California. Working
+with nonprofits across Los Angeles." The form still posts to Splitforms
+exactly as before and keeps `ph-no-capture`. The Organization field is gone,
+per the mockup. `.contact-grid` children carry `min-width:0` and `.way`
+padding is a little tighter, which ended a sideways scroll at 320px that the
+old cards had too (the 404 page's cards share `.way` and fit as well). The
+old `.contact-form button.cta` rules are gone.
+
 **Client preview pages (Dec 8 2026, Christopher's direct request).**
 `/preview/once-safe/` (`public/preview/once-safe/index.html`, a static page
 with its own photos and video) shows Once Safe Foundation the short and its

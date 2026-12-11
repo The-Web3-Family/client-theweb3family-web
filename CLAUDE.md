@@ -692,6 +692,156 @@ booking links in `CallButton.astro`, `about.astro` and `contact.astro`. They
 are plain HTML attributes and add no script. Any new booking or trial button
 gets the same attribute.
 
+**Homepage: seven sections, each used once, and the phone bottom bar (Dec 6
+to Dec 8 2026, Christopher's "W3F Site Update Build Brief", approved by him on
+Dec 6 and Dec 7).** This replaces the Nov 25 section order, the "portrait
+before any claim" order in section 5 item 2, and the "no sticky elements"
+notes in section 10. Why, per the brief: half of phone visitors stop around
+41% of the page, so price, proof, and the button sit in the first stretch,
+and repeating one action beats offering several different ones. The order:
+1. **Hero:** a portrait row (`.hero-who`: the portrait as a 56px circle with
+   a forest ring, "Christopher Clarke" in bold, "Creative Studio for
+   Nonprofits" in rust); "Websites and donation pages for small
+   nonprofits." (34px on phones); "$495/mo" in IBM Plex Mono then "after a
+   free 2-week trial. A finished piece every Friday."; ONE full-width orange
+   "Book a free 15-minute call" (`callLink`, `book_call`, placement `hero`);
+   and "A free chat with Christopher. Card details stay with you." No phone
+   line and no chips: the bottom bar's Call button covers the phone. Phone
+   header padding is 12px. (A Dec 7 version had three small client
+   screenshots in the hero; the Dec 8 brief moved the client work to section
+   2 instead.)
+2. **Nonprofits we've worked with:** the `.work-*` screenshot cards, moved up.
+   On phones each screenshot is 160px tall.
+3. **Available Packages** (`id="booking"`), moved up. The Trial card keeps
+   "Start free trial" (`start_trial`); the Family Package and Coaching cards
+   both say "Book a free 15-minute call" (`book_call`). The "Need more
+   one-on-one time?" box stays.
+4. **What we build:** the four service cards, reworded: Website "Built to
+   earn donor, partner, and funder trust at first glance."; Donation page
+   "Clear, one-tap giving that helps supporters finish every gift."; Deck and
+   brand book "Grant-ready materials funders and partners take seriously.";
+   Videos "Warm, clear stories ready for your website and social channels.";
+   plus "Everything is saved to your nonprofit's own Google Drive." This
+   absorbs the old "Donors check your website before they give." section,
+   which is gone.
+5. **How it works** (on the `.band` ground for alternation): "Book a free
+   15-minute call" / "Tell us about your mission."; "Your first piece arrives
+   Friday" / "A finished page, deck, or video in your inbox."; "Keep going
+   month to month" / "Stay as long as it's working for you."; then a 48px
+   portrait beside "Hi, I'm Christopher. You text or call, and I pick up."
+   (`.steps-note`).
+6. **Have Questions?:** four answers (free trial, who owns the website,
+   cancelling, Web3 meaning), with the `FAQPage` data matching. "What do you
+   need from us?" left the homepage; /founders/ already ends with it.
+7. **Closing band:** "Ready to be found and funded?", "Two weeks free. A
+   finished piece every Friday.", the same orange "Book a free 15-minute
+   call" (placement `closing`), and "Or call or text Christopher: (310)
+   703-6003". Then the footer, as it is.
+Removed from the homepage: the "Hi, I'm Christopher" card, the "What it
+costs" card, the standalone Love Aid Foundation card, the "Donors check your
+website" section, and the closing "Start your 2-week free trial" button.
+`.founder-card` and `.price-peek` stay in `src/styles.css` for /start/ and
+/founders/.
+- **Homepage copy, "Share your nonprofit's mission" (Dec 8 2026, approved by
+  Christopher on Dec 7; the headline and subhead are his own words; this copy
+  wins over the section text above wherever they differ, and it replaces the
+  locked headline in section 5).** Every line points back to one idea: we
+  help founders share their nonprofit's mission. It replaced a same-day "You
+  can see it" draft. Written with one thought per sentence, plain words, real
+  objects (a link, a phone, an inbox), hand verbs (send, tap, post, hand), few
+  commas, and zero long dashes. Used exactly as written:
+  - Hero: the portrait row links to `/about/`; H1 "We help you share your
+    nonprofit's mission."; subhead "With progress shared to you and your team
+    every Friday."; "$495/mo" (IBM Plex Mono) "after a free 2-week trial.";
+    button "Book a free 15-minute call" (`book_call`, placement `hero`);
+    under it "Talk with Christopher about your mission. It's free."
+  - Nonprofits we've worked with: subline "These founders share their
+    missions with these sites every day." On a 390px phone "See the full
+    story" and the client's site link share one line (`.link-arrow` keeps the
+    arrows snug); on narrower phones the pair wraps.
+  - Available Packages: intro line "Pick how much help you want. Stay month to
+    month and keep everything we make." Card copy unchanged.
+  - "Everything you need to share your mission": six cards
+    (`.info-cards--six`, 3 x 2 on desktop): Website "Send people one link that
+    tells your whole story."; Donation page "Supporters tap give and finish
+    their gift in seconds."; App (phone-outline icon) "Put your program right
+    on people's phones."; Social media posts (speech-bubble icon) "Post every
+    week so supporters see what you're doing."; Videos "Share your story in
+    your own voice."; Deck and brand book "Hand funders something you're proud
+    of."; then "Everything lives in your nonprofit's own Google Drive."
+  - How it works: "Tell us your mission." / "Book a free 15-minute call and
+    tell us what you want people to know."; "Get something to share every
+    Friday." / "A finished page or video or post shows up in your inbox.";
+    "Keep sharing month to month." / "Every Friday adds to the last so more
+    people see your mission."; then a three-stop timeline in the case-study
+    timeline style (`.log-timeline.stops-timeline`, stacked on phones, across
+    on desktop): Week one "You text your board a link to your new home page.",
+    Month one "A donor asks about your work and you send them one link.",
+    Month six "People find your mission on your site and in their feed every
+    week."; then the 48px portrait line "Hi, I'm Christopher. Text or call me
+    anytime and I'll pick up."
+  - Have Questions?: "How does the free trial work?", "What do you need from
+    me?" ("Just your thoughts. You tell us your mission and we handle the
+    rest."), "Who owns what you make?", "How does cancelling work?", with the
+    `FAQPage` data matching. "What does the Web3 in Web3 Family mean?" moved to
+    the About page, as its own short section before "Let's talk about your
+    mission".
+  - Closing band: "Ready to share your mission?", "Two weeks free and
+    something new to share every Friday.", "Book a free 15-minute call"
+    (placement `closing`), and "Or call or text Christopher at (310)
+    703-6003".
+  - Buttons across the site: the header button (desktop and phone menu) reads
+    "Book a free call"; the footer button reads "Book a free call" (`callLink`,
+    placement `footer`) in place of "Start free trial". "Start free trial" now
+    lives only on the Trial package card.
+- **Dec 9 2026 edits (Christopher's direct request, over the copy above):**
+  the line under his name in the hero reads "Creative studio for your
+  nonprofit" (hero only; the footer, `<title>`, and schema keep "Creative
+  Studio for Nonprofits"); the line under the hero button reads "Talk with me
+  about your mission. It's free."; the client band heading reads "Nonprofits
+  we're working with." (he typed "Nonprofit's", read as the same stray
+  apostrophe fixed once before in section 5); and the whole "How it works"
+  section (three steps, the Week one / Month one / Month six timeline, and the
+  portrait line) is gone, with its CSS (`.steps`, `.stops-timeline`,
+  `.steps-note`, `.steps-photo`). The six build cards now sit on the `.band`
+  ground so the page still alternates: hero, band, ink, band, plain, band.
+  Same day, a second round: the hero line is title case, "Creative Studio
+  for Your Nonprofit"; the orange underline covers "we're working with." in
+  the client heading; and a spacing pass made every section symmetric. Each
+  content section has 48px above and below its content on phones and 96px
+  from 760px up (`--gap`); the hero has 24px on phones and 64px from 760px
+  up, kept tighter so the button stays on the first screen. The build cards
+  had lost their top padding (`.section-tight`, made for a section that
+  follows one of the same color) and sat flush against the forest packages
+  band; that class is gone. The closing line under the last button no longer
+  adds 14px of extra space at the bottom.
+- **Phone bottom bar** (`.mobile-bar` in `Base.astro`, every page, below
+  760px only): "Book a free call" (orange, two thirds, `callLink`,
+  `book_call`, placement `bottom_bar`) and "Call" with a phone icon (one
+  third, `tel:`, `call_tap`, placement `bottom_bar`). 56px buttons. On the
+  homepage it stays hidden while the hero button or the closing button is on
+  screen (each carries `data-hides-bar`), so only one booking button shows at
+  a time; on every other page it appears after the first screen of
+  scrolling. It also hides while any form field has focus, so it never
+  covers what someone types (WCAG 2.4.11), and `html` carries
+  `scroll-padding-bottom` equal to its height. It slides with a 200ms
+  transform, which the sitewide `prefers-reduced-motion` rule turns off.
+  Hidden, it carries `inert`, so it leaves the tab order. The footer has
+  extra bottom padding on phones so its last line sits above the bar.
+  Christopher approved this sticky bar directly; any other sticky element
+  still needs its own request.
+- **The bar's script is a named exception to the zero-JavaScript rule in
+  section 9**, approved by Christopher on Dec 7 2026: one small inline
+  `IntersectionObserver` script right after the bar in `Base.astro`. Without
+  JavaScript the bar simply stays visible. No other page script comes with it.
+- **Click tracking:** every `tel:` and `sms:` link on the site carries
+  `data-ph-capture-attribute-cta="call_tap"` (bottom bar, footer, the shared
+  call buttons, About, Support, 404, Privacy, Contact), since phone taps count
+  as real interest. Booking buttons also carry
+  `data-ph-capture-attribute-placement`: `hero`, `closing`, and `bottom_bar`,
+  so PostHog can show which spot gets used. Any new phone, text, or booking
+  link gets the same attributes.
+
 **Client preview pages (Dec 8 2026, Christopher's direct request).**
 `/preview/once-safe/` (`public/preview/once-safe/index.html`, a static page
 with its own photos and video) shows Once Safe Foundation the short and its
@@ -713,6 +863,35 @@ inside their own box on phones. The short carries a poster thumbnail
 your therapist crossed a line" in Public Sans, a Once Safe purple label, and
 "20 seconds" and oncesafe.org kept above the player controls). For a new
 client preview, copy the folder and change the content and colors.
+
+**One simple price line (Dec 11 2026, Christopher's direct request).** The
+site shows one price line everywhere: "Plans start at $495 a month, with a
+free 2-week trial." The full package details are saved for the 15-minute
+call. On the homepage, one forest band (`id="booking"`) holds one cream card,
+"What it costs" (`.cost-card`): the price line, the weekday tiles, four
+checkmarks (a finished piece every Friday; websites, donation pages, decks,
+brand books, and videos; everything saved to your own Google Drive; month to
+month, billing starts on day 15), and the trial button with the phone line.
+This replaces the Trial, Family Package, and Family Package + Coaching cards,
+the "Need more one-on-one time?" box, and the "Pick how much help you want"
+intro line; their CSS (`.price-card*`, `.price-badge`, `.price-figure`,
+`.price-sq` and its squiggle animation, `.price-more`, `.btn-cream`,
+`.packages-intro`) is removed. The hero's price line reads the same.
+The trial wording is "billing starts on day 15" everywhere, so the old
+"Cancel before day 14" line is gone, and the homepage FAQ answer now opens
+"You get two weeks free." The Organization schema `priceRange` is "From
+$495". Every trial button reads "Start my free 2-week trial" (header, phone
+menu, footer, and the price blocks), with "2-week" wrapped in `<span class="nowrap">`
+so it stays on one line. (A true non-breaking hyphen, `&#8209;`, was tried
+first: Public Sans has no glyph for it, so the browser drew that one
+character in a fallback font.) The price blocks use one shared component,
+`src/components/TrialCta.astro` (inside `src/components/CostCard.astro`, the whole "What it costs" card): the trial button, then "or call or text
+(310) 703-6003". While `STRIPE_TRIAL_LINK` in `src/site.ts` is empty, that
+is the only button, since the trial button opens the Calendly popup until
+then. Once the Stripe link is pasted there, a small "Book a free 15-minute
+call" link appears under the trial button in every price block and in the
+footer, with no other edit. The hero button, the closing band button, and
+the phone bottom bar still read "Book a free 15-minute call."
 
 **Scheduled publishing (Dec 10 2026, Christopher's direct request).**
 `.github/workflows/scheduled-publish.yml` runs every 12 hours (midnight and

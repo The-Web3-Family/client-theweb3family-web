@@ -1,0 +1,16 @@
+---
+import { trialLink, callLink, STRIPE_TRIAL_LINK } from '../site';
+interface Props {
+  placement: string;
+}
+const { placement } = Astro.props;
+---
+<div class="trial-cta">
+  <a class="cta" {...trialLink} data-ph-capture-attribute-placement={placement}>
+    <span>Start my free <span class="nowrap">2-week</span> trial</span>
+  </a>
+  {STRIPE_TRIAL_LINK && (
+    <p class="call-alt"><a {...callLink} data-ph-capture-attribute-placement={placement}>Book a free 15-minute call</a></p>
+  )}
+  <p class="call-alt">or call or text <a href="tel:+13107036003" data-ph-capture-attribute-cta="call_tap" data-ph-capture-attribute-placement={placement}>(310) 703-6003</a></p>
+</div>

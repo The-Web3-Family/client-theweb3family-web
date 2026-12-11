@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { callLink } from '../site';
-import TrialCta from '../components/TrialCta.astro';
+import CostCard from '../components/CostCard.astro';
 
 const title = "The Web3 Family | Websites and Donation Pages for LA Nonprofits";
 const description = "Your nonprofit deserves an online presence worth funding. Websites, donation pages, decks, brand books, and videos for small Los Angeles nonprofits. Start with a 2-week free trial.";
@@ -70,7 +70,6 @@ const faqLd = JSON.stringify({
   })),
 }, null, 2).replace(/</g, '\\u003c');
 
-const weekdays = ['M', 'T', 'W', 'T'];
 ---
 <Base title={title} description={description}>
 <script is:inline type="application/ld+json" set:html={faqLd} />
@@ -136,21 +135,7 @@ const weekdays = ['M', 'T', 'W', 'T'];
 
 <section id="booking" class="ink ink-watermark">
   <div class="wrap">
-    <article class="cost-card" aria-labelledby="cost-heading">
-      <h2 id="cost-heading">What it costs</h2>
-      <p class="cost-line">Plans start at <span class="cost-num">$495</span> a month, with a free 2&#8209;week trial.</p>
-      <div class="price-tiles" aria-hidden="true">
-        {weekdays.map((day) => <span class="price-tile"><b>{day}</b></span>)}
-        <span class="price-tile lit"><b>F</b></span>
-      </div>
-      <ul class="price-features">
-        <li>A finished piece every Friday</li>
-        <li>Websites, donation pages, decks, brand books, and videos</li>
-        <li>Everything saved to your own Google Drive</li>
-        <li>Month to month, billing starts on day 15</li>
-      </ul>
-      <TrialCta placement="packages" />
-    </article>
+    <CostCard placement="packages" />
   </div>
 </section>
 

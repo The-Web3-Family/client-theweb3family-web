@@ -883,7 +883,7 @@ The trial wording is "billing starts on day 15" everywhere, so the old
 $495". Every trial button reads "Start my free 2-week trial" (header, phone
 menu, footer, and the price blocks), with a non-breaking hyphen (`&#8209;`)
 so "2-week" stays on one line. The price blocks use one shared component,
-`src/components/TrialCta.astro`: the trial button, then "or call or text
+`src/components/TrialCta.astro` (inside `src/components/CostCard.astro`, the whole "What it costs" card): the trial button, then "or call or text
 (310) 703-6003". While `STRIPE_TRIAL_LINK` in `src/site.ts` is empty, that
 is the only button, since the trial button opens the Calendly popup until
 then. Once the Stripe link is pasted there, a small "Book a free 15-minute

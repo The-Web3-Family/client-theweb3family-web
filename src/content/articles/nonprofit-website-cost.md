@@ -11,6 +11,9 @@ faq:
     answer: Zeffy passes the full $100 of a $100 gift to the nonprofit, funded by optional donor tips. Stripe's nonprofit rate keeps about $97.50.
   - question: Can a nonprofit build its own website?
     answer: Yes. Verified nonprofits get 70% off two years of Wix through TechSoup, and Squarespace gives 10% off the first payment.
+image: /images/articles/nonprofit-website-cost.jpg
+imageAlt: 'A nonprofit founder at his desk reading a website price quote beside an open laptop.'
+imageCaption: 'Illustration created with AI.'
 ---
 *By Christopher Clarke, founder of The Web3 Family, 20 years building websites · Inglewood, Los Angeles · Updated November 2026*
 

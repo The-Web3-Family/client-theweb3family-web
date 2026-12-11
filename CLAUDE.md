@@ -314,9 +314,10 @@ the article page renders, in order: breadcrumb, date and minutes to read (plus
 image from `image`/`imageAlt`, the article, the author note, a link to The
 Friday Letter signup, the booking button, and up to three more articles.
 It also emits BlogPosting and BreadcrumbList JSON-LD and sets og:type
-article and og:image from `image`. Cover images are typographic brand cards
-(1200x630 JPG in public/images/articles/, named after the article file), the
-named exception to "no stock photos": text and brand tiles only.
+article and og:image from `image`. Cover images are 1200x630 JPGs in public/images/articles/, named after the
+article file, with an 800-wide `-800.jpg` copy beside each for phones. Since
+Dec 11 2026 (see "AI article covers" below) new covers are AI-made scenes;
+the two older Friday Letter covers stay typographic brand cards.
 
 **All three live articles now use `summary`, `image`, and `imageAlt`.** The
 patch that built this layout shipped the three cover JPGs (named after the
@@ -725,3 +726,24 @@ main deploys through Vercel as usual, so a scheduled article goes live about
 article's `date` front matter matches its publish date. To hold an article,
 remove the label or turn the pull request into a draft. To publish one early,
 merge it by hand.
+
+**AI article covers and image SEO (Dec 11 2026, Christopher's direct request:
+"we need images for my articles... sitemap and all that, articles need to be
+ranked").** Article covers are now warm documentary-style scenes made with
+Seedream 5.5 on WaveSpeed (about 2 cents each) in the brand colors, replacing
+the typographic-card rule for new articles. This is a named exception to
+section 3's "no stock photography" and "the portrait is the only photograph"
+rules, scoped to article covers only: the homepage, About, case studies,
+contact and support pages keep real photos and real client screenshots, and
+no AI image ever shows a real client, Christopher, his studio, or a fake
+testimonial. Every AI cover carries `imageCaption: 'Illustration created with
+AI.'` so readers know how it was made. Each cover is 1200x630 (Google Discover
+and link previews) plus an 800-wide `-800.jpg` copy that phones load through
+`srcset`; both stay near or under 100 KB and 50 KB. Check every cover at full
+size before it ships: AI text often comes out garbled, so keep on-screen words
+to one or two quoted words, or none. The article page now marks the cover
+`fetchpriority="high"`, gives the schema image as an ImageObject (1200x630,
+with the caption), and sends `og:image:width`/`height`; every indexable page
+sends `robots: index, follow, max-image-preview:large`; and the sitemap lists
+each article's cover under `image:image` and uses `updated` as `lastmod` when
+it is set.

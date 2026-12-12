@@ -727,10 +727,7 @@ remove the label or turn the pull request into a draft. To publish one early,
 merge it by hand.
 
 **New portraits of Christopher (Dec 11 2026, Christopher's direct request).**
-`public/christopher.jpg` is now a 480x480 portrait of him in a cream knit
-sweater against a forest green wall; every page that already used that file
-(homepage, About, author notes on articles, case studies and support, and the
-schema `image`) picks it up. The contact page shows a second portrait,
+`public/christopher.jpg` stays the original portrait; Christopher tried the cream sweater version on Dec 11 and asked to keep his original. The contact page shows a second portrait,
 `public/images/christopher/contact.jpg` (cream sweater by a window, with a
 480-wide copy for phones), at the top of the contact column. A third,
 `public/images/christopher/hero.jpg` (at an oak table in a green polo, with

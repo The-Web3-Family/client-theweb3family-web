@@ -590,3 +590,4 @@ footer p:last-child{margin-bottom:0}
 .article-cover figcaption{font-size:18px;color:var(--muted);margin-top:8px}
 .article-letter{font-size:20px;margin:0 0 24px}
 
+.contact-photo{display:block;width:100%;max-width:200px;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:3px;border:2px solid var(--forest)}

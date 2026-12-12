@@ -5,7 +5,6 @@ description: "What the 2026 research says about donation pages, phone giving, an
 keyword: nonprofit donation page
 image: /images/articles/nonprofit-donation-page.jpg
 imageAlt: 'Hands holding a phone with a simple donation form and an orange Give monthly button.'
-imageCaption: 'Illustration created with AI.'
 ---
 *By Christopher Clarke, founder of The Web3 Family, 20 years building websites · Inglewood, Los Angeles · Updated December 2026*
 

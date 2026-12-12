@@ -17,7 +17,6 @@ faq:
     answer: December 15, 2026.
 image: /images/articles/nonprofit-dates-december-2026.jpg
 imageAlt: 'A desk calendar with dates circled in orange, a green folder, coffee and a pine sprig.'
-imageCaption: 'Illustration created with AI.'
 ---
 *Nonprofit news, made simple. Here are the five dates small nonprofits should keep in mind between now and the new year, with one action for each.*
 

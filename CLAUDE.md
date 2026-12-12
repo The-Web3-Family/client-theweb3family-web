@@ -736,14 +736,13 @@ section 3's "no stock photography" and "the portrait is the only photograph"
 rules, scoped to article covers only: the homepage, About, case studies,
 contact and support pages keep real photos and real client screenshots, and
 no AI image ever shows a real client, Christopher, his studio, or a fake
-testimonial. Every AI cover carries `imageCaption: 'Illustration created with
-AI.'` so readers know how it was made. Each cover is 1200x630 (Google Discover
+testimonial. On Christopher's direct request (Dec 11 2026), covers carry no AI
+caption or label. Each cover is 1200x630 (Google Discover
 and link previews) plus an 800-wide `-800.jpg` copy that phones load through
 `srcset`; both stay near or under 100 KB and 50 KB. Check every cover at full
 size before it ships: AI text often comes out garbled, so keep on-screen words
 to one or two quoted words, or none. The article page now marks the cover
-`fetchpriority="high"`, gives the schema image as an ImageObject (1200x630,
-with the caption), and sends `og:image:width`/`height`; every indexable page
+`fetchpriority="high"`, gives the schema image as an ImageObject (1200x630), and sends `og:image:width`/`height`; every indexable page
 sends `robots: index, follow, max-image-preview:large`; and the sitemap lists
 each article's cover under `image:image` and uses `updated` as `lastmod` when
 it is set.

@@ -725,3 +725,17 @@ main deploys through Vercel as usual, so a scheduled article goes live about
 article's `date` front matter matches its publish date. To hold an article,
 remove the label or turn the pull request into a draft. To publish one early,
 merge it by hand.
+
+**New portraits of Christopher (Dec 11 2026, Christopher's direct request).**
+`public/christopher.jpg` is now a 480x480 portrait of him in a cream knit
+sweater against a forest green wall; every page that already used that file
+(homepage, About, author notes on articles, case studies and support, and the
+schema `image`) picks it up. The contact page shows a second portrait,
+`public/images/christopher/contact.jpg` (cream sweater by a window, with a
+480-wide copy for phones), at the top of the contact column. A third,
+`public/images/christopher/hero.jpg` (at an oak table in a green polo, with
+an 800-wide copy), is saved for the homepage rebuild. The portraits were made
+with Seedream 5.5 from Christopher's own photos. On his direct request the
+site carries no AI label or caption on any image, portraits or article covers
+alike. Casual clothes only for him: knit sweaters and polos, no suits. Clients
+and case studies stay real photos and real screenshots.

@@ -6,7 +6,6 @@ summary: "A good small nonprofit website tells the story fast, makes giving easy
 keyword: nonprofit website examples
 image: /images/articles/nonprofit-website-examples.jpg
 imageAlt: 'A woman at a cafe table looking at a nonprofit website with an orange Donate button.'
-imageCaption: 'Illustration created with AI.'
 ---
 *By Christopher Clarke, founder of The Web3 Family · Inglewood, Los Angeles · December 2026*
 

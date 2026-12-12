@@ -6,7 +6,6 @@ summary: "Fewer than half of donors give again the next year. Research from Bloo
 keyword: thank you letter to donors
 image: /images/articles/thank-you-letter-to-donors.jpg
 imageAlt: 'A man handwriting a thank-you note to a donor at a sunlit desk.'
-imageCaption: 'Illustration created with AI.'
 ---
 *By Christopher Clarke, founder of The Web3 Family · Inglewood, Los Angeles · December 2026*
 

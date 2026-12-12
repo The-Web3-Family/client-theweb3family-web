@@ -3,6 +3,8 @@ title: How Do I Set Up a Nonprofit Donation Page That Keeps More of Every Gift?
 date: 2026-12-04T12:00:00Z
 description: "What the 2026 research says about donation pages, phone giving, and fees, and what we set up for the small nonprofits we work with in Los Angeles."
 keyword: nonprofit donation page
+image: /images/articles/nonprofit-donation-page.jpg
+imageAlt: 'Hands holding a phone with a simple donation form and an orange Give monthly button.'
 ---
 *By Christopher Clarke, founder of The Web3 Family, 20 years building websites · Inglewood, Los Angeles · Updated December 2026*
 

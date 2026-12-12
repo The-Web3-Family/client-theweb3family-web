@@ -6,7 +6,6 @@ summary: "In 2026, Wix runs $17 to $159 a month and Squarespace $19 to $99 a mon
 keyword: nonprofit website builder
 image: /images/articles/nonprofit-website-builder.jpg
 imageAlt: 'A messy desk of sticky notes and cables beside a tidy laptop showing a finished website.'
-imageCaption: 'Illustration created with AI.'
 ---
 *By Christopher Clarke, founder of The Web3 Family · Inglewood, Los Angeles · December 2026*
 

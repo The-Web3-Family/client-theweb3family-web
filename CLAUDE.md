@@ -725,3 +725,20 @@ main deploys through Vercel as usual, so a scheduled article goes live about
 article's `date` front matter matches its publish date. To hold an article,
 remove the label or turn the pull request into a draft. To publish one early,
 merge it by hand.
+
+**Share-a-nonprofit referrals (Dec 13 2026, Christopher's direct request).**
+`/share/` (`src/pages/share.astro`) explains the offer: when a nonprofit
+someone sent becomes a client and pays its first month, the sharer gets one
+free month of the Family Package (up to three), and the new client gets $50
+off its first month. Someone who isn't a client yet can give their free month
+to any nonprofit. The visitor types a first name and gets a personal link,
+`theweb3family.com/?ref=name`, with Text it, Email it and Copy link buttons.
+A small inline script in `Base.astro` reads `?ref=` on any page, keeps it in
+`sessionStorage` under `w3f_ref` for that visit (a named exception to the
+no-storage rule), registers it on PostHog events as `ref`, and adds
+`utm_source=referral&utm_campaign=<name>` to every Calendly link and popup,
+so the sharer's name shows on the booking in Calendly. The share page sends a
+`share_link_sent` PostHog event with the method and sharer. A footer link
+("Share us with a nonprofit") and one line on the contact page point to
+`/share/`; the share page is in the sitemap and stays out of the nav. The
+free month and the $50 credit are applied by hand in Stripe for now.

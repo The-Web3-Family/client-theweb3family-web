@@ -1,0 +1,69 @@
+---
+import Base from '../layouts/Base.astro';
+
+const title = "Share The Web3 Family with a Nonprofit | Earn a Free Month";
+const description = "Know a nonprofit that needs a website, donation page, or videos? Share The Web3 Family. When they become a client, you get a month free and they get $50 off.";
+---
+<Base title={title} description={description}>
+<section>
+  <div class="wrap">
+    <h1>Know a nonprofit that needs help?</h1>
+    <p class="subhead">Share us with them. When they become a client, you get a month free.</p>
+
+    <h2>How it works</h2>
+    <ol class="share-steps">
+      <li>Type your first name below to get your own link.</li>
+      <li>Send it to a nonprofit founder you know, by text or email.</li>
+      <li>When they pay their first month, you get one month of the Family Package free, and they get $50 off their first month.</li>
+    </ol>
+
+    <div class="share-box">
+      <label for="share-name">Your first name</label>
+      <input id="share-name" type="text" autocomplete="given-name" maxlength="40">
+      <p class="share-link" id="share-link">theweb3family.com</p>
+      <div class="share-actions">
+        <a id="share-text" href="sms:?&body=I%20think%20The%20Web3%20Family%20could%20help%20your%20nonprofit%3A%20https%3A%2F%2Ftheweb3family.com">Text it</a>
+        <a id="share-email" href="mailto:?subject=A%20studio%20for%20your%20nonprofit&body=I%20think%20The%20Web3%20Family%20could%20help%20your%20nonprofit%3A%20https%3A%2F%2Ftheweb3family.com">Email it</a>
+        <button id="share-copy" type="button">Copy link</button>
+      </div>
+    </div>
+
+    <h2>Good to know</h2>
+    <div class="prose">
+      <ul>
+        <li>Free months add up, up to three.</li>
+        <li>Sharing before you&rsquo;re a client? Give your free month to any nonprofit you care about.</li>
+        <li>Prefer to keep it simple? Ask them to mention your name when they book.</li>
+      </ul>
+    </div>
+    <p class="share-fine">Questions? Call or text <a href="tel:+13107036003">(310) 703-6003</a>.</p>
+  </div>
+</section>
+<script is:inline>
+  (function(){
+    var input = document.getElementById('share-name');
+    var out = document.getElementById('share-link');
+    var text = document.getElementById('share-text');
+    var mail = document.getElementById('share-email');
+    var copy = document.getElementById('share-copy');
+    var msg = 'I think The Web3 Family could help your nonprofit: ';
+    var link = function () {
+      var n = (input.value || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 40);
+      return 'https://theweb3family.com/' + (n ? '?ref=' + n : '');
+    };
+    var update = function () {
+      var l = link();
+      out.textContent = l.replace('https://', '');
+      text.href = 'sms:?&body=' + encodeURIComponent(msg + l);
+      mail.href = 'mailto:?subject=' + encodeURIComponent('A studio for your nonprofit') + '&body=' + encodeURIComponent(msg + l);
+    };
+    input.addEventListener('input', update);
+    copy.addEventListener('click', function () {
+      var l = link();
+      var done = function () { copy.textContent = 'Copied'; setTimeout(function () { copy.textContent = 'Copy link'; }, 2000); };
+      if (navigator.clipboard) { navigator.clipboard.writeText(l).then(done, done); } else { done(); }
+    });
+    [text, mail, copy].forEach(function (b) { b.addEventListener('click', function () { try { posthog.capture('share_link_sent', { method: b.id, sharer: link().split('ref=')[1] || '' }); } catch (e) {} }); });
+  })();
+</script>
+</Base>

@@ -12,6 +12,7 @@ const pages = [
   '/contact/',
   '/privacy/',
   '/support/',
+  '/share/',
 ];
 
 export const GET: APIRoute = async () => {

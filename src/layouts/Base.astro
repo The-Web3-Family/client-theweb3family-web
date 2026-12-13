@@ -109,6 +109,27 @@ const person = `{
     capture_pageview: true,
   });
 </script>
+<script is:inline>
+  (function(){
+    var ref = null;
+    try { ref = new URLSearchParams(location.search).get('ref'); } catch (e) {}
+    if (ref) { ref = ref.toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 40); }
+    try {
+      if (ref) { sessionStorage.setItem('w3f_ref', ref); } else { ref = sessionStorage.getItem('w3f_ref'); }
+    } catch (e) {}
+    if (!ref) { return; }
+    try { posthog.register({ ref: ref }); } catch (e) {}
+    var tag = function (u) { return u + (u.indexOf('?') > -1 ? '&' : '?') + 'utm_source=referral&utm_campaign=' + encodeURIComponent(ref); };
+    window.addEventListener('load', function () {
+      document.querySelectorAll('a[href^="https://calendly.com/"]').forEach(function (a) { a.href = tag(a.href); });
+      if (window.Calendly && Calendly.initPopupWidget && !Calendly.__w3fRef) {
+        var open = Calendly.initPopupWidget;
+        Calendly.initPopupWidget = function (o) { o = o || {}; if (o.url) { o.url = tag(o.url); } return open.call(Calendly, o); };
+        Calendly.__w3fRef = true;
+      }
+    });
+  })();
+</script>
 {isHome && <script is:inline type="application/ld+json" set:html={organization} />}
 {isHome && <script is:inline type="application/ld+json" set:html={person} />}
 </head>
@@ -176,6 +197,7 @@ const person = `{
       <p class="footer-line"><a href="https://www.instagram.com/theweb3familystudio" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/profile.php?id=61595722419849" target="_blank" rel="noopener">Facebook</a></p>
       <p class="footer-line"><a href="/privacy/">Privacy Policy</a></p>
       <p class="footer-line"><a href="/support/">Support the studio</a></p>
+      <p class="footer-line"><a href="/share/">Share us with a nonprofit</a></p>
     </div>
     <div class="footer-clients">
       <p class="footer-line footer-clients-label">Nonprofits we work with.</p>

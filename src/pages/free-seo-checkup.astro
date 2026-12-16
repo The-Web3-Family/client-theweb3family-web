@@ -1,0 +1,186 @@
+---
+import Base from '../layouts/Base.astro';
+import { CALENDLY, STRIPE_TRIAL_LINK } from '../site';
+
+const title = "Free Google Checkup for Nonprofit Websites | The Web3 Family";
+const description = "See how people find your nonprofit on Google. A free checkup shows your local search spot, your Google Maps listing, and 3 easy fixes in plain words.";
+const siteKey = import.meta.env.TURNSTILE_SITE_KEY || '';
+const trialHref = STRIPE_TRIAL_LINK || CALENDLY;
+---
+<Base title={title} description={description}>
+<section class="checkup">
+  <div class="wrap">
+    <h1>Can people find you on Google?</h1>
+    <p class="subhead">Get a free checkup for your nonprofit's website. It takes about one minute.</p>
+
+    <div id="checkup-intro">
+      <h2 class="checkup-h">What you will see</h2>
+      <ul class="checkup-good">
+        <li>Which Google searches already show your website.</li>
+        <li>Who shows up when people in your city look for help like yours.</li>
+        <li>If your Google Maps listing is set up and complete.</li>
+        <li>3 easy fixes, in plain words.</li>
+      </ul>
+    </div>
+
+    <form id="checkup-form" class="checkup-form" novalidate>
+      <label for="ck-website">Your website</label>
+      <input id="ck-website" name="website" type="text" inputmode="url" autocomplete="url" placeholder="myfoodpantry.org" required maxlength="80">
+
+      <label for="ck-org">Your organization's name</label>
+      <input id="ck-org" name="org" type="text" autocomplete="organization" placeholder="Inglewood Food Pantry" required maxlength="80">
+
+      <label for="ck-city">Your city</label>
+      <input id="ck-city" name="city" type="text" autocomplete="address-level2" placeholder="Inglewood" required maxlength="80">
+
+      <label for="ck-what">What do you do? Use a few words.</label>
+      <input id="ck-what" name="what" type="text" placeholder="food pantry" required maxlength="80">
+
+      {siteKey && <div class="cf-turnstile" data-sitekey={siteKey} data-theme="light"></div>}
+
+      <button class="cta checkup-btn" type="submit"><span>Check my website</span></button>
+      <p class="checkup-note">Free. No sign-up needed to see your results. We never sell your information.</p>
+      <p id="checkup-error" class="checkup-error" role="alert" hidden></p>
+    </form>
+
+    <p id="checkup-wait" class="checkup-wait" role="status" hidden>Checking your website. This takes about 30 seconds.</p>
+
+    <div id="checkup-results" class="checkup-results" aria-live="polite" hidden></div>
+
+    <p class="checkup-trust">We build websites for small Los Angeles nonprofits. Questions? Call us at <a href="tel:+13107036003">(310) 703-6003</a>.</p>
+  </div>
+</section>
+
+<template id="checkup-next">
+  <div class="checkup-next">
+    <h2>Want help with these?</h2>
+    <p>We can fix them for you. On a free 15-minute call, we will look at this report with you and tell you what we would do first. No cost, no pressure.</p>
+    <div class="actions">
+      <a class="cta" href={CALENDLY} data-ph-capture-attribute-cta="book_call" onclick={`Calendly.initPopupWidget({url:'${CALENDLY}'});return false;`}><span>Book a free 15-minute call</span></a>
+      <a class="checkup-second" href={trialHref} data-ph-capture-attribute-cta="start_trial" onclick={STRIPE_TRIAL_LINK ? undefined : `Calendly.initPopupWidget({url:'${CALENDLY}'});return false;`}>Start your free 2-week trial</a>
+      <p class="call-alt">or call us at <a href="tel:+13107036003">(310) 703-6003</a></p>
+    </div>
+  </div>
+</template>
+
+{siteKey && <script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>}
+<script is:inline>
+(function () {
+  var form = document.getElementById('checkup-form');
+  var wait = document.getElementById('checkup-wait');
+  var out = document.getElementById('checkup-results');
+  var errBox = document.getElementById('checkup-error');
+  var intro = document.getElementById('checkup-intro');
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function track(name, props) {
+    try { if (window.posthog) window.posthog.capture(name, props || {}); } catch (e) {}
+  }
+  function page(pos) {
+    if (!pos) return '';
+    return pos <= 10 ? 'Page 1' : pos <= 20 ? 'Page 2' : 'Page ' + Math.ceil(pos / 10);
+  }
+  function section(title, body) {
+    return '<div class="checkup-section"><h2 class="checkup-h">' + title + '</h2>' + body + '</div>';
+  }
+
+  function render(r) {
+    var date = new Date(r.checkedOn).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+    var html = '<p class="checkup-for">Here is what we found for ' + esc(r.org) + '.</p>';
+    html += '<p class="checkup-date">Checked on ' + esc(date) + ' for ' + esc(r.domain) + '.</p>';
+    html += '<div class="checkup-score"><p class="checkup-score-label">Your Google checkup score</p>' +
+      '<p class="checkup-score-num"><span>' + esc(r.score) + '</span> out of 100</p>' +
+      '<p>' + (r.score > 80 ? 'You are in good shape. Here is how to keep it that way.' : 'There is room to grow, and the next steps are simple.') + '</p></div>';
+
+    if (r.working && r.working.length) {
+      html += section('What is already working', '<ul class="checkup-good">' + r.working.map(function (w) { return '<li>' + esc(w) + '</li>'; }).join('') + '</ul>');
+    }
+    if (r.wins && r.wins.length) {
+      html += section('3 easy wins', '<ol class="checkup-wins">' + r.wins.map(function (w) {
+        return '<li><strong>' + esc(w.title) + '</strong><span>' + esc(w.why) + '</span><span class="checkup-we">We can do this for you.</span></li>';
+      }).join('') + '</ol>');
+    }
+    if (r.local && r.local.top && r.local.top.length) {
+      var lead = r.local.position ? '<p>You are number ' + esc(r.local.position) + ' in this search.</p>' : '<p>Your site is not in the top 10 for this search yet.</p>';
+      html += section('Who shows up when people search "' + esc(r.what) + ' in ' + esc(r.city) + '"', lead +
+        '<ol class="checkup-list">' + r.local.top.map(function (t) {
+          return '<li' + (t.mine ? ' class="is-mine"' : '') + '><strong>' + esc(t.title) + '</strong><span>' + esc(t.domain) + (t.maps ? ' (on Google Maps)' : '') + (t.mine ? ' (that is you)' : '') + '</span></li>';
+        }).join('') + '</ol>');
+    }
+    if (r.maps) {
+      var m = r.maps, body;
+      if (!m.found) {
+        body = '<p>We could not find a Google Maps listing for ' + esc(r.org) + ' in ' + esc(r.city) + '. A free listing helps people find your hours, call you, and get directions.</p>';
+      } else {
+        var row = function (ok, label) { return '<li class="' + (ok ? 'is-ok' : 'is-miss') + '">' + (ok ? 'Yes: ' : 'Not yet: ') + label + '</li>'; };
+        body = '<p>We found <strong>' + esc(m.name) + '</strong>' + (m.category ? ' (' + esc(m.category) + ')' : '') + '. Is this you?</p><ul class="checkup-checks">' +
+          row(m.linksToSite, 'links to your website') + row(m.phone, 'shows your phone number') + row(m.hours, 'shows your hours') +
+          row(m.photos >= 3, 'has 3 or more photos (' + esc(m.photos) + ' now)') + '</ul>' +
+          (m.rating ? '<p>Rating: ' + esc(m.rating) + ' out of 5 from ' + esc(m.reviews) + ' reviews.</p>' : '');
+      }
+      html += section('Your Google Maps listing', body);
+    }
+    if (r.keywords) {
+      var k = r.keywords;
+      html += section('Searches where you already show up', k.top.length ?
+        '<p>Google shows your site for about ' + esc(k.total) + ' searches. Here are the biggest:</p><ul class="checkup-list">' + k.top.map(function (x) {
+          return '<li><strong>' + esc(x.keyword) + '</strong><span>' + esc(page(x.position)) + '</span></li>';
+        }).join('') + '</ul>' :
+        '<p>Google is not showing your site for many searches yet. That is common, and it is fixable.</p>');
+    }
+    if (r.competitors && r.competitors.length) {
+      html += section('Sites that show up for the same searches', '<ul class="checkup-list">' + r.competitors.map(function (d) { return '<li><span>' + esc(d) + '</span></li>'; }).join('') + '</ul>');
+    }
+    html += section('What fixing this could mean', '<p>When these are fixed, it is easier for people to find your hours, call you, and give. No one can promise a spot on Google. We can make sure Google has what it needs.</p>');
+    out.innerHTML = html;
+    out.appendChild(document.getElementById('checkup-next').content.cloneNode(true));
+    var foot = document.createElement('p');
+    foot.className = 'checkup-cost';
+    foot.textContent = 'This checkup used about ' + (r.costCents || 4) + ' cents of search data. We pay it, gladly.';
+    out.appendChild(foot);
+    var again = document.createElement('p');
+    again.innerHTML = '<a href="/free-seo-checkup/">Check another website</a>';
+    out.appendChild(again);
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    errBox.hidden = true;
+    var data = Object.fromEntries(new FormData(form).entries());
+    data.turnstile = data['cf-turnstile-response'] || '';
+    delete data['cf-turnstile-response'];
+    if (!data.website || !data.org || !data.city || !data.what) {
+      errBox.textContent = 'Please fill in all four boxes.';
+      errBox.hidden = false;
+      return;
+    }
+    form.hidden = true;
+    intro.hidden = true;
+    wait.hidden = false;
+    track('checkup_started');
+    fetch('/api/seo-checkup', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (x) {
+        wait.hidden = true;
+        if (!x.ok) throw new Error(x.j.error || 'Something went wrong.');
+        render(x.j);
+        out.hidden = false;
+        out.scrollIntoView({ block: 'start' });
+        track('checkup_completed', { score: x.j.score, cached: Boolean(x.j.cached) });
+      })
+      .catch(function (err) {
+        wait.hidden = true;
+        form.hidden = false;
+        intro.hidden = false;
+        errBox.textContent = err.message || 'Something went wrong. Please try again, or call us at (310) 703-6003.';
+        errBox.hidden = false;
+        if (window.turnstile) try { window.turnstile.reset(); } catch (e2) {}
+      });
+  });
+})();
+</script>
+</Base>

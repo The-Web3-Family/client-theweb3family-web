@@ -746,3 +746,26 @@ to one or two quoted words, or none. The article page now marks the cover
 sends `robots: index, follow, max-image-preview:large`; and the sitemap lists
 each article's cover under `image:image` and uses `updated` as `lastmod` when
 it is set.
+
+**Free Google checkup (Dec 15 2026, Christopher's direct request).** A free
+lead tool lives at `/free-seo-checkup` (`src/pages/free-seo-checkup.astro`)
+and runs on one new Vercel function, `api/seo-checkup.js`, in the same
+pattern as `api/subscribe.js`. A visitor enters their website, organization
+name, city, and what they do. The function runs five DataForSEO calls at
+once (page check on the homepage and `/donate`, ranked keywords limit 10,
+competitors limit 10, one live mobile Google search for "[what they do]
+[city]", and the Google Maps listing), scores the results out of 100, and
+returns the report. About $0.034 per report. Results show right away with no
+email. The full spec, scoring table and copy live in the "Free Google
+checkup: build brief" doc; this page follows it. The page carries a small
+inline script (the form, the results, Cloudflare Turnstile): a named
+exception to the zero-JavaScript rule, scoped to this one page. Protections:
+Turnstile on the server, 3 new reports per visitor per day, 100 per day for
+the site, and each report saved for 7 days (Upstash Redis over its REST API,
+no new package). Settings live in Vercel only: `DATAFORSEO_LOGIN`,
+`DATAFORSEO_PASSWORD`, `TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY`,
+`UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN`. Without the Upstash
+pair, saving and caps switch off and the DataForSEO daily spending limit is
+the only cap, so set that limit ($5) in the DataForSEO dashboard. Without the
+Turnstile pair, the bot check switches off. The page is in the sitemap and
+stays off the menu and the homepage until Christopher says where it goes.

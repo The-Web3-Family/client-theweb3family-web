@@ -2,6 +2,9 @@
   "framework": "astro",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
+  "functions": {
+    "api/seo-checkup.js": { "maxDuration": 60 }
+  },
   "redirects": [
     { "source": "/proof", "destination": "/case-studies/", "permanent": true },
     { "source": "/proof/", "destination": "/case-studies/", "permanent": true },
@@ -12,6 +15,7 @@
   ],
   "headers": [
     { "source": "/api/subscribe", "headers": [{ "key": "Cache-Control", "value": "no-store" }] },
+    { "source": "/api/seo-checkup", "headers": [{ "key": "Cache-Control", "value": "no-store" }] },
     { "source": "/preview/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive" }, { "key": "Cache-Control", "value": "no-store" }] }
   ]
 }

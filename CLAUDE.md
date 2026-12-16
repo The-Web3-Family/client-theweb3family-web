@@ -746,3 +746,59 @@ to one or two quoted words, or none. The article page now marks the cover
 sends `robots: index, follow, max-image-preview:large`; and the sitemap lists
 each article's cover under `image:image` and uses `updated` as `lastmod` when
 it is set.
+
+**Free Google checkup (Dec 16 2026, Christopher's "Free Google checkup:
+build brief for Claude Code").** `/free-seo-checkup/`
+(`src/pages/free-seo-checkup.astro`) lets a nonprofit enter its website,
+name, city, and a few words on what it does, and shows a report on the same
+page with no email needed: a score out of 100, up to 2 things already
+working, up to 3 easy wins with "We can do this for you.", the top 5 results
+(Maps and regular together) for "[what you do] in [city]" with their own
+site marked, their Google Maps listing, up to 5 searches where they show up
+(Page 1 or Page 2), up to 5 sites that show up for the same searches (big
+directories removed), "What fixing this could mean", the booking button,
+the trial button, the phone line, and a "This checkup used about N cents of
+search data" line. All landing copy is the brief's, word for word; the trial
+button reads "Start my free 2-week trial" to match the Dec 11 rule. The page
+is in `sitemap.xml.ts`, in neither menu, and off the homepage.
+- **The server side is one Vercel function, `api/seo-checkup.js`** (same
+  pattern as `api/subscribe.js`, plain `fetch`, no new npm package). It runs
+  five DataForSEO calls at once with `Promise.allSettled`: page check
+  (`on_page/instant_pages`, homepage plus `/donate`), ranked searches
+  (`ranked_keywords`, pages 1 and 2 only), competitors (`competitors_domain`),
+  the local search (`serp/google/organic/live/advanced`, mobile, Los Angeles,
+  retried once when it fails early), and the Maps listing
+  (`business_data/google/my_business_info`). A failed call hides its section
+  and its points leave the score, which is rescaled to 100. A Maps answer of
+  "No Search Results" (40102) counts as "listing not found", and a listing
+  whose name and website both differ from the visitor's counts as not found
+  too. When no listing is found, the four "add X to your listing" wins stay
+  off the list. The scoring table and every "why it matters" line live at
+  the top of the function. `vercel.json` gives it 60 seconds and
+  `Cache-Control: no-store`.
+- **Protections:** Cloudflare Turnstile on the form when
+  `TURNSTILE_SITE_KEY` is set at build time and `TURNSTILE_SECRET_KEY` on
+  the server (skipped when either is missing); a public-domain-only input
+  check (no IP addresses, `localhost` or private suffixes) and 80-character
+  text fields; saved reports for 7 days per website plus "what you do" plus
+  city in Upstash Redis over its REST API, free on repeat; 3 new reports per
+  visitor per day (the IP is stored only as a hash) and 100 per day for the
+  whole site, with the brief's cap message. Without the Upstash variables
+  it skips saving and caps and relies on the DataForSEO daily limit. The
+  function logs only the cost and which calls failed, never the visitor's
+  answers.
+- **Settings Christopher adds in Vercel** (Production and Preview, then
+  redeploy): `DATAFORSEO_LOGIN`, `DATAFORSEO_PASSWORD`, `TURNSTILE_SITE_KEY`,
+  `TURNSTILE_SECRET_KEY`, `UPSTASH_REDIS_REST_URL`,
+  `UPSTASH_REDIS_REST_TOKEN`. Until the DataForSEO pair exists, every
+  checkup answers with the friendly "try again" message. In the DataForSEO
+  dashboard: a $5 daily spending limit and the duplicate-task limit.
+- **A named exception to the zero-JavaScript rule, scoped to this one
+  page:** a small inline script sends the form, renders the report with
+  `textContent` (no visitor text is ever written as HTML), and sends
+  PostHog `checkup_started` and `checkup_completed` events with only the
+  score and whether it was a saved copy. Cloudflare Turnstile becomes an
+  external dependency on this page only. The form carries `ph-no-capture`
+  and the form and report carry `data-clarity-mask`, so the visitor's
+  answers stay out of PostHog and Clarity. The Privacy page has a matching
+  paragraph.

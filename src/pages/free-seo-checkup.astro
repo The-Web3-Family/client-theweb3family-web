@@ -1,0 +1,262 @@
+---
+import Base from '../layouts/Base.astro';
+import { callLink, trialLink } from '../site';
+
+const title = "Free Google Checkup for Nonprofits | The Web3 Family";
+const description = "Can people find your nonprofit on Google? Get a free checkup of your website in about one minute. No sign-up needed to see your results.";
+const siteKey = import.meta.env.TURNSTILE_SITE_KEY || process.env.TURNSTILE_SITE_KEY || '';
+---
+<Base title={title} description={description}>
+<section class="checkup-intro">
+  <div class="wrap">
+    <h1>Can people find you on Google?</h1>
+    <p class="subhead">Get a free checkup for your nonprofit&rsquo;s website. It takes about one minute.</p>
+
+    <div class="checkup-grid">
+      <div class="checkup-see">
+        <h2 class="checkup-see-heading">What you will see</h2>
+        <ul class="checkup-list">
+          <li>Which Google searches already show your website.</li>
+          <li>Who shows up when people in your city look for help like yours.</li>
+          <li>If your Google Maps listing is set up and complete.</li>
+          <li>3 easy fixes, in plain words.</li>
+        </ul>
+      </div>
+
+      <form class="contact-form checkup-form ph-no-capture" id="checkup-form" action="/api/seo-checkup" method="post" data-clarity-mask="true" novalidate>
+        <label>Your website
+          <input type="text" name="website" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="myfoodpantry.org" maxlength="200" required>
+        </label>
+        <label>Your organization&rsquo;s name
+          <input type="text" name="org" autocomplete="organization" placeholder="Inglewood Food Pantry" maxlength="80" required>
+        </label>
+        <label>Your city
+          <input type="text" name="city" autocomplete="address-level2" placeholder="Inglewood" maxlength="80" required>
+        </label>
+        <label>What do you do? Use a few words.
+          <input type="text" name="what" placeholder="food pantry" maxlength="80" required>
+        </label>
+        {siteKey && <div class="cf-turnstile checkup-turnstile" data-sitekey={siteKey}></div>}
+        <button type="submit" class="cta"><span>Check my website</span></button>
+        <p class="checkup-note">Free. No sign-up needed to see your results. We never sell your information.</p>
+        <div class="form-status checkup-status" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+
+    <p class="checkup-trust">We build websites for small Los Angeles nonprofits. Questions? Call us at <a href="tel:+13107036003" data-ph-capture-attribute-cta="call_tap">(310) 703-6003</a>.</p>
+  </div>
+</section>
+
+<section class="band checkup-results" id="checkup-results" hidden tabindex="-1" aria-labelledby="checkup-found">
+  <div class="wrap">
+    <div id="checkup-report" data-clarity-mask="true"></div>
+
+    <div class="checkup-block">
+      <h3>What fixing this could mean</h3>
+      <p>When these are fixed, it is easier for people to find your hours, call you, and give. No one can promise a spot on Google. We can make sure Google has what it needs.</p>
+    </div>
+
+    <div class="checkup-block checkup-next">
+      <h3>Your next step</h3>
+      <a class="cta" {...callLink} data-ph-capture-attribute-placement="checkup">
+        <span>Book a free 15-minute call</span>
+      </a>
+      <a class="checkup-trial" {...trialLink} data-ph-capture-attribute-placement="checkup"><span>Start my free <span class="nowrap">2-week</span> trial</span></a>
+      <p class="call-alt">or call <a href="tel:+13107036003" data-ph-capture-attribute-cta="call_tap" data-ph-capture-attribute-placement="checkup">(310) 703-6003</a></p>
+    </div>
+
+    <p class="checkup-cost" id="checkup-cost"></p>
+  </div>
+</section>
+
+{siteKey && <script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>}
+<script is:inline>
+(function () {
+  var form = document.getElementById('checkup-form');
+  var results = document.getElementById('checkup-results');
+  var report = document.getElementById('checkup-report');
+  var costLine = document.getElementById('checkup-cost');
+  if (!form || !results || !report) return;
+  var button = form.querySelector('[type=submit]');
+  var status = form.querySelector('.checkup-status');
+
+  function track(name, props) {
+    try { if (window.posthog && window.posthog.capture) window.posthog.capture(name, props || {}); } catch (e) {}
+  }
+
+  function el(tag, className, text) {
+    var node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined && text !== null) node.textContent = text;
+    return node;
+  }
+
+  function block(heading) {
+    var wrap = el('div', 'checkup-block');
+    wrap.appendChild(el('h3', null, heading));
+    return wrap;
+  }
+
+  function list(items, className) {
+    var ul = el('ul', className || 'checkup-list');
+    items.forEach(function (item) { ul.appendChild(typeof item === 'string' ? el('li', null, item) : item); });
+    return ul;
+  }
+
+  function formatDate(iso) {
+    var d = new Date(iso);
+    if (isNaN(d)) return '';
+    return d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+  }
+
+  function render(data) {
+    report.textContent = '';
+
+    var top = el('div', 'checkup-block checkup-top');
+    var found = el('h2', null, 'Here is what we found for ' + data.org + '.');
+    found.id = 'checkup-found';
+    top.appendChild(found);
+    var when = formatDate(data.checkedAt);
+    if (when) top.appendChild(el('p', 'checkup-date', 'Checked on ' + when + '.'));
+    var score = el('p', 'checkup-score');
+    score.appendChild(document.createTextNode('Your Google checkup score: '));
+    score.appendChild(el('span', 'checkup-score-num', String(data.score)));
+    score.appendChild(document.createTextNode(' out of 100.'));
+    top.appendChild(score);
+    top.appendChild(el('p', null, data.score > 80
+      ? 'You are in good shape. Here is how to keep it that way.'
+      : 'There is room to grow, and the next steps are simple.'));
+    report.appendChild(top);
+
+    if (data.working && data.working.length) {
+      var working = block('What is already working');
+      working.appendChild(list(data.working.map(function (w) { return w.title; }), 'checkup-list'));
+      report.appendChild(working);
+    }
+
+    if (data.wins && data.wins.length) {
+      var wins = block(data.wins.length === 1 ? '1 easy win' : data.wins.length + ' easy wins');
+      var ol = el('ol', 'checkup-wins');
+      data.wins.forEach(function (w) {
+        var li = el('li');
+        li.appendChild(el('p', 'checkup-win-title', w.title));
+        li.appendChild(el('p', null, w.why));
+        li.appendChild(el('p', 'checkup-win-help', 'We can do this for you.'));
+        ol.appendChild(li);
+      });
+      wins.appendChild(ol);
+      report.appendChild(wins);
+    }
+
+    if (data.local && data.local.items && data.local.items.length) {
+      var local = block('Who shows up when people search “' + data.local.query + '”');
+      var lol = el('ol', 'checkup-ranks');
+      data.local.items.forEach(function (item) {
+        var li = el('li', item.isYou ? 'is-you' : null);
+        li.appendChild(el('span', 'checkup-rank-name', item.title));
+        var meta = el('span', 'checkup-rank-meta', (item.kind === 'maps' ? 'Google Maps' : 'Website') + (item.domain ? ' · ' + item.domain : ''));
+        li.appendChild(meta);
+        if (item.isYou) li.appendChild(el('span', 'checkup-you', 'This is you'));
+        lol.appendChild(li);
+      });
+      local.appendChild(lol);
+      report.appendChild(local);
+    }
+
+    if (data.maps) {
+      var maps = block('Your Google Maps listing');
+      if (data.maps.found) {
+        maps.appendChild(el('p', null, 'We found your listing: ' + data.maps.name + '.'));
+        var photos = data.maps.photos === 1 ? '1 photo' : data.maps.photos + ' photos';
+        var reviews = data.maps.reviews
+          ? data.maps.rating + ' stars from ' + data.maps.reviews.toLocaleString('en-US') + (data.maps.reviews === 1 ? ' review' : ' reviews')
+          : 'none yet';
+        maps.appendChild(list([
+          'Phone number: ' + (data.maps.phone ? 'listed' : 'missing'),
+          'Website link: ' + (data.maps.website ? 'listed' : 'missing'),
+          'Hours: ' + (data.maps.hours ? 'listed' : 'missing'),
+          'Photos: ' + photos,
+          'Reviews: ' + reviews
+        ], 'checkup-facts'));
+      } else {
+        maps.appendChild(el('p', null, 'We did not find a Google Maps listing for ' + data.org + ' in ' + data.city + '.'));
+      }
+      report.appendChild(maps);
+    }
+
+    if (data.keywords) {
+      var kw = block('Searches where you already show up');
+      if (data.keywords.items && data.keywords.items.length) {
+        kw.appendChild(list(data.keywords.items.map(function (k) {
+          var li = el('li');
+          li.appendChild(el('span', 'checkup-rank-name', k.keyword));
+          li.appendChild(el('span', 'checkup-rank-meta', 'Page ' + k.page));
+          return li;
+        }), 'checkup-ranks checkup-ranks-plain'));
+      } else {
+        kw.appendChild(el('p', null, 'Google is not showing your site for many searches yet. That is common, and it is fixable.'));
+      }
+      report.appendChild(kw);
+    }
+
+    if (data.competitors && data.competitors.length) {
+      var comp = block('Sites that show up for the same searches');
+      comp.appendChild(list(data.competitors, 'checkup-facts'));
+      report.appendChild(comp);
+    }
+
+    var cents = Math.max(1, Math.round(data.costCents || 4));
+    costLine.textContent = 'This checkup used about ' + cents + (cents === 1 ? ' cent' : ' cents') + ' of search data. We pay it, gladly.';
+
+    results.hidden = false;
+    results.focus({ preventScroll: true });
+    results.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  function value(name) {
+    var input = form.elements[name];
+    return input ? input.value.trim() : '';
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var payload = { website: value('website'), org: value('org'), city: value('city'), what: value('what') };
+    if (!payload.website || !payload.org || !payload.city || !payload.what) {
+      status.textContent = 'Please fill in all four boxes.';
+      return;
+    }
+    var tokenInput = form.querySelector('[name="cf-turnstile-response"]');
+    if (tokenInput) payload.token = tokenInput.value;
+
+    button.disabled = true;
+    status.textContent = 'Checking your website. This takes about 30 seconds.';
+    track('checkup_started');
+
+    fetch('/api/seo-checkup', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify(payload)
+    })
+      .then(function (res) {
+        return res.json().catch(function () { return {}; }).then(function (data) { return { ok: res.ok, data: data }; });
+      })
+      .then(function (out) {
+        if (!out.ok || typeof out.data.score !== 'number') {
+          status.textContent = out.data.message || 'Something went wrong on our side. Please try again in a minute, or call us at (310) 703-6003.';
+          return;
+        }
+        status.textContent = 'Your results are ready below.';
+        render(out.data);
+        track('checkup_completed', { score: out.data.score, saved_copy: !!out.data.cached });
+      })
+      .catch(function () {
+        status.textContent = 'Something went wrong on our side. Please try again in a minute, or call us at (310) 703-6003.';
+      })
+      .then(function () {
+        button.disabled = false;
+        try { if (window.turnstile) window.turnstile.reset(); } catch (e) {}
+      });
+  });
+})();
+</script>
+</Base>

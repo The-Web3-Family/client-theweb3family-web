@@ -23,3 +23,8 @@ of Trello. Nothing in this folder is built into the site.
   headings and page changes for the hub and the three case studies, plus
   bigger article openings. Next step: Christopher picks what to apply, then
   the case study pages get updated from it. The pages are unchanged for now.
+- **How to start a nonprofit in California** (Dec 16 to 17 2026, from the
+  Trello card): `california-nonprofit-start.md`. The start order and fees
+  are drafted from secondary pages. Next steps: confirm every fee on the
+  official SOS, AG, FTB and IRS pages, write a one-paragraph summary for
+  prospects, and compare the run's cost with Perplexity.

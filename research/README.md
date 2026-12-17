@@ -28,3 +28,18 @@ of Trello. Nothing in this folder is built into the site.
   are drafted from secondary pages. Next steps: confirm every fee on the
   official SOS, AG, FTB and IRS pages, write a one-paragraph summary for
   prospects, and compare the run's cost with Perplexity.
+- **A better-looking alternative to Calendly** (Dec 17 2026):
+  `calendly-alternative.md`, with the full deep research prompt. Next: pick
+  the tool and plan the swap on the website.
+- **A cheaper alternative to Supabase** (Dec 17 2026):
+  `supabase-alternative.md`, with the full deep research prompt. Next: pick
+  the stack and plan the move.
+
+## Build tasks waiting on research
+
+- **Website checkup: save report results in Supabase**:
+  `../plans/checkup-supabase.md`. Waits on PR #55 and the Supabase
+  alternative research.
+- **Case study hero with client socials**:
+  `../plans/case-study-hero-and-socials.md`. Waits on the social logo
+  decision and each client's account list.

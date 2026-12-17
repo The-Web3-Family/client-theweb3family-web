@@ -18,3 +18,8 @@ of Trello. Nothing in this folder is built into the site.
   cloud browser and in Chrome on his computer, with his phone as the remote,
   and compares every option. Next step: pick an option and try it on one
   real task.
+- **Case study keywords** (Claude Doc "Case study SEO plan for The Web3
+  Family", Dec 15 2026): `case-study-keywords.md`. Target keywords, titles,
+  headings and page changes for the hub and the three case studies, plus
+  bigger article openings. Next step: Christopher picks what to apply, then
+  the case study pages get updated from it. The pages are unchanged for now.

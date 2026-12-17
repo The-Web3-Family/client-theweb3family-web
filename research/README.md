@@ -35,6 +35,11 @@ of Trello. Nothing in this folder is built into the site.
   `supabase-alternative.md`, with the full deep research prompt. Next: pick
   the stack and plan the move.
 
+- **Shareholder vs. customer economy, and what has fixed it historically**
+  (Dec 16 call): `shareholder-vs-customer-economy.md`, with the full deep
+  research prompt and the draft Threads hook. Next: run the prompt, then
+  turn the findings into Threads posts and video ideas.
+
 ## Build tasks waiting on research
 
 - **Website checkup: save report results in Supabase**:

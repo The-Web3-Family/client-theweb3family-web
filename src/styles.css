@@ -590,3 +590,61 @@ footer p:last-child{margin-bottom:0}
 .article-cover figcaption{font-size:18px;color:var(--muted);margin-top:8px}
 .article-letter{font-size:20px;margin:0 0 24px}
 
+
+.nowrap{white-space:nowrap}
+.checkup-intro .subhead{margin-bottom:var(--space-6)}
+.checkup-grid{display:grid;gap:var(--space-6)}
+.checkup-grid>*{min-width:0}
+.checkup-see-heading{font-size:21px;font-weight:700;letter-spacing:0;margin-bottom:var(--space-3)}
+.checkup-see-heading::after{content:none}
+.checkup-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:var(--space-3)}
+.checkup-list li{position:relative;padding-left:30px}
+.checkup-list li::before{content:"\2713";position:absolute;left:0;color:var(--land);font-weight:800}
+.checkup-form{margin:0;max-width:520px}
+.checkup-form input::placeholder{color:var(--muted);opacity:.85}
+.checkup-form button.cta{align-self:stretch}
+.checkup-turnstile{min-height:65px}
+.checkup-note{margin:0;color:var(--muted)}
+.checkup-status{font-weight:600}
+.checkup-status:empty{display:none}
+.checkup-trust{margin:var(--space-6) 0 0;color:var(--muted)}
+.checkup-trust a{color:var(--forest)}
+.checkup-results{scroll-margin-top:var(--space-4)}
+.checkup-results:focus{outline:none}
+.checkup-block{max-width:720px;margin:0 0 var(--space-7)}
+.checkup-block p{margin:0 0 var(--space-2)}
+.checkup-block h3{margin-bottom:var(--space-3)}
+.checkup-top h2{margin-bottom:var(--space-2)}
+.checkup-top h2::after{margin-bottom:var(--space-4)}
+.checkup-date{color:var(--muted)}
+.checkup-score{font-size:21px;font-weight:700;color:var(--forest);margin-top:var(--space-4)!important}
+.checkup-score-num{font-family:var(--font-mono);font-variant-numeric:tabular-nums lining-nums;font-weight:600;font-size:44px;line-height:1;color:var(--forest)}
+.checkup-wins{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:var(--space-4);counter-reset:win}
+.checkup-wins li{counter-increment:win;position:relative;background:var(--cream-light);border:1px solid var(--hair);border-top:4px solid var(--orange);border-radius:3px;padding:var(--space-4) var(--space-4) var(--space-4) 60px}
+.checkup-wins li::before{content:counter(win);position:absolute;left:var(--space-4);top:var(--space-4);width:30px;height:30px;border-radius:50%;background:var(--forest);color:var(--cream);font-family:var(--font-mono);font-weight:600;font-size:18px;display:flex;align-items:center;justify-content:center}
+.checkup-wins p{margin:0 0 var(--space-1)}
+.checkup-win-title{font-weight:700;color:var(--forest)}
+.checkup-win-help{font-weight:600;color:var(--rust)}
+.checkup-ranks{list-style:none;margin:0;padding:0;border-top:1px solid var(--hair)}
+.checkup-ranks li{display:flex;flex-wrap:wrap;align-items:baseline;gap:var(--space-1) var(--space-3);padding:var(--space-3) 0;border-bottom:1px solid var(--hair);overflow-wrap:anywhere}
+.checkup-ranks li::before{content:none}
+.checkup-ranks .checkup-rank-name{font-weight:700;color:var(--charcoal)}
+.checkup-ranks .checkup-rank-meta{color:var(--muted)}
+.checkup-ranks li.is-you{background:var(--cream-light);padding-inline:var(--space-3);border-left:4px solid var(--orange)}
+.checkup-you{font-weight:700;color:var(--rust)}
+.checkup-ranks-plain{border-top:1px solid var(--hair)}
+.checkup-ranks-plain li{padding-left:0}
+.checkup-facts{margin:var(--space-2) 0 0;padding-left:24px;display:flex;flex-direction:column;gap:var(--space-1);overflow-wrap:anywhere}
+.checkup-next .cta{width:100%;max-width:420px;margin-bottom:var(--space-3)}
+.checkup-trial{
+  display:flex;align-items:center;justify-content:center;text-align:center;
+  width:100%;max-width:420px;min-height:56px;padding:12px 20px;margin-bottom:var(--space-3);
+  font-weight:700;font-size:18px;text-decoration:none;
+  color:var(--forest);background:var(--cream);border:2px solid var(--forest);border-radius:3px;
+}
+.checkup-trial:hover{background:var(--cream-deep)}
+.checkup-cost{color:var(--muted);margin:0}
+@media (min-width:760px){
+  .checkup-grid{grid-template-columns:1fr 1.15fr;gap:var(--space-8);align-items:start}
+  .checkup-form button.cta{align-self:flex-start}
+}

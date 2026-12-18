@@ -40,6 +40,11 @@ of Trello. Nothing in this folder is built into the site.
   research prompt and the draft Threads hook. Next: run the prompt, then
   turn the findings into Threads posts and video ideas.
 
+- **A desktop review desk for work from parallel agents** (Dec 17 call):
+  `review-desk.md`, with the deep research prompt. Text, images and videos
+  as cards to approve, reject or comment on. Next: run the prompt, then
+  pick a tool.
+
 ## Build tasks waiting on research
 
 - **Website checkup: save report results in Supabase**:

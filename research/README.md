@@ -29,21 +29,21 @@ of Trello. Nothing in this folder is built into the site.
   official SOS, AG, FTB and IRS pages, write a one-paragraph summary for
   prospects, and compare the run's cost with Perplexity.
 - **A better-looking alternative to Calendly** (Dec 17 2026):
-  `calendly-alternative.md`, with the full deep research prompt. Next: pick
+  `calendly-alternative.md`, with the full deep research prompt. Gemini report (Dec 17): `calendly-alternative-gemini-report.md`, which recommends Cal.com. Next: pick
   the tool and plan the swap on the website.
 - **A cheaper alternative to Supabase** (Dec 17 2026):
-  `supabase-alternative.md`, with the full deep research prompt. Next: pick
+  `supabase-alternative.md`, with the full deep research prompt. Gemini report (Dec 17): `supabase-alternative-gemini-report.md`, which recommends Neon in a hybrid setup. Next: pick
   the stack and plan the move.
 
 - **Shareholder vs. customer economy, and what has fixed it historically**
   (Dec 16 call): `shareholder-vs-customer-economy.md`, with the full deep
-  research prompt and the draft Threads hook. Next: run the prompt, then
-  turn the findings into Threads posts and video ideas.
+  research prompt and the draft Threads hook. Gemini report (Dec 17):
+  `shareholder-vs-customer-economy-gemini-report.md`. Next: turn the
+  findings into Threads posts and video ideas.
 
 - **A desktop review desk for work from parallel agents** (Dec 17 call):
-  `review-desk.md`, with the deep research prompt. Text, images and videos
-  as cards to approve, reject or comment on. Next: run the prompt, then
-  pick a tool.
+  `review-desk.md`, with the deep research prompt. Gemini report (Dec 17): `review-desk-gemini-report.md`, which recommends NocoDB. Text, images and videos
+  as cards to approve, reject or comment on. Next: pick a tool.
 
 ## Build tasks waiting on research
 

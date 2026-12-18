@@ -21,8 +21,13 @@ of Trello. Nothing in this folder is built into the site.
 - **Case study keywords** (Claude Doc "Case study SEO plan for The Web3
   Family", Dec 15 2026): `case-study-keywords.md`. Target keywords, titles,
   headings and page changes for the hub and the three case studies, plus
-  bigger article openings. Next step: Christopher picks what to apply, then
-  the case study pages get updated from it. The pages are unchanged for now.
+  bigger article openings.
+- **Case study deep research report** (the five deep research prompts, run
+  Dec 18 2026): `case-study-deep-research-report.md`. Done. What buyers
+  search, what competitors put on their case study pages, what ranks and
+  converts, AI search visibility, and topic gaps. Next step: Christopher
+  picks what to apply, then the case study pages get rewritten from the
+  keyword file and this report. The pages are unchanged for now.
 - **How to start a nonprofit in California** (Dec 16 to 17 2026, from the
   Trello card): `california-nonprofit-start.md`. The start order and fees
   are drafted from secondary pages. Next steps: confirm every fee on the

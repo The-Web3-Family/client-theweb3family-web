@@ -53,3 +53,9 @@ of Trello. Nothing in this folder is built into the site.
 - **Case study hero with client socials**:
   `../plans/case-study-hero-and-socials.md`. Waits on the social logo
   decision and each client's account list.
+
+## Christopher's own tasks
+
+- **LinkedIn comment targets** (Dec 18 2026): `../tasks/linkedin-comment-targets.md`.
+  14 posts to comment under, starting with Thomas Claffey, Richard Ayoub and
+  Maria S. Salinas. He posts the comments himself.

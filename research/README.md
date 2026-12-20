@@ -72,3 +72,8 @@ of Trello. Nothing in this folder is built into the site.
 - **LinkedIn comment targets** (Dec 18 2026): `../tasks/linkedin-comment-targets.md`.
   14 posts to comment under, starting with Thomas Claffey, Richard Ayoub and
   Maria S. Salinas. He posts the comments himself.
+
+## Funding workspace
+
+`../funding/`: the live tracker, intake questionnaire, studio narrative and
+application drafts for the grants plan. Started Dec 20 2026.

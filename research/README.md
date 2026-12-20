@@ -50,6 +50,12 @@ of Trello. Nothing in this folder is built into the site.
   `review-desk.md`, with the deep research prompt. Gemini report (Dec 17): `review-desk-gemini-report.md`, which recommends NocoDB. Text, images and videos
   as cards to approve, reject or comment on. Next: pick a tool.
 
+- **Grants shortlist** (JR Horsting's email, Dec 18 2026):
+  `grants-shortlist.md`. Grants and programs from his 400-grant PDF that
+  could fit the studio, social-impact fellowships and Ask G-Pop. Next step:
+  pick a few, check each program's own page, and plan applications. See
+  `grants-game-plan-prompt.md` for the deep research prompt.
+
 ## Build tasks waiting on research
 
 - **Website checkup: save report results in Supabase**:

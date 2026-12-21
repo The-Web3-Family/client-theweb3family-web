@@ -93,3 +93,50 @@ was submitted.
   we build belongs to the nonprofit.
 - Video is one short video per nonprofit, not the 3-a-week service, so the
   numbers fit the $1,000 (see checkup-cost-math.md).
+
+## Updated Dec 21 2026: service reframed (rankings, traffic, SEO and AEO content)
+This replaces the "Google checkup" wording everywhere above.
+
+Business Freedom Grant description:
+  We are a small creative studio that helps nonprofits get found online. We
+  track where their site ranks on Google for the keywords that matter to them,
+  analyze their traffic when they install analytics or give us access, and
+  build content that ranks in search and shows up in AI answers (SEO and AEO).
+  We also build websites, donation pages, pitch decks, brand books, apps and
+  videos for small Los Angeles nonprofits. Our clients are founders who started
+  an organization after a full career somewhere else and have no staff or
+  technical team. Plans start at $495 a month with a free 2-week trial, and
+  clients own everything we make.
+
+Awesome Foundation LA:
+- Title: Get Found: SEO Help for 25 South LA Nonprofits (46 of 50)
+- Story (1,298 of 2,000):
+  Many small Los Angeles nonprofits have a website but no idea whether anyone
+  finds it on Google or in AI assistants like ChatGPT. A founder who started a
+  food pantry or youth program after a full career in something else rarely
+  has a marketing team, and agency SEO work costs hundreds of dollars a month.
+
+  Over three months, we will help 25 Inglewood and South LA nonprofits get found:
+
+  1. Keyword ranking reports: we track where each nonprofit shows up on Google
+  for the searches that matter to them, like "food pantry Inglewood," and who
+  shows up instead.
+  2. Traffic analysis: for nonprofits that install free analytics or give us
+  access, we show how many people visit, where they come from, and what they
+  do on the site.
+  3. Content for search and AI answers: we help each one write pages and posts
+  that rank on Google and get picked up by AI assistants (SEO and AEO).
+  4. Free starter websites and donation pages for the nonprofits that cannot
+  pay yet, so that content has a home.
+  5. A short video for each nonprofit that tells its story, ready to post on
+  social media and send people to the site.
+
+  We walk each founder through their report on a short call, and at the end
+  we publish a what-we-learned summary so other small nonprofits can use it
+  too. Everything we build belongs to the nonprofit.
+- Money (383 of 500): About $600 pays for three months of the tools behind
+  this work: Google ranking data, analytics, website hosting, and the writing,
+  image, voice and social media tools we use to make each nonprofit's content
+  and video. The other $400 covers domains and setup for free starter websites
+  and donation pages for nonprofits that cannot pay yet. Everything we build
+  belongs to the nonprofit.

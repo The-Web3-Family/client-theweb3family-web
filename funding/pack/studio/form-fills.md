@@ -1,0 +1,65 @@
+# Exact text filled into the four forms (saved Dec 21 2026, 12:08 AM PT)
+
+Christopher turned his computer off, so open form tabs may lose what was
+typed. Everything below is what was filled, ready to paste again. Nothing
+was submitted.
+
+## Business Freedom Grant (https://tally.so/r/0QzNO6, page 1)
+- First / last name: Christopher / Clarke
+- Email: christopher@theweb3family.com
+- Phone: +1 310-703-6003
+- Active business: Active business
+- Legally registered (LLC or corporation): No (sole proprietor with a DBA)
+- Year began: 2024
+- Description: We are a small creative studio for nonprofits. We do a health
+  check for nonprofits: where their site ranks on Google, how much traffic it
+  gets, and what to fix, then we help them grow online. We build websites,
+  donation pages, pitch decks, brand books, apps and videos for small Los
+  Angeles nonprofits. Our clients are founders who started an organization
+  after a full career somewhere else and have no staff or technical team.
+  Plans start at $495 a month with a free 2-week trial, and clients own
+  everything we make.
+- Still his: age range, gender, race. Page 2 ($1,000 answer, in
+  confirmed-answers.md) opens after Next.
+
+## Cloudflare for Startups (https://www.cloudflare.com/startups/, "Apply now!")
+- Company: The Web3 Family; website https://theweb3family.com; founded 2024;
+  United States; Inglewood
+- Contact: Christopher Clarke; christopher@theweb3family.com; LinkedIn
+  https://www.linkedin.com/in/aweb3dad; X aweb3dad
+- Still his: "Connect Cloudflare Account" (needs a payment method), then the
+  Funding and Accelerator steps.
+
+## Awesome Foundation LA (https://www.awesomefoundation.org/en/submissions/new?chapter=los-angeles)
+- Name: Christopher Clarke; email christopher@theweb3family.com; phone
+  (310) 703-6003; project website https://theweb3family.com
+- Project title: Free Google Checkups for 10 South LA Nonprofits
+- Tell us about your awesome project:
+  Many small Los Angeles nonprofits have a website but no idea whether anyone
+  can find it on Google. A founder who started a food pantry or youth program
+  after a full career in something else rarely has a marketing team, and
+  agency audits cost hundreds of dollars.
+
+  We will run our free Google checkup for ten Inglewood and South LA
+  nonprofits. Each one gets a plain-language report showing where their site
+  ranks on Google, how much traffic it gets, who appears when neighbors search
+  for help like theirs, whether their Google Maps listing is complete, and
+  three easy fixes. We will walk each founder through the report on a short
+  call, then publish a what-we-learned summary so other small nonprofits can
+  use it too.
+
+  For the nonprofits that cannot pay yet, we will also build free starter
+  websites and donation pages, so the fixes have a home. Everything we build
+  belongs to the nonprofit.
+- How will you use the money: the short version in confirmed-answers.md.
+- Tell us a little about yourself: I'm Christopher Clarke, founder of The
+  Web3 Family, a creative studio for nonprofits in Inglewood. We help people
+  who started a nonprofit after a full career in something else, and every
+  Friday something exists they can hand to somebody. Before starting the
+  studio in 2024, I worked as an engineer at LegalZoom, Sony Pictures
+  Entertainment, GumGum and PriceGrabber.
+- Open question: 10 nonprofits, or 25 over 3 months (see
+  checkup-cost-math.md). Then he presses Apply.
+
+## AWS Activate (https://startups.aws.com/join?destination=/credits/apply)
+- Waits on his Builder ID sign-in. Nothing filled yet.

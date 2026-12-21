@@ -86,3 +86,21 @@ California DBA, with "Articles Filed" dated April 16, 2025. Operating since
   "How will you use the money?".
 - **AWS Activate:** join page reopened, waiting on Christopher's Builder ID
   sign-in.
+
+## Update, Dec 21 2026 (from funding/pack/studio/confirmed-answers.md)
+
+- **Business Freedom Grant:** description now leads with the health-check
+  line in Christopher's words. "Legally registered (ex: LLC or corporation)"
+  set to **No**: the studio is a sole proprietorship with an EIN (LegalZoom
+  also lists a California DBA filed April 16, 2025), and neither is an LLC or
+  corporation. Still his: age range, gender, race. The $1,000 answer is ready
+  for page 2 once page 1 is complete.
+- **Cloudflare:** Founded year changed to **2024** to match the confirmed
+  answers and the About page. Still waits on "Connect Cloudflare Account".
+- **Awesome Foundation LA:** "How will you use the money?" filled with the
+  confirmed short version (425 of 500 characters); project website set to
+  theweb3family.com. Still his: the pitch pick (confirmed-answers.md suggests
+  option 2, the checkup clinic, with starter sites second), then the project
+  title and project text.
+- Note: confirmed-answers.md says "DBA: none", while LegalZoom shows a
+  California DBA filed April 2025. Christopher to confirm which is current.

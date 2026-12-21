@@ -140,3 +140,10 @@ Awesome Foundation LA:
   and video. The other $400 covers domains and setup for free starter websites
   and donation pages for nonprofits that cannot pay yet. Everything we build
   belongs to the nonprofit.
+
+## Updated Dec 21 2026: a handful of videos per nonprofit
+Awesome Foundation LA, story item 5 now reads: "A handful of short social
+media videos for each nonprofit, telling its story and sending people to the
+site." Money answer now ends its tools list with "...to make each nonprofit's
+content and social media videos." Story 1,293 of 2,000; money 397 of 500.
+Video cost is about 35 cents each, so the $600 tools / $400 sites split holds.

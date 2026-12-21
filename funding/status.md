@@ -104,3 +104,20 @@ California DBA, with "Articles Filed" dated April 16, 2025. Operating since
   title and project text.
 - Note: confirmed-answers.md says "DBA: none", while LegalZoom shows a
   California DBA filed April 2025. Christopher to confirm which is current.
+
+## Update, Dec 21 2026: DBA confirmed
+
+Christopher confirmed the California DBA (filed April 16, 2025) is real.
+confirmed-answers.md now says so. The Business Freedom Grant's "LLC or
+corporation?" answer stays No, since a DBA is a registered name for a sole
+proprietor.
+
+Blank fields left on purpose:
+- Business Freedom Grant page 1: age range, gender, race (his to answer).
+- Cloudflare Company step: street address (optional; no business address on
+  file, and a home address stays his call). Contact step: GitHub username and
+  company LinkedIn page (both optional; no confirmed handle or page), plus
+  "Connect Cloudflare Account" (his click).
+- Awesome Foundation LA: project title and project text (wait on the pitch
+  pick), images (optional; none chosen yet).
+- AWS Activate: everything, behind his Builder ID sign-in.

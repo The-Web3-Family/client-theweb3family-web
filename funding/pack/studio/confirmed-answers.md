@@ -8,10 +8,9 @@
 - Team: Christopher plus one team member in Nigeria on a separate project.
   Confirmed: contractor.
 - Outside funding raised: [VERIFY WITH FOUNDER: he has not yet confirmed zero]
-- DBA: none. EIN held as a sole proprietor. Business registration is still in
-  progress and he wants to form an LLC. [VERIFY WITH FOUNDER: has an LLC or
-  license application actually been filed? Say "in formation" only if one
-  has. Otherwise answer "sole proprietor with an EIN" and nothing pending.]
+- DBA: yes. California DBA "The Web3 Family", filed April 16, 2025 (LegalZoom).
+  Confirmed by Christopher Dec 21 2026. Legal form stays sole proprietor
+  with an EIN, so "LLC or corporation?" answers are No.
 - Inglewood business license: [VERIFY WITH FOUNDER]
 - Contact: (310) 703-6003 and an email on theweb3family.com.
 

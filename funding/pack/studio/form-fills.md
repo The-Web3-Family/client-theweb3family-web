@@ -63,3 +63,33 @@ was submitted.
 
 ## AWS Activate (https://startups.aws.com/join?destination=/credits/apply)
 - Waits on his Builder ID sign-in. Nothing filled yet.
+
+## Awesome Foundation LA, updated Dec 21 2026 (his pick: 25 nonprofits, checkups + websites + video)
+- Project title: Free Checkups and Sites for 25 South LA Nonprofits (50 of 50)
+- Project story (1,022 of 2,000):
+  Many small Los Angeles nonprofits have a website but no idea whether anyone
+  can find it on Google. A founder who started a food pantry or youth program
+  after a full career in something else rarely has a marketing team, and
+  agency audits cost hundreds of dollars.
+
+  Over three months, we will help 25 Inglewood and South LA nonprofits get found:
+
+  1. A free Google checkup for each one: a plain-language report showing
+  where their site ranks on Google, how much traffic it gets, who appears when
+  neighbors search for help like theirs, whether their Google Maps listing is
+  complete, and three easy fixes. We walk each founder through it on a short call.
+  2. Free starter websites and donation pages for the nonprofits that cannot
+  pay yet, so the fixes have a home.
+  3. A short video for each nonprofit that tells its story, ready to post on
+  social media and send people to the new site.
+
+  At the end we will publish a what-we-learned summary so other small
+  nonprofits can use it too. Everything we build belongs to the nonprofit.
+- How will you use the money (367 of 500): About $600 pays for three months
+  of the tools behind this work: Google search data for the checkups, website
+  hosting, and the image, voice and social media tools we use to make each
+  nonprofit's video. The other $400 covers domains and setup for free starter
+  websites and donation pages for nonprofits that cannot pay yet. Everything
+  we build belongs to the nonprofit.
+- Video is one short video per nonprofit, not the 3-a-week service, so the
+  numbers fit the $1,000 (see checkup-cost-math.md).

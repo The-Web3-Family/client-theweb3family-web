@@ -17,8 +17,9 @@ Per checkup: about $0.04 of DataForSEO data (figure from the funding draft,
 unverified). Ten checkups cost under $1 in data; the real cost is the tools
 and the follow-up calls.
 
-Tools total: about $96 a month without Claude, about $196 with Claude Max 5x.
+Tools total: $87 to $107 a month without Claude, $187 to $207 with Claude Max 5x
+(the range is the Metricool tier).
 
 Suggestion: 25 nonprofits over 3 months. Three months of tools with Claude
-Max 5x is about $590; the rest (about $410) goes to free starter sites
+Max 5x is $560 to $620; the rest (about $400) goes to free starter sites
 (domains and hosting) and social posts that bring founders to the checkup.

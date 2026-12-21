@@ -64,3 +64,25 @@ button, so filled fields live only in the open Chrome tabs until submitted.
   money answer, a 500-character "about yourself" answer, images.
 - Christopher next: pick pitch option 1, 2 or 3, then confirm the facts
   marked [VERIFY WITH FOUNDER] for that option.
+
+## Update, Dec 20 2026 (evening)
+
+Facts used, from Christopher's LegalZoom account: The Web3 Family is a
+California DBA, with "Articles Filed" dated April 16, 2025. Operating since
+2024, per the About page. The EIN exists and stays out of every form and file.
+
+- **Business Freedom Grant (Tally page 1):** now also filled: email
+  (theweb3family.com address), phone, and the year begun (2024). Still open
+  for Christopher: age range, gender, race, and "legally registered (ex: LLC
+  or corporation)", since a DBA is a name filing, not an LLC or corporation.
+- **Cloudflare for Startups:** Company step done (Founded year 2025). Contact
+  step filled: full name, work email, LinkedIn and X (aweb3dad). The form will
+  not move on until Christopher clicks "Connect Cloudflare Account" (a
+  Cloudflare account with a payment method attached). Funding and Accelerator
+  steps still unseen.
+- **Awesome Foundation LA:** now filled: name, email, phone, and "Tell us a
+  little about yourself" (365 of 500 characters, from the About page). Still
+  open: pitch choice (option 1, 2 or 3), project title, the project text and
+  "How will you use the money?".
+- **AWS Activate:** join page reopened, waiting on Christopher's Builder ID
+  sign-in.

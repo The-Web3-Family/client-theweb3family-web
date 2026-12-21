@@ -121,3 +121,13 @@ Blank fields left on purpose:
 - Awesome Foundation LA: project title and project text (wait on the pitch
   pick), images (optional; none chosen yet).
 - AWS Activate: everything, behind his Builder ID sign-in.
+
+## Update, Dec 21 2026: Awesome Foundation LA filled
+
+Christopher asked to use his saved business answers. Pitch used: option 2,
+the free Google checkup clinic, with free starter sites second (from
+confirmed-answers.md). Project title: "Free Google Checkups for 10 South LA
+Nonprofits" (47 of 50). Project text: 890 of 2,000 characters, from the
+option 2 draft plus his health-check description; the unverified per-report
+cost and the timeline were left out. Every text field on the form is now
+filled. Left: optional photos, and the Apply button, which is his to press.

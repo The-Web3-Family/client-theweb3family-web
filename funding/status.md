@@ -138,3 +138,15 @@ Christopher turned off his computer for the night. Every filled answer is
 saved word for word in funding/pack/studio/form-fills.md so the forms can be
 refilled tomorrow. Open question: Awesome Foundation at 10 nonprofits, or 25
 over 3 months (checkup-cost-math.md).
+
+## Awesome Foundation LA: SUBMITTED, Dec 21 2026, 12:48 PM PT
+
+Submitted on Christopher's word ("submit the other one if there's nothing
+else to fill"). The site showed "Thanks for applying! We look forward to
+reviewing your application to the Los Angeles, CA chapter." Final text is in
+funding/pack/studio/form-fills.md (SEO pitch, 25 nonprofits over 3 months, a
+handful of social videos each). No photos were attached; the form had no terms
+box.
+
+Still open: Business Freedom Grant (his age, gender and race clicks, then
+page 2), Cloudflare (his account connect), AWS Activate (his Builder ID).

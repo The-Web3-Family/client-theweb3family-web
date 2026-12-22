@@ -980,3 +980,14 @@ covers), the Rap Frogs preview video (it carries a tool watermark), and
 channel-page screenshots. Still to add once the files and each client's
 okay are in hand: the Rap Frogs flyer, the Ask G-Pop brand book and
 business card, and Instagram, Facebook and LinkedIn posts.
+
+**Client type strip and weekly timeline removed from the case study pages
+(Dec 22 2026, Christopher's direct request: "we don't need client type on
+there, and we don't need the timeline").** This replaces the timeline notes
+in section 10 and the Dec 22 timeline entry above. Each page now runs:
+breadcrumb, name, headline, opening line, hero card, "See the work"
+gallery, "Here is what landed" beside "Sound familiar?", the one booking
+button, "What this proves," Christopher's note, and the links to the other
+case studies. The `.log-timeline*` and `.case-fact*` CSS is gone. The
+week-by-week lines written from the EOW emails remain in git history
+(commit 0940084) for reuse in articles or reports.

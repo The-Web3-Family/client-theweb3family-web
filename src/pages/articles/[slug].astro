@@ -18,6 +18,9 @@ const { titleTag, category, schemaType, shareImage, faq, draft } = article.data;
 
 const shareImageReady = shareImage && existsSync(`${process.cwd()}/public${shareImage}`);
 const previewImage = (shareImageReady ? shareImage : image) ?? undefined;
+const isCover = Boolean(image && image.startsWith('/images/articles/') && !shareImageReady);
+const smallImage = image ? image.replace(/\.jpg$/, '-800.jpg') : undefined;
+const smallImageReady = Boolean(smallImage && smallImage !== image && existsSync(`${process.cwd()}/public${smallImage}`));
 const { Content } = await render(article);
 
 const readableDate = (d: Date) =>
@@ -35,7 +38,13 @@ const blogPosting = ld({
   datePublished: date.toISOString(),
   dateModified: (updated ?? date).toISOString(),
   mainEntityOfPage: pageUrl,
-  image: `https://theweb3family.com${previewImage ?? '/brand/og-default.png'}`,
+  image: {
+    '@type': 'ImageObject',
+    url: `https://theweb3family.com${previewImage ?? '/brand/og-default.png'}`,
+    width: 1200,
+    height: 630,
+    ...(imageCaption ? { caption: imageCaption } : {}),
+  },
   ...(category ? { articleSection: category } : {}),
   author: {
     '@type': 'Person',
@@ -73,7 +82,7 @@ const faqPage = faq && faq.length > 0 && ld({
   })),
 });
 ---
-<Base title={titleTag ?? title} description={description} ogType="article" image={previewImage} imageAlt={shareImageReady ? undefined : imageAlt ?? undefined} noindex={Boolean(draft)}>
+<Base title={titleTag ?? title} description={description} ogType="article" image={previewImage} imageAlt={shareImageReady ? undefined : imageAlt ?? undefined} imageWidth={isCover ? 1200 : undefined} imageHeight={isCover ? 630 : undefined} noindex={Boolean(draft)}>
 <script is:inline type="application/ld+json" set:html={blogPosting} />
 <script is:inline type="application/ld+json" set:html={breadcrumbs} />
 {faqPage && <script is:inline type="application/ld+json" set:html={faqPage} />}
@@ -96,7 +105,7 @@ const faqPage = faq && faq.length > 0 && ld({
 
     {image && (
       <figure class="article-cover">
-        <img src={image} alt={imageAlt ?? ''} width="1200" height="630">
+        <img src={image} srcset={smallImageReady ? `${smallImage} 800w, ${image} 1200w` : undefined} sizes={smallImageReady ? '(max-width: 860px) 100vw, 1000px' : undefined} alt={imageAlt ?? ''} width="1200" height="630" fetchpriority="high" decoding="async">
         {imageCaption && <figcaption>{imageCaption}</figcaption>}
       </figure>
     )}

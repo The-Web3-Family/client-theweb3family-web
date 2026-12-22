@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import CallButton from '../../components/CallButton.astro';
 import CaseHero from '../../components/CaseHero.astro';
+import CaseGallery from '../../components/CaseGallery.astro';
 
 const title = "Love Aid Foundation: A Music Nonprofit Website, Brand and Donation Platform | The Web3 Family";
 const description = "How we built a music nonprofit its brand, website, donation path, phone line, and streaming platform, one Friday at a time.";
@@ -74,6 +75,26 @@ const ld0 = `    {
         </ul>
       </div>
     </div>
+
+    <CaseGallery groups={[
+      { heading: 'Websites', kind: 'wide', items: [
+        { img: 'loveaid-articles', title: "Articles on loveaid.foundation", href: 'https://www.loveaid.foundation/articles' },
+        { img: 'loveaid-concert', title: "The Love Aid 2027 concert site", href: 'https://www.loveaid2027.com' },
+      ] },
+      { heading: 'Videos', kind: 'wide', items: [
+        { img: 'rkTfsLefNdU', title: "Unconditional Love, the official music video", href: 'https://www.youtube.com/watch?v=rkTfsLefNdU' },
+        { img: 'ZDgwUhjyzMQ', title: "Love Aid 2027: Why We're Building This", href: 'https://www.youtube.com/watch?v=ZDgwUhjyzMQ' },
+        { img: 'kzD3dAswP0I', title: "Al-Anon and Nar-Anon Explained", href: 'https://www.youtube.com/watch?v=kzD3dAswP0I' },
+      ] },
+      { heading: 'Short videos', kind: 'tall', items: [
+        { img: 'G5bkE2xV0ng', title: "Free support when someone you love drinks or uses drugs", href: 'https://www.youtube.com/shorts/G5bkE2xV0ng' },
+        { img: 'Zg-vPKylSTw', title: "Parlays: sportsbooks keep 3x as much", href: 'https://www.youtube.com/shorts/Zg-vPKylSTw' },
+        { img: 'U9kv-lPpM8k', title: "One second flips everything", href: 'https://www.youtube.com/shorts/U9kv-lPpM8k' },
+        { img: 'iDkjpFJ9OTk', title: "The house always wins the math", href: 'https://www.youtube.com/shorts/iDkjpFJ9OTk' },
+        { img: 'O5SVoVmtgIE', title: "You Aren't a Fan Anymore", href: 'https://www.youtube.com/shorts/O5SVoVmtgIE' },
+        { img: 'zEKUP1wz0DE', title: "Some calls are harder to make than others", href: 'https://www.youtube.com/shorts/zEKUP1wz0DE' },
+      ] },
+    ]} />
 
     <CallButton wrapClass="content-cta" riskReversal />
 

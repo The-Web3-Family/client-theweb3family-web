@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import CallButton from '../../components/CallButton.astro';
 import CaseHero from '../../components/CaseHero.astro';
+import CaseGallery from '../../components/CaseGallery.astro';
 
 const title = "Ask G-Pop: A Youth Mentoring Program's App, Album and Website | The Web3 Family";
 const description = "How we built a youth mentoring program its app, album, website, and YouTube channel, plus a filed trademark, one Friday at a time.";
@@ -71,6 +72,27 @@ const ld0 = `    {
         </ul>
       </div>
     </div>
+
+    <CaseGallery groups={[
+      { heading: 'Websites', kind: 'wide', items: [
+        { img: 'askgpop-articles', title: "Articles on askgpop.com", href: 'https://www.askgpop.com/articles/' },
+      ] },
+      { heading: 'Videos', kind: 'wide', items: [
+        { img: 'naLv3BbI32M', title: "Ask G-Pop, the full album", href: 'https://www.youtube.com/watch?v=naLv3BbI32M' },
+        { img: 'x8wO65GXb3c', title: "Good, Better, Best", href: 'https://www.youtube.com/watch?v=x8wO65GXb3c' },
+        { img: 'zyvGergzdfY', title: "Look At Their History", href: 'https://www.youtube.com/watch?v=zyvGergzdfY' },
+        { img: 'FUdRJgt9EgE', title: "Talk to the You in the Mirror", href: 'https://www.youtube.com/watch?v=FUdRJgt9EgE' },
+        { img: 'aOMuSRJi1o4', title: "Change Your Habits, Change Your Life", href: 'https://www.youtube.com/watch?v=aOMuSRJi1o4' },
+        { img: '5gx3qohC-qk', title: "State College or State Prison", href: 'https://www.youtube.com/watch?v=5gx3qohC-qk' },
+      ] },
+      { heading: 'Short videos', kind: 'tall', items: [
+        { img: 'NBriSGlDDNc', title: "What G-Pop would say to a kid being bullied online", href: 'https://www.youtube.com/shorts/NBriSGlDDNc' },
+        { img: 'GFJgyDg0EPE', title: "Stay Connected", href: 'https://www.youtube.com/shorts/GFJgyDg0EPE' },
+        { img: 'R6gKLvjx0bQ', title: "Look At Their History", href: 'https://www.youtube.com/shorts/R6gKLvjx0bQ' },
+        { img: 'V8--nsdqQag', title: "State College or State Prison?", href: 'https://www.youtube.com/shorts/V8--nsdqQag' },
+        { img: 'lOrziVvfisE', title: "Immigrants Become Millionaires: Your Child's Environment", href: 'https://www.youtube.com/shorts/lOrziVvfisE' },
+      ] },
+    ]} />
 
     <CallButton wrapClass="content-cta" riskReversal />
   </div>

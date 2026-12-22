@@ -962,3 +962,21 @@ Ask G-Pop's page still says "ten-track album" while the EOW stats call the
 YouTube upload "Full Album (6 Tracks)"; ask Christopher which is right.
 The Love Aid and Ask G-Pop screenshots predate their Dec 11 redesigns and
 need fresh captures.
+
+**"See the work" galleries on the case study pages (Dec 22 2026,
+Christopher's direct request: "I just want to show more... all their assets
+everywhere").** Each case study page now has a gallery
+(`src/components/CaseGallery.astro`, `.case-gallery` in `src/styles.css`)
+between the two-column split and the booking button: pictures of the
+client's web pages, videos and short videos, each a plain link that opens
+the real thing in a new tab. Pictures live in `public/clients/work/`, named
+after the YouTube video id or the page. This is a named exception to "the
+portrait is the only photograph," scoped to client work shown as work, the
+same footing as the homepage screenshot cards. Zero JavaScript, text at
+18px. The three hero screenshots in `public/clients/` were retaken the
+same day, so the homepage cards show the current sites too. Left out on
+purpose: the loveaid.tv screenshot (it shows other artists' music video
+covers), the Rap Frogs preview video (it carries a tool watermark), and
+channel-page screenshots. Still to add once the files and each client's
+okay are in hand: the Rap Frogs flyer, the Ask G-Pop brand book and
+business card, and Instagram, Facebook and LinkedIn posts.

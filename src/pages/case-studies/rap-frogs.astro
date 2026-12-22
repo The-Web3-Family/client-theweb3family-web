@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import CallButton from '../../components/CallButton.astro';
 import CaseHero from '../../components/CaseHero.astro';
+import CaseGallery from '../../components/CaseGallery.astro';
 
 const title = "Rap Frogs: A Website, Videos and Funding Path for a Kids' Character | The Web3 Family";
 const description = "A website, music videos, a first episode, a real budget, and a licensing structure that keeps ownership with the creator.";
@@ -65,6 +66,16 @@ const ld0 = `    {
         </ul>
       </div>
     </div>
+
+    <CaseGallery groups={[
+      { heading: 'Videos', kind: 'wide', items: [
+        { img: 'G2110kH8df4', title: "The Rap Frogs YO! music video", href: 'https://www.youtube.com/watch?v=G2110kH8df4' },
+        { img: '_LQtFyzUvYo', title: "Episode 1: Pause, Breathe, Choose", href: 'https://www.youtube.com/watch?v=_LQtFyzUvYo' },
+      ] },
+      { heading: 'Short videos', kind: 'tall', items: [
+        { img: 'koSw674Q7S8', title: "Pause Before You React", href: 'https://www.youtube.com/shorts/koSw674Q7S8' },
+      ] },
+    ]} />
 
     <CallButton wrapClass="content-cta" riskReversal />
   </div>

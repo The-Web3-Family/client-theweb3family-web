@@ -917,3 +917,8 @@ full content width from 900px up (`wide` on `CostCard.astro`,
 `.cost-card--wide`): price line, weekday tiles and trial button on the left,
 the four checkmarks on the right behind a hair rule. Phones keep the stacked
 card. Other placements of `CostCard` stay narrow unless they pass `wide`.
+
+**The cost card heading reads "Pricing" (Dec 22 2026, Christopher's direct
+request: "just say 'Pricing'").** It replaced "What it costs" on the card in
+`CostCard.astro`. Earlier notes that call it the "What it costs" card mean
+this same card.

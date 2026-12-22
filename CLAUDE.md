@@ -1002,3 +1002,14 @@ gallery, and the checklist holds only what a picture leaves out (decks,
 plans, the app, the trademark, the flyer). The "See [client] live at"
 line under the opening sentence is gone, since the hero card links the
 site. This replaces the "We built ..." opener rule in section 10.
+
+**Case study trims (Dec 22 2026, Christopher's direct notes).** Ask G-Pop's
+one address is askgpop.com, everywhere on this site: the case study, the
+homepage card, the case-studies card, the footer link and the website
+examples article. Keep askgpop.online off the site. The "Immigrants Become
+Millionaires" short is off the Ask G-Pop gallery. The Love Aid music video
+("Unconditional Love") and teaser ("Why We're Building This") are off the
+Love Aid gallery, since the studio made neither. Show only work the studio
+made. Each checklist is cut to its three or four strongest lines, following
+`research/case-study-deep-research-report.md`: lead with the outcome, show
+real before-and-after shifts, and keep the page short.

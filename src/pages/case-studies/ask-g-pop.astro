@@ -1,9 +1,10 @@
 ---
 import Base from '../../layouts/Base.astro';
 import CallButton from '../../components/CallButton.astro';
+import CaseHero from '../../components/CaseHero.astro';
 
-const title = "Ask G-Pop: Building a Youth Mentorship App and Album | The Web3 Family";
-const description = "An app in TestFlight, a ten-track album, a filed trademark, and a QR sheet that replaced $1,000 of flash drives.";
+const title = "Ask G-Pop: A Youth Mentoring Program's App, Album and Website | The Web3 Family";
+const description = "How we built a youth mentoring program its app, album, website, and YouTube channel, plus a filed trademark, one Friday at a time.";
 const ld0 = `    {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
@@ -29,8 +30,14 @@ const ld0 = `    {
       </div>
     </div>
 
-    <p>We built Howard Eley a youth mentorship app and a ten-track album, plus a filed trademark and a donation platform to support it.</p>
+    <p>We built Howard Eley&rsquo;s youth mentoring program a mentorship app, a ten-track album, a website, and a YouTube channel, plus a filed trademark and a donation platform to support it.</p>
     <p><a class="card-site" href="https://askgpop.online" target="_blank" rel="noopener">See Ask G-Pop live at askgpop.online<span class="link-out-icon" aria-hidden="true">&#8599;</span></a></p>
+
+    <CaseHero site="askgpop.online" shot="askgpop" alt="Ask G-Pop homepage" runs={[
+      { label: 'Website', text: 'askgpop.com', href: 'https://www.askgpop.com' },
+      { label: 'Second address', text: 'askgpop.online', href: 'https://askgpop.online' },
+      { label: 'YouTube channel', text: 'youtube.com/@AskGpop', href: 'https://www.youtube.com/@AskGpop' },
+    ]} />
 
     <div class="split prose split-swapped">
       <div class="split-body">
@@ -47,6 +54,10 @@ const ld0 = `    {
           <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>Promo videos on a repeatable pipeline</p></li>
           <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>A printed sheet with a QR code, replacing $1,000 of flash drives</p></li>
           <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>A deployment plan for youth centers and schools</p></li>
+          <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>A website with the album as its front page</p></li>
+          <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>A YouTube channel with music videos and short videos</p></li>
+          <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>Articles on the site, so families keep finding it</p></li>
+          <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>A stats report in the team&rsquo;s inboxes every Friday</p></li>
         </ul>
       </div>
       <div class="split-label">
@@ -227,6 +238,108 @@ const ld0 = `    {
           <span class="log-timeline-num" aria-hidden="true">25</span>
           <p class="log-timeline-date"><span class="sr-only">Week 25, </span>Aug 21</p>
           <p class="log-timeline-text">One more song added to the copyright filing. DNS records live.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">&nbsp;</span>
+          <span class="log-timeline-num" aria-hidden="true">26</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 26, </span>Aug 28</p>
+          <p class="log-timeline-text">Album lyrics gathered into one list. Final song finished.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">September 2026</span>
+          <span class="log-timeline-num" aria-hidden="true">27</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 27, </span>Sep 4</p>
+          <p class="log-timeline-text">askgpop.online made as the site&rsquo;s working address.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">&nbsp;</span>
+          <span class="log-timeline-num" aria-hidden="true">28</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 28, </span>Sep 11</p>
+          <p class="log-timeline-text">Site up and ready for review.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">&nbsp;</span>
+          <span class="log-timeline-num" aria-hidden="true">29</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 29, </span>Sep 18</p>
+          <p class="log-timeline-text">Website officially launched, with the album as the front page. App in testing on the team&rsquo;s phones.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">&nbsp;</span>
+          <span class="log-timeline-num" aria-hidden="true">30</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 30, </span>Sep 25</p>
+          <p class="log-timeline-text">App running in Apple&rsquo;s test space, with a web version beside it.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">October 2026</span>
+          <span class="log-timeline-num" aria-hidden="true">31</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 31, </span>Oct 2</p>
+          <p class="log-timeline-text">Team invited to test the app. A parent can sign up and create a child&rsquo;s account.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">&nbsp;</span>
+          <span class="log-timeline-num" aria-hidden="true">32</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 32, </span>Oct 9</p>
+          <p class="log-timeline-text">YouTube channel started, first song up. New app release pushed.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">&nbsp;</span>
+          <span class="log-timeline-num" aria-hidden="true">33</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 33, </span>Oct 16</p>
+          <p class="log-timeline-text">Channel now shows up in a YouTube search for its name. Music video sample shared.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">&nbsp;</span>
+          <span class="log-timeline-num" aria-hidden="true">34</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 34, </span>Oct 23</p>
+          <p class="log-timeline-text">New app build: a child profile, with a PIN to get back to the parent&rsquo;s side.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">&nbsp;</span>
+          <span class="log-timeline-num" aria-hidden="true">35</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 35, </span>Oct 30</p>
+          <p class="log-timeline-text">Database connected, so sign-ups are saved.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">November 2026</span>
+          <span class="log-timeline-num" aria-hidden="true">36</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 36, </span>Nov 6</p>
+          <p class="log-timeline-text">New app version out, with Apple login and separate child and teen logins.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">&nbsp;</span>
+          <span class="log-timeline-num" aria-hidden="true">37</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 37, </span>Nov 13</p>
+          <p class="log-timeline-text">Short videos begin on the channel. Second track released. Business card front designed.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">&nbsp;</span>
+          <span class="log-timeline-num" aria-hidden="true">38</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 38, </span>Nov 20</p>
+          <p class="log-timeline-text">Articles up on askgpop.com. Brand book shared. First weekly stats report.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">&nbsp;</span>
+          <span class="log-timeline-num" aria-hidden="true">39</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 39, </span>Nov 25</p>
+          <p class="log-timeline-text">New sign-up flow live on the web app.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">December 2026</span>
+          <span class="log-timeline-num" aria-hidden="true">40</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 40, </span>Dec 4</p>
+          <p class="log-timeline-text">&ldquo;Look At Their History&rdquo; music video released, inside the album playlist.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">&nbsp;</span>
+          <span class="log-timeline-num" aria-hidden="true">41</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 41, </span>Dec 11</p>
+          <p class="log-timeline-text">askgpop.com relaunched with a new look. New short video on online bullying.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">&nbsp;</span>
+          <span class="log-timeline-num" aria-hidden="true">42</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 42, </span>Dec 18</p>
+          <p class="log-timeline-text">&ldquo;Good, Better, Best&rdquo; video released. The app now takes a spoken question.</p>
         </li>
       </ol>
     </div>

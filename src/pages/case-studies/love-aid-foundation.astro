@@ -1,9 +1,10 @@
 ---
 import Base from '../../layouts/Base.astro';
 import CallButton from '../../components/CallButton.astro';
+import CaseHero from '../../components/CaseHero.astro';
 
-const title = "Love Aid Foundation: Building a Nonprofit Media & Donation Platform | The Web3 Family";
-const description = "A brand, a pitch deck, a CRM dashboard, a fundraising plan, and a live streaming platform, built one Friday at a time.";
+const title = "Love Aid Foundation: A Music Nonprofit Website, Brand and Donation Platform | The Web3 Family";
+const description = "How we built a music nonprofit its brand, website, donation path, phone line, and streaming platform, one Friday at a time.";
 const ld0 = `    {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
@@ -29,8 +30,16 @@ const ld0 = `    {
       </div>
     </div>
 
-    <p>We built Love Aid Foundation a nonprofit media and donation platform: a brand, a pitch deck, a fundraising plan, and a streaming platform that runs at its own address.</p>
+    <p>We built Love Aid Foundation, a music nonprofit, its media and donation platform: a brand, a pitch deck, a fundraising plan, a website with articles, a phone line, and a streaming platform that runs at its own address.</p>
     <p><a class="card-site" href="https://loveaid.foundation" target="_blank" rel="noopener">See Love Aid Foundation live at loveaid.foundation<span class="link-out-icon" aria-hidden="true">&#8599;</span></a></p>
+
+    <CaseHero site="loveaid.foundation" shot="loveaid" alt="Love Aid Foundation homepage" runs={[
+      { label: 'Website', text: 'loveaid.foundation', href: 'https://loveaid.foundation' },
+      { label: 'Streaming site', text: 'loveaid.tv', href: 'https://www.loveaid.tv' },
+      { label: 'Concert site', text: 'loveaid2027.com', href: 'https://loveaid2027.com' },
+      { label: 'YouTube channel', text: 'youtube.com/@loveaid2027', href: 'https://www.youtube.com/@loveaid2027' },
+      { label: 'Phone line', text: '903-LOVEAID', href: 'tel:+19035683243' },
+    ]} />
 
     <div class="split prose split-swapped">
       <div class="split-body">
@@ -47,6 +56,11 @@ const ld0 = `    {
           <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>Content sorted six by six, ready to publish</p></li>
           <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>A pipeline where he adds an artist himself and watches it appear</p></li>
           <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>An outreach script so volunteers can run the calls</p></li>
+          <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>A redesigned website, with articles that keep it fresh</p></li>
+          <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>A phone line at 903-LOVEAID that tells a caller what to do next</p></li>
+          <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>A YouTube channel sorted by cause, feeding videos straight into the website</p></li>
+          <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>Daily social posts, scheduled ahead</p></li>
+          <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>A stats report in the team&rsquo;s inboxes every Friday</p></li>
         </ul>
       </div>
       <div class="split-label">
@@ -232,6 +246,108 @@ const ld0 = `    {
           <span class="log-timeline-num" aria-hidden="true">25</span>
           <p class="log-timeline-date"><span class="sr-only">Week 25, </span>Aug 21</p>
           <p class="log-timeline-text">Dashboard hosted. Pipeline built so he can submit a new artist or charity himself and watch it appear.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">&nbsp;</span>
+          <span class="log-timeline-num" aria-hidden="true">26</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 26, </span>Aug 28</p>
+          <p class="log-timeline-text">A second address secured for the streaming platform.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">September 2026</span>
+          <span class="log-timeline-num" aria-hidden="true">27</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 27, </span>Sep 4</p>
+          <p class="log-timeline-text">Donation form set up, with a QR code that opens it.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">&nbsp;</span>
+          <span class="log-timeline-num" aria-hidden="true">28</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 28, </span>Sep 11</p>
+          <p class="log-timeline-text">Website rebuilt underneath, ready for the new videos.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">&nbsp;</span>
+          <span class="log-timeline-num" aria-hidden="true">29</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 29, </span>Sep 18</p>
+          <p class="log-timeline-text">New loveaid.foundation built around the videos, leading into the event and the streaming platform.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">&nbsp;</span>
+          <span class="log-timeline-num" aria-hidden="true">30</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 30, </span>Sep 25</p>
+          <p class="log-timeline-text">Planning week. The site mapped out cause by cause.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">October 2026</span>
+          <span class="log-timeline-num" aria-hidden="true">31</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 31, </span>Oct 2</p>
+          <p class="log-timeline-text">YouTube channel created. Website made faster.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">&nbsp;</span>
+          <span class="log-timeline-num" aria-hidden="true">32</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 32, </span>Oct 9</p>
+          <p class="log-timeline-text">Live stream feed working. Search research done for each cause.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">&nbsp;</span>
+          <span class="log-timeline-num" aria-hidden="true">33</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 33, </span>Oct 16</p>
+          <p class="log-timeline-text">One channel organized by cause, sorted into playlists.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">&nbsp;</span>
+          <span class="log-timeline-num" aria-hidden="true">34</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 34, </span>Oct 23</p>
+          <p class="log-timeline-text">Phone line registered at 903-LOVEAID. The site now shows recovery videos straight from the playlists.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">&nbsp;</span>
+          <span class="log-timeline-num" aria-hidden="true">35</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 35, </span>Oct 30</p>
+          <p class="log-timeline-text">Phone line given a clearer voice and menu. First short video posted.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">November 2026</span>
+          <span class="log-timeline-num" aria-hidden="true">36</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 36, </span>Nov 6</p>
+          <p class="log-timeline-text">Sample video, storyboard, and a content plan delivered.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">&nbsp;</span>
+          <span class="log-timeline-num" aria-hidden="true">37</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 37, </span>Nov 13</p>
+          <p class="log-timeline-text">Short videos up on the channel. Search research tools set up.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">&nbsp;</span>
+          <span class="log-timeline-num" aria-hidden="true">38</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 38, </span>Nov 20</p>
+          <p class="log-timeline-text">Privacy, terms, and donation policy pages written. Visitor counting begun, with the first weekly stats report.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">&nbsp;</span>
+          <span class="log-timeline-num" aria-hidden="true">39</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 39, </span>Nov 25</p>
+          <p class="log-timeline-text">Redesigned website drafted for review.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">December 2026</span>
+          <span class="log-timeline-num" aria-hidden="true">40</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 40, </span>Dec 4</p>
+          <p class="log-timeline-text">Channel homepage rebuilt with 15 new playlists. Donation tools connected.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">&nbsp;</span>
+          <span class="log-timeline-num" aria-hidden="true">41</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 41, </span>Dec 11</p>
+          <p class="log-timeline-text">Redesigned loveaid.foundation live, with articles. Concert site refreshed. Daily posts scheduled.</p>
+        </li>
+        <li class="log-timeline-item">
+          <span class="log-timeline-month">&nbsp;</span>
+          <span class="log-timeline-num" aria-hidden="true">42</span>
+          <p class="log-timeline-date"><span class="sr-only">Week 42, </span>Dec 18</p>
+          <p class="log-timeline-text">Streaming site announced at loveaid.tv. Google showed the site&rsquo;s pages 404 times that week, up from 111.</p>
         </li>
       </ol>
     </div>

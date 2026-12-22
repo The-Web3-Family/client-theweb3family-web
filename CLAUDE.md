@@ -943,3 +943,22 @@ to one or two quoted words, or none. The article page now marks the cover
 sends `robots: index, follow, max-image-preview:large`; and the sitemap lists
 each article's cover under `image:image` and uses `updated` as `lastmod` when
 it is set.
+
+**Case study pages brought up to Dec 18 2026 (Dec 22 2026, Christopher's
+direct request: "build the right shit" from his EOW emails).** Each weekly
+timeline now runs through Dec 18 2026, one line per week, written from his
+own Friday EOW emails (Aug 28 to Dec 18). Each page also has a hero card
+(`src/components/CaseHero.astro`, `.case-hero` in `src/styles.css`): the
+client's site screenshot from `public/clients/` on the left and a plain text
+list, "What we look after, every week," of the sites, channels and phone
+line we run. Text labels only; social logos and a pop-up viewer from the Dec
+17 plan wait on Christopher's yes. Titles and descriptions follow
+`research/case-study-keywords.md`; the H1s are unchanged. Kept off the
+pages on purpose: YouTube and social growth numbers (his Dec 17 call), the
+Love Aid founder's name, team members' names and quotes, legal, money and
+grant details. One number is on the Love Aid page: Google showed its pages
+404 times in the week of Dec 10 to 16, up from 111, from that week's EOW.
+Ask G-Pop's page still says "ten-track album" while the EOW stats call the
+YouTube upload "Full Album (6 Tracks)"; ask Christopher which is right.
+The Love Aid and Ask G-Pop screenshots predate their Dec 11 redesigns and
+need fresh captures.

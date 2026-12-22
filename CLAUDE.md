@@ -904,3 +904,16 @@ main deploys through Vercel as usual, so a scheduled article goes live about
 article's `date` front matter matches its publish date. To hold an article,
 remove the label or turn the pull request into a draft. To publish one early,
 merge it by hand.
+
+**Client heading and wide cost card (Dec 22 2026, Christopher's direct
+requests).** The homepage client heading reads "Some of the nonprofits we work
+with" (underline on "we work with"), since he wanted it clear that these three
+are a sample ("make clear it's not all... maybe 'some'"). The `/case-studies/`
+heading and the footer label keep their own wording until he asks. He chose
+the single "What it costs" card over a two-card layout because "Plans start
+at" hints at more, and the $1,495 Coaching price stays off the homepage. On
+his note that the card needed to be longer, the homepage card now spans the
+full content width from 900px up (`wide` on `CostCard.astro`,
+`.cost-card--wide`): price line, weekday tiles and trial button on the left,
+the four checkmarks on the right behind a hair rule. Phones keep the stacked
+card. Other placements of `CostCard` stay narrow unless they pass `wide`.

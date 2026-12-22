@@ -2,12 +2,13 @@
 import TrialCta from './TrialCta.astro';
 interface Props {
   placement: string;
+  wide?: boolean;
 }
-const { placement } = Astro.props;
+const { placement, wide = false } = Astro.props;
 const weekdays = ['M', 'T', 'W', 'T'];
 const headingId = `cost-heading-${placement}`;
 ---
-<article class="cost-card" aria-labelledby={headingId}>
+<article class={`cost-card${wide ? ' cost-card--wide' : ''}`} aria-labelledby={headingId}>
   <h2 id={headingId}>What it costs</h2>
   <p class="cost-line">Plans start at <span class="cost-num">$495</span> a month, with a free <span class="nowrap">2-week</span> trial.</p>
   <div class="price-tiles" aria-hidden="true">

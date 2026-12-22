@@ -1,0 +1,57 @@
+---
+import Base from '../layouts/Base.astro';
+import BookCall from '../components/BookCall.astro';
+import CostCard from '../components/CostCard.astro';
+
+const title = "Start Here | The Web3 Family, Creative Studio for Nonprofits";
+const description = "Saw us on a video? How The Web3 Family works, what it costs, who we've built for, and how to book a free 15-minute call.";
+
+const clients = [
+  { slug: 'love-aid-foundation', name: 'Love Aid Foundation', what: 'Music and charity.' },
+  { slug: 'ask-g-pop', name: 'Ask G-Pop', what: 'Youth mentorship with seniors.' },
+  { slug: 'rap-frogs', name: 'Rap Frogs', what: 'Drug and crime awareness for youth.' },
+];
+---
+<Base title={title} description={description}>
+<section class="landing-top">
+  <div class="wrap">
+    <p class="hero-label">Start here</p>
+    <h1>Saw us on a video? Welcome.</h1>
+    <p class="subhead">Here is everything in one place, so you can decide in a few minutes.</p>
+  </div>
+</section>
+
+<section class="landing-section">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <ol class="numbered-steps">
+      <li><span class="step-num" aria-hidden="true">1</span><p><strong>Book a free 15-minute call.</strong> Tell us about your mission.</p></li>
+      <li><span class="step-num" aria-hidden="true">2</span><p><strong>Try us free for 2 weeks.</strong> We start on the piece you need most.</p></li>
+      <li><span class="step-num" aria-hidden="true">3</span><p><strong>Every Friday, something finished.</strong> A page, a donation form, a video.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="landing-section">
+  <div class="wrap">
+    <CostCard placement="start" />
+  </div>
+</section>
+
+<section class="landing-section">
+  <div class="wrap">
+    <h2>Nonprofits we&rsquo;ve worked with</h2>
+    <ul class="client-lines">
+      {clients.map((client) => (
+        <li><a href={`/case-studies/${client.slug}/`}>{client.name}</a> <span>{client.what}</span></li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<section class="landing-section landing-end">
+  <div class="wrap">
+    <BookCall />
+  </div>
+</section>
+</Base>

@@ -991,3 +991,14 @@ button, "What this proves," Christopher's note, and the links to the other
 case studies. The `.log-timeline*` and `.case-fact*` CSS is gone. The
 week-by-week lines written from the EOW emails remain in git history
 (commit 0940084) for reuse in articles or reports.
+
+**Case studies speak in the present tense (Dec 22 2026, Christopher's
+direct note: "these are my active clients... kept in mind for tense, and
+don't be redundant").** All three clients are active, so each page says "we
+build and run," "every Friday," and "so far." The list heading reads "What
+we've made together so far." Each thing appears once per page: sites,
+channels and the phone line live in the hero card, videos and pages in the
+gallery, and the checklist holds only what a picture leaves out (decks,
+plans, the app, the trademark, the flyer). The "See [client] live at"
+line under the opening sentence is gone, since the hero card links the
+site. This replaces the "We built ..." opener rule in section 10.

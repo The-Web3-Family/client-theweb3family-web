@@ -4,9 +4,9 @@ Why: grant forms, clients and our own decisions all ask for numbers. Today only
 PostHog pageviews exist, and Google shows no ranked keywords.
 
 ## Add, in this order
-1. **Google Search Console.** Verify theweb3family.com, then connect it
-   (Windsor has a `searchconsole` connector). Gives real search terms,
-   impressions and clicks. Free.
+1. **Google Search Console. Already connected** through Windsor for
+   theweb3family.com, askgpop.online, loveaid.foundation and two other
+   sites (rap-frogs.online is missing: add it). Pull it weekly.
 2. **Weekly rank check.** Run DataForSEO ranked_keywords plus 10 target phrases
    (for example "nonprofit website Inglewood") every Monday; save to
    `research/rank-log.csv`. About 5 cents a week.
@@ -23,5 +23,5 @@ PostHog pageviews exist, and Google shows no ranked keywords.
    1 to 5, ready to paste into grant forms.
 
 ## Needs Christopher
-- Verify Search Console ownership (DNS record or Vercel).
+- Add rap-frogs.online to Search Console.
 - Approve UTM naming (source, medium, campaign).

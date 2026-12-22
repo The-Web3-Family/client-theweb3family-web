@@ -22,10 +22,27 @@ Direct 171, Google 17, Reddit 4, Facebook 2, other 5.
 ## Top pages
 Home 167 visitors, Contact 23, About 10, Case studies 7, Articles 6, Support 5.
 
-## Google rankings (DataForSEO, US English)
-No ranked keywords found for the domain yet. A branded search check timed out
-and is still open. Re-run weekly.
+## Google Search Console (Windsor, last 3 months, correction to DataForSEO)
+DataForSEO showed no ranked keywords, but Search Console, which is Google's
+own data, shows real results.
+
+| Site | Clicks | Impressions | Click rate | Avg position |
+|---|---|---|---|---|
+| theweb3family.com | 30 | 718 | 4.2% | 8.8 |
+| loveaid.foundation (client) | 22 | 404 | 5.5% | 5.4 |
+| askgpop.online (client) | 15 | 232 | 6.5% | 14.0 |
+
+Studio site, top terms by impressions: "web 3 agency" 124 (position 7),
+"web design company alhambra" 38 (position 1.6), "web3 marketing agency" 38
+(position 7.7), "web3 marketing solution" 21, "nonprofit website cost" 9
+(position 74), "how much does a nonprofit website cost" 6 (position 75).
+
+Finding: most impressions come from crypto "Web3" searches and an Alhambra web
+design query, not from nonprofit searches. The nonprofit cost terms sit far
+down at positions 74 to 95. The cost guide article and the health-check pitch
+are the way to move them.
 
 ## Safe wording for applications
 "Our site went from about 6 visitors a week to about 50 a week in three weeks."
-Do not claim rankings, leads or revenue from the site.
+"Our site appeared in Google about 700 times in three months and our clients'
+sites about 640 times." Do not claim leads or revenue from the site.

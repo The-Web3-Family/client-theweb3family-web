@@ -746,3 +746,15 @@ to one or two quoted words, or none. The article page now marks the cover
 sends `robots: index, follow, max-image-preview:large`; and the sitemap lists
 each article's cover under `image:image` and uses `updated` as `lastmod` when
 it is set.
+
+**Client work moved up under the hero (Dec 22 2026, preview branch, Christopher's
+direct request: "Nonprofits we're working with... make clear it's not all...
+maybe 'some'... do as you please and show me").** PostHog showed about 6 in 10
+measured homepage exits happening before the client work appeared, so the
+screenshot cards now sit right after the hero, ahead of "Donors check your
+website before they give." The heading reads "Some of the nonprofits we work
+with" (underline on "we work with"), so a reader knows these three are a
+sample. "How it works" became a `.band` so the grounds still alternate: hero,
+band (client work), plain (the two info-card sections), band (How it works),
+ink (packages), plain (questions), band (closing). The `/case-studies/` page
+heading and the footer label keep their own wording until he asks.

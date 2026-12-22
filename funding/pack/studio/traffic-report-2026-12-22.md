@@ -46,3 +46,15 @@ are the way to move them.
 "Our site went from about 6 visitors a week to about 50 a week in three weeks."
 "Our site appeared in Google about 700 times in three months and our clients'
 sites about 640 times." Do not claim leads or revenue from the site.
+
+## What visitors click (PostHog autocapture, last 30 days, 67 click events)
+- Menu links: Portfolio 6, About 5, Articles 3, Contact 2 (16 in all).
+- Booking and trial buttons: about 8 (4 on "Start your 2-week free trial", 4 on
+  the book-a-call buttons), out of roughly 200 visitors.
+- Case study cards: "Click for more info" 3, plus 1 click out to loveaid.foundation.
+- Article links from the Articles page: 3 (donation page 2, thank-you letter 1).
+- Instagram link: 1.
+- 50 "dead swipes" (swipes on phones that moved nothing) and 3 dead clicks on
+  the homepage. Worth a look at what people try to swipe.
+- Tagging gap: only 3 of the 8 booking and trial clicks carried the `cta`
+  tag, so counts by tag undercount. Count by button text until fixed.

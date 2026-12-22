@@ -77,3 +77,4 @@ of Trello. Nothing in this folder is built into the site.
 
 `../funding/`: the live tracker, intake questionnaire, studio narrative and
 application drafts for the grants plan. Started Dec 20 2026.
+- [article-topics-2026-12.md](article-topics-2026-12.md): ranked next articles from Search Console and search volumes (Dec 22 2026)

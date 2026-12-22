@@ -943,3 +943,73 @@ to one or two quoted words, or none. The article page now marks the cover
 sends `robots: index, follow, max-image-preview:large`; and the sitemap lists
 each article's cover under `image:image` and uses `updated` as `lastmod` when
 it is set.
+
+**Case study pages brought up to Dec 18 2026 (Dec 22 2026, Christopher's
+direct request: "build the right shit" from his EOW emails).** Each weekly
+timeline now runs through Dec 18 2026, one line per week, written from his
+own Friday EOW emails (Aug 28 to Dec 18). Each page also has a hero card
+(`src/components/CaseHero.astro`, `.case-hero` in `src/styles.css`): the
+client's site screenshot from `public/clients/` on the left and a plain text
+list, "What we look after, every week," of the sites, channels and phone
+line we run. Text labels only; social logos and a pop-up viewer from the Dec
+17 plan wait on Christopher's yes. Titles and descriptions follow
+`research/case-study-keywords.md`; the H1s are unchanged. Kept off the
+pages on purpose: YouTube and social growth numbers (his Dec 17 call), the
+Love Aid founder's name, team members' names and quotes, legal, money and
+grant details. One number is on the Love Aid page: Google showed its pages
+404 times in the week of Dec 10 to 16, up from 111, from that week's EOW.
+Ask G-Pop's page still says "ten-track album" while the EOW stats call the
+YouTube upload "Full Album (6 Tracks)"; ask Christopher which is right.
+The Love Aid and Ask G-Pop screenshots predate their Dec 11 redesigns and
+need fresh captures.
+
+**"See the work" galleries on the case study pages (Dec 22 2026,
+Christopher's direct request: "I just want to show more... all their assets
+everywhere").** Each case study page now has a gallery
+(`src/components/CaseGallery.astro`, `.case-gallery` in `src/styles.css`)
+between the two-column split and the booking button: pictures of the
+client's web pages, videos and short videos, each a plain link that opens
+the real thing in a new tab. Pictures live in `public/clients/work/`, named
+after the YouTube video id or the page. This is a named exception to "the
+portrait is the only photograph," scoped to client work shown as work, the
+same footing as the homepage screenshot cards. Zero JavaScript, text at
+18px. The three hero screenshots in `public/clients/` were retaken the
+same day, so the homepage cards show the current sites too. Left out on
+purpose: the loveaid.tv screenshot (it shows other artists' music video
+covers), the Rap Frogs preview video (it carries a tool watermark), and
+channel-page screenshots. Still to add once the files and each client's
+okay are in hand: the Rap Frogs flyer, the Ask G-Pop brand book and
+business card, and Instagram, Facebook and LinkedIn posts.
+
+**Client type strip and weekly timeline removed from the case study pages
+(Dec 22 2026, Christopher's direct request: "we don't need client type on
+there, and we don't need the timeline").** This replaces the timeline notes
+in section 10 and the Dec 22 timeline entry above. Each page now runs:
+breadcrumb, name, headline, opening line, hero card, "See the work"
+gallery, "Here is what landed" beside "Sound familiar?", the one booking
+button, "What this proves," Christopher's note, and the links to the other
+case studies. The `.log-timeline*` and `.case-fact*` CSS is gone. The
+week-by-week lines written from the EOW emails remain in git history
+(commit 0940084) for reuse in articles or reports.
+
+**Case studies speak in the present tense (Dec 22 2026, Christopher's
+direct note: "these are my active clients... kept in mind for tense, and
+don't be redundant").** All three clients are active, so each page says "we
+build and run," "every Friday," and "so far." The list heading reads "What
+we've made together so far." Each thing appears once per page: sites,
+channels and the phone line live in the hero card, videos and pages in the
+gallery, and the checklist holds only what a picture leaves out (decks,
+plans, the app, the trademark, the flyer). The "See [client] live at"
+line under the opening sentence is gone, since the hero card links the
+site. This replaces the "We built ..." opener rule in section 10.
+
+**Case study trims (Dec 22 2026, Christopher's direct notes).** Ask G-Pop's
+one address is askgpop.com, everywhere on this site: the case study, the
+homepage card, the case-studies card, the footer link and the website
+examples article. Keep askgpop.online off the site. The "Immigrants Become
+Millionaires" short is off the Ask G-Pop gallery. The Love Aid music video
+("Unconditional Love") and teaser ("Why We're Building This") are off the
+Love Aid gallery, since the studio made neither. Show only work the studio
+made. Each checklist is cut to its three or four strongest lines, following
+`research/case-study-deep-research-report.md`: lead with the outcome, show
+real before-and-after shifts, and keep the page short.

@@ -1,0 +1,25 @@
+---
+interface Item { img: string; title: string; href: string }
+interface Group { heading: string; kind: 'wide' | 'tall'; items: Item[] }
+interface Props { groups: Group[] }
+const { groups } = Astro.props;
+---
+<div class="case-gallery">
+  <h3>See the work</h3>
+  <p class="case-gallery-sub">Every picture opens the real thing in a new tab.</p>
+  {groups.map((group) => (
+    <div class="case-gallery-group">
+      <h4>{group.heading}</h4>
+      <ul class={`case-gallery-grid case-gallery-grid--${group.kind}`}>
+        {group.items.map((item) => (
+          <li>
+            <a href={item.href} target="_blank" rel="noopener">
+              <img src={`/clients/work/${item.img}.jpg`} alt="" loading="lazy" width={group.kind === 'wide' ? 640 : 360} height={group.kind === 'wide' ? 360 : 640}>
+              <span>{item.title}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  ))}
+</div>

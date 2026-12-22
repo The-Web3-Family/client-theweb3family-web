@@ -1,9 +1,11 @@
 ---
 import Base from '../../layouts/Base.astro';
 import CallButton from '../../components/CallButton.astro';
+import CaseHero from '../../components/CaseHero.astro';
+import CaseGallery from '../../components/CaseGallery.astro';
 
-const title = "Ask G-Pop: Building a Youth Mentorship App and Album | The Web3 Family";
-const description = "An app in TestFlight, a ten-track album, a filed trademark, and a QR sheet that replaced $1,000 of flash drives.";
+const title = "Ask G-Pop: A Youth Mentoring Program's App, Album and Website | The Web3 Family";
+const description = "How we build and run a youth mentoring program's app, album, website, and YouTube channel, one Friday at a time.";
 const ld0 = `    {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
@@ -22,31 +24,38 @@ const ld0 = `    {
     <script is:inline type="application/ld+json" set:html={ld0} />
     <span class="eyebrow-person"><span class="person-name">Howard Eley</span><span class="org-name">Ask G-Pop</span></span>
     <h1>A lifetime of wisdom, now sitting in a kid&rsquo;s hand</h1>
-    <div class="case-facts">
-      <div>
-        <span class="case-fact-label">Client type</span>
-        <span class="case-fact-value">Youth program, app, and album</span>
-      </div>
-    </div>
+    <p>Ask G-Pop is Howard Eley&rsquo;s youth mentoring program. We build and run its app, its album, its website, and its videos, and we add to them every Friday.</p>
 
-    <p>We built Howard Eley a youth mentorship app and a ten-track album, plus a filed trademark and a donation platform to support it.</p>
-    <p><a class="card-site" href="https://askgpop.online" target="_blank" rel="noopener">See Ask G-Pop live at askgpop.online<span class="link-out-icon" aria-hidden="true">&#8599;</span></a></p>
+    <CaseHero site="askgpop.com" shot="askgpop" alt="Ask G-Pop homepage" runs={[
+      { label: 'Website', text: 'askgpop.com', href: 'https://www.askgpop.com' },
+      { label: 'YouTube channel', text: 'youtube.com/@AskGpop', href: 'https://www.youtube.com/@AskGpop' },
+    ]} />
+
+    <CaseGallery groups={[
+      { heading: 'Videos', kind: 'wide', items: [
+        { img: 'naLv3BbI32M', title: "Ask G-Pop, the full album", href: 'https://www.youtube.com/watch?v=naLv3BbI32M' },
+        { img: 'x8wO65GXb3c', title: "Good, Better, Best", href: 'https://www.youtube.com/watch?v=x8wO65GXb3c' },
+        { img: 'zyvGergzdfY', title: "Look At Their History", href: 'https://www.youtube.com/watch?v=zyvGergzdfY' },
+        { img: 'FUdRJgt9EgE', title: "Talk to the You in the Mirror", href: 'https://www.youtube.com/watch?v=FUdRJgt9EgE' },
+        { img: 'aOMuSRJi1o4', title: "Change Your Habits, Change Your Life", href: 'https://www.youtube.com/watch?v=aOMuSRJi1o4' },
+        { img: '5gx3qohC-qk', title: "State College or State Prison", href: 'https://www.youtube.com/watch?v=5gx3qohC-qk' },
+      ] },
+      { heading: 'Short videos', kind: 'tall', items: [
+        { img: 'NBriSGlDDNc', title: "What G-Pop would say to a kid being bullied online", href: 'https://www.youtube.com/shorts/NBriSGlDDNc' },
+        { img: 'GFJgyDg0EPE', title: "Stay Connected", href: 'https://www.youtube.com/shorts/GFJgyDg0EPE' },
+        { img: 'R6gKLvjx0bQ', title: "Look At Their History", href: 'https://www.youtube.com/shorts/R6gKLvjx0bQ' },
+        { img: 'V8--nsdqQag', title: "State College or State Prison?", href: 'https://www.youtube.com/shorts/V8--nsdqQag' },
+      ] },
+    ]} />
 
     <div class="split prose split-swapped">
       <div class="split-body">
-        <h3>Here is what landed</h3>
+        <h3>What we&rsquo;ve made together so far</h3>
         <ul class="promise">
-          <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>Two domains, bought and pointed at a live site</p></li>
-          <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>A recording pipeline that runs on a phone and a text thread</p></li>
           <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>An app in TestFlight, in Apple&rsquo;s review queue</p></li>
-          <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>A child-safety rebuild, because the audience is children</p></li>
-          <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>A ten-track album, built two songs at a time</p></li>
           <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>Trademark paperwork filed, so the name belongs to him</p></li>
-          <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>A brand book his whole volunteer team pulls from</p></li>
-          <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>A donation platform, live</p></li>
-          <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>Promo videos on a repeatable pipeline</p></li>
           <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>A printed sheet with a QR code, replacing $1,000 of flash drives</p></li>
-          <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>A deployment plan for youth centers and schools</p></li>
+          <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>A stats report in the team&rsquo;s inboxes every Friday</p></li>
         </ul>
       </div>
       <div class="split-label">
@@ -68,173 +77,16 @@ const ld0 = `    {
 <section class="ink">
   <div class="wrap">
     <h3>What this proves</h3>
-    <p style="margin-bottom:0">A phone and a text thread are enough. Five months later he owns a trademark, an app, an album, and one sheet of paper that puts all three in a kid&rsquo;s hand.</p>
+    <p style="margin-bottom:0">A phone and a text thread are enough. Howard owns a trademark, an app, an album, and one sheet of paper that puts all three in a kid&rsquo;s hand, and something new lands every Friday.</p>
   </div>
 </section>
 
 <section class="band">
   <div class="wrap">
-    <h3>Preview of our nonprofit&rsquo;s progress</h3>
-
-    <div class="log-timeline-scroll" tabindex="0" role="region" aria-label="Weekly delivery log, every Friday since March 2026, scroll to see every week">
-      <ol class="log-timeline">
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">March 2026</span>
-          <span class="log-timeline-num" aria-hidden="true">1</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 1, </span>Mar 6</p>
-          <p class="log-timeline-text">Site rebuilt around what came out of the interviews. Team expanded.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">&nbsp;</span>
-          <span class="log-timeline-num" aria-hidden="true">2</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 2, </span>Mar 13</p>
-          <p class="log-timeline-text">Quiet week on this side of the desk.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">&nbsp;</span>
-          <span class="log-timeline-num" aria-hidden="true">3</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 3, </span>Mar 20</p>
-          <p class="log-timeline-text">Donation platform set up. Brand book written so his team can pull their own files. Fundraising plan drafted.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">&nbsp;</span>
-          <span class="log-timeline-num" aria-hidden="true">4</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 4, </span>Mar 27</p>
-          <p class="log-timeline-text">App build platform chosen after a week of digging.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">April 2026</span>
-          <span class="log-timeline-num" aria-hidden="true">5</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 5, </span>Apr 3</p>
-          <p class="log-timeline-text">Short week. Spring break.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">&nbsp;</span>
-          <span class="log-timeline-num" aria-hidden="true">6</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 6, </span>Apr 10</p>
-          <p class="log-timeline-text">First app preview: splash screen and two onboarding screens. Two songs delivered.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">&nbsp;</span>
-          <span class="log-timeline-num" aria-hidden="true">7</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 7, </span>Apr 17</p>
-          <p class="log-timeline-text">App in TestFlight, sitting in Apple&rsquo;s review queue. Logo variants for his pick.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">&nbsp;</span>
-          <span class="log-timeline-num" aria-hidden="true">8</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 8, </span>Apr 24</p>
-          <p class="log-timeline-text">Logo iteration continued. He signed off on a direction.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">May 2026</span>
-          <span class="log-timeline-num" aria-hidden="true">9</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 9, </span>May 1</p>
-          <p class="log-timeline-text">Partner meeting recorded and shared.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">&nbsp;</span>
-          <span class="log-timeline-num" aria-hidden="true">10</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 10, </span>May 8</p>
-          <p class="log-timeline-text">Distribution path to the app store confirmed. Live preview link sent.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">&nbsp;</span>
-          <span class="log-timeline-num" aria-hidden="true">11</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 11, </span>May 15</p>
-          <p class="log-timeline-text">App rebuilt for child-safety rules. The audience is kids. That part is not optional.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">&nbsp;</span>
-          <span class="log-timeline-num" aria-hidden="true">12</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 12, </span>May 22</p>
-          <p class="log-timeline-text">Promo video pipeline built. Two per day.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">&nbsp;</span>
-          <span class="log-timeline-num" aria-hidden="true">13</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 13, </span>May 29</p>
-          <p class="log-timeline-text">Interfaces moved onto the build platform.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">June 2026</span>
-          <span class="log-timeline-num" aria-hidden="true">14</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 14, </span>Jun 5</p>
-          <p class="log-timeline-text">Plan video shared, unlisted, for his eyes.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">&nbsp;</span>
-          <span class="log-timeline-num" aria-hidden="true">15</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 15, </span>Jun 12</p>
-          <p class="log-timeline-text">Packed him for his trip. Business cards in hand before he flew.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">&nbsp;</span>
-          <span class="log-timeline-num" aria-hidden="true">16</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 16, </span>Jun 19</p>
-          <p class="log-timeline-text">Image asset delivered. Album research started. Probation-program angle opened.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">&nbsp;</span>
-          <span class="log-timeline-num" aria-hidden="true">17</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 17, </span>Jun 26</p>
-          <p class="log-timeline-text">Court-approved pivot researched before committing a single build hour to it.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">July 2026</span>
-          <span class="log-timeline-num" aria-hidden="true">18</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 18, </span>Jul 3</p>
-          <p class="log-timeline-text">Compliance research finished for the program markets.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">&nbsp;</span>
-          <span class="log-timeline-num" aria-hidden="true">19</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 19, </span>Jul 10</p>
-          <p class="log-timeline-text">Deployment plan for youth centers and schools. Downloadable videos sent.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">&nbsp;</span>
-          <span class="log-timeline-num" aria-hidden="true">20</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 20, </span>Jul 17</p>
-          <p class="log-timeline-text">Two of ten tracks finished. Copyright strategy set. Bonus track thrown in.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">&nbsp;</span>
-          <span class="log-timeline-num" aria-hidden="true">21</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 21, </span>Jul 24</p>
-          <p class="log-timeline-text">Album assembled. Flash drives dropped for a printed sheet and a QR code. Team agreed same day.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">&nbsp;</span>
-          <span class="log-timeline-num" aria-hidden="true">22</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 22, </span>Jul 31</p>
-          <p class="log-timeline-text">Album finished. Folder shared.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">August 2026</span>
-          <span class="log-timeline-num" aria-hidden="true">23</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 23, </span>Aug 7</p>
-          <p class="log-timeline-text">Album moved to YouTube, unlisted, ready when he says go.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">&nbsp;</span>
-          <span class="log-timeline-num" aria-hidden="true">24</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 24, </span>Aug 14</p>
-          <p class="log-timeline-text">Trademark material prepared and sent to the attorney. The name becomes his.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">&nbsp;</span>
-          <span class="log-timeline-num" aria-hidden="true">25</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 25, </span>Aug 21</p>
-          <p class="log-timeline-text">One more song added to the copyright filing. DNS records live.</p>
-        </li>
-      </ol>
-    </div>
-
     <h3>Your Friday could look like this too.</h3>
     <div class="author-note">
       <img class="portrait portrait-sm" src="/christopher.jpg" alt="Christopher Clarke">
-      <p>Hi, I&rsquo;m Christopher. I built everything on this page, one Friday at a time. Fifteen minutes on the phone tells you whether the same thing works for you.</p>
+      <p>Hi, I&rsquo;m Christopher. I build everything on this page, one Friday at a time, and the work keeps going. Fifteen minutes on the phone tells you whether the same thing works for you.</p>
     </div>
 
     <h3 class="crosslinks-heading">Want to see more case studies?</h3>

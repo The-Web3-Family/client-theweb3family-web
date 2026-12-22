@@ -1,9 +1,11 @@
 ---
 import Base from '../../layouts/Base.astro';
 import CallButton from '../../components/CallButton.astro';
+import CaseHero from '../../components/CaseHero.astro';
+import CaseGallery from '../../components/CaseGallery.astro';
 
-const title = "Rap Frogs: A Licensing Structure and Funding Path for a Children's IP | The Web3 Family";
-const description = "A real budget, a licensing structure that keeps ownership with the creator, and three partners brought to the table.";
+const title = "Rap Frogs: A Website, Videos and Funding Path for a Kids' Character | The Web3 Family";
+const description = "How we build a website, music videos, a first episode, and a funding path for a kids' character, one Friday at a time.";
 const ld0 = `    {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
@@ -22,28 +24,29 @@ const ld0 = `    {
     <script is:inline type="application/ld+json" set:html={ld0} />
     <span class="eyebrow-person"><span class="person-name">Anthony Taylor</span><span class="org-name">Rap Frogs</span></span>
     <h1>A character with a real path to grant money underneath it</h1>
-    <div class="case-facts">
-      <div>
-        <span class="case-fact-label">Client type</span>
-        <span class="case-fact-value">Children&rsquo;s program, licensing &amp; funding structure</span>
-      </div>
-    </div>
+    <p>Rap Frogs is Anthony Taylor&rsquo;s character for kids. We build its website and its videos, and we shape a funding path where he keeps the character.</p>
 
-    <p>We built Anthony Taylor a licensing structure and a real budget for Rap Frogs, so the grant money and the character ownership go to different places.</p>
-    <p><a class="card-site" href="https://rapfrogs.online" target="_blank" rel="noopener">See Rap Frogs live at rapfrogs.online<span class="link-out-icon" aria-hidden="true">&#8599;</span></a></p>
+    <CaseHero site="rapfrogs.online" shot="rapfrogs" alt="The Rap Frogs Yo! homepage" center runs={[
+      { label: 'Website', text: 'rapfrogs.online', href: 'https://rapfrogs.online' },
+    ]} />
+
+    <CaseGallery groups={[
+      { heading: 'Videos', kind: 'wide', items: [
+        { img: 'G2110kH8df4', title: "The Rap Frogs YO! music video", href: 'https://www.youtube.com/watch?v=G2110kH8df4' },
+        { img: '_LQtFyzUvYo', title: "Episode 1: Pause, Breathe, Choose", href: 'https://www.youtube.com/watch?v=_LQtFyzUvYo' },
+      ] },
+      { heading: 'Short videos', kind: 'tall', items: [
+        { img: 'koSw674Q7S8', title: "Pause Before You React", href: 'https://www.youtube.com/shorts/koSw674Q7S8' },
+      ] },
+    ]} />
 
     <div class="split prose split-swapped">
       <div class="split-body">
-        <h3>Here is what landed</h3>
+        <h3>What we&rsquo;ve made together so far</h3>
         <ul class="promise">
           <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>A real budget, with real numbers, for getting his character in front of kids</p></li>
           <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>A licensing structure: he keeps the character, a sponsor takes the grant, he gets paid</p></li>
-          <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>A business formation path that keeps loans out of the picture</p></li>
-          <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>A senior loan advisor, now inside the weekly loop</p></li>
-          <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>A nonprofit board member, contacted and engaged</p></li>
-          <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>A teen tech center path for production capacity</p></li>
-          <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>Research delivered as video, so everyone walks in aligned</p></li>
-          <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>Four calendars, wrestled into one real meeting</p></li>
+          <li><span class="promise-check" aria-hidden="true">&#10003;</span><p>A one-page flyer, shown with the video at a community meeting</p></li>
         </ul>
       </div>
       <div class="split-label">
@@ -71,83 +74,10 @@ const ld0 = `    {
 
 <section class="band">
   <div class="wrap">
-    <h3>Preview of our nonprofit&rsquo;s progress</h3>
-
-    <div class="log-timeline-scroll" tabindex="0" role="region" aria-label="Weekly delivery log, every Friday since June 2026, scroll to see every week">
-      <ol class="log-timeline">
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">June 2026</span>
-          <span class="log-timeline-num" aria-hidden="true">1</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 1, </span>Jun 12</p>
-          <p class="log-timeline-text">First call. Research notes handed over so he could see how the thinking works.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">&nbsp;</span>
-          <span class="log-timeline-num" aria-hidden="true">2</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 2, </span>Jun 19</p>
-          <p class="log-timeline-text">Research video built. The highest-level view his tools could reach, in a format he could watch.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">&nbsp;</span>
-          <span class="log-timeline-num" aria-hidden="true">3</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 3, </span>Jun 26</p>
-          <p class="log-timeline-text">Project budget written. Real numbers for getting the character back in front of kids.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">July 2026</span>
-          <span class="log-timeline-num" aria-hidden="true">4</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 4, </span>Jul 3</p>
-          <p class="log-timeline-text">Loan advisor&rsquo;s guidance folded into the program design.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">&nbsp;</span>
-          <span class="log-timeline-num" aria-hidden="true">5</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 5, </span>Jul 10</p>
-          <p class="log-timeline-text">Site reviewed. Materials pulled into one place for the wider group.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">&nbsp;</span>
-          <span class="log-timeline-num" aria-hidden="true">6</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 6, </span>Jul 17</p>
-          <p class="log-timeline-text">Advisor added to the Friday loop, so he sees what the client sees.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">&nbsp;</span>
-          <span class="log-timeline-num" aria-hidden="true">7</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 7, </span>Jul 24</p>
-          <p class="log-timeline-text">Nonprofit board member contacted. Business structure talked through: how to take money in without signing away what he made.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">&nbsp;</span>
-          <span class="log-timeline-num" aria-hidden="true">8</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 8, </span>Jul 31</p>
-          <p class="log-timeline-text">Four calendars wrestled toward one date.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">August 2026</span>
-          <span class="log-timeline-num" aria-hidden="true">9</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 9, </span>Aug 7</p>
-          <p class="log-timeline-text">Working document delivered ahead of the meeting. Meeting held.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">&nbsp;</span>
-          <span class="log-timeline-num" aria-hidden="true">10</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 10, </span>Aug 14</p>
-          <p class="log-timeline-text">Teen tech center path opened. Video sent to show how it fits.</p>
-        </li>
-        <li class="log-timeline-item">
-          <span class="log-timeline-month">&nbsp;</span>
-          <span class="log-timeline-num" aria-hidden="true">11</span>
-          <p class="log-timeline-date"><span class="sr-only">Week 11, </span>Aug 21</p>
-          <p class="log-timeline-text">New referral brought in. Licensing structure mapped: he keeps the character, a sponsor takes the grant, he gets paid.</p>
-        </li>
-      </ol>
-    </div>
-
     <h3>Your Friday could look like this too.</h3>
     <div class="author-note">
       <img class="portrait portrait-sm" src="/christopher.jpg" alt="Christopher Clarke">
-      <p>Hi, I&rsquo;m Christopher. I built everything on this page, one Friday at a time. Fifteen minutes on the phone tells you whether the same thing works for you.</p>
+      <p>Hi, I&rsquo;m Christopher. I build everything on this page, one Friday at a time, and the work keeps going. Fifteen minutes on the phone tells you whether the same thing works for you.</p>
     </div>
 
     <h3 class="crosslinks-heading">Want to see more case studies?</h3>

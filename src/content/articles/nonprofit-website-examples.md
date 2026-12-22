@@ -25,7 +25,7 @@ We built Love Aid Foundation a nonprofit media and donation platform: a brand, a
 
 ## Ask G-Pop
 
-<a href="https://askgpop.online" target="_blank" rel="noopener">askgpop.online</a> carries the mentorship and voice of Howard Eley, known as "Mr. Happy."
+<a href="https://www.askgpop.com" target="_blank" rel="noopener">askgpop.com</a> carries the mentorship and voice of Howard Eley, known as "Mr. Happy."
 
 We built Howard a youth mentorship app, a ten-track album, a donation platform and a brand book, all from a recording pipeline that runs on his phone and a text thread. The app is in Apple's TestFlight, rebuilt for child safety.
 

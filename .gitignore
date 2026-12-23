@@ -21,3 +21,7 @@ _site/
 dist/
 .astro/
 .vercel/
+
+# Funding: private tax, bank and ID files stay out of git
+funding/pack/**/private/*
+!funding/pack/**/private/.gitkeep

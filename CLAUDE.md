@@ -944,6 +944,16 @@ sends `robots: index, follow, max-image-preview:large`; and the sitemap lists
 each article's cover under `image:image` and uses `updated` as `lastmod` when
 it is set.
 
+**Covers show the reader (Dec 27 2026, Christopher's direct request: "I want
+them to look more like the people who will be reading").** Every article cover
+shows the article's topic and a person like the founder reading it: 60 or
+older, capable, busy with the task the article is about, in a lived-in home,
+office or community space, with a mix of backgrounds and genders across the
+set. Keep the whole head in frame and turn screens away from the camera.
+Seven covers were remade this way: donation receipt, December dates, donation
+page, website builder, thank-you letter, YouTube, and measuring impact. The
+last two replaced the old typographic "Friday Letter" cards.
+
 **Case study pages brought up to Dec 18 2026 (Dec 22 2026, Christopher's
 direct request: "build the right shit" from his EOW emails).** Each weekly
 timeline now runs through Dec 18 2026, one line per week, written from his

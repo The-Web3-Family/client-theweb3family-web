@@ -1013,3 +1013,23 @@ Love Aid gallery, since the studio made neither. Show only work the studio
 made. Each checklist is cut to its three or four strongest lines, following
 `research/case-study-deep-research-report.md`: lead with the outcome, show
 real before-and-after shifts, and keep the page short.
+
+**Site structure pass (Dec 27 2026, Christopher's direct request: "You
+frigging help me. How should the dang site be structured").** Based on a
+walk through all 22 sitemap pages as eight kinds of visitor, DataForSEO, and
+four competitor pages. Built on a preview; it goes live only on his "merge."
+- The homepage H1 says what we do, "Websites and donation pages for small
+  nonprofits.", and "We help you share your mission" moved to the subhead.
+- The price match is public, from his own words ("I'll match whatever market
+  price is"): "Tight budget? Show us any quote and we'll match it." He also
+  said he would work for free. That stays off the page (section 12) and is
+  offered on the call.
+- `/nonprofit-website-design-los-angeles/` is the Los Angeles search page,
+  linked from the homepage and the footer and kept out of the menu.
+- The client cards live in `src/components/WorkGrid.astro`, shared by both.
+- The trial wording says it starts with a 15-minute call while
+  `STRIPE_TRIAL_LINK` is empty. Update the homepage FAQ when it is filled.
+- The Love Aid quote on the homepage carries title and organization only.
+  The Google link says the rating and leaves reviewers' names and words off,
+  since written permission from them is still needed.
+- `thank-you-letter-to-donors.md` now holds three letters to copy.

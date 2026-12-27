@@ -10,6 +10,7 @@ const pages = [
   '/case-studies/ask-g-pop/',
   '/case-studies/rap-frogs/',
   '/contact/',
+  '/nonprofit-website-design-los-angeles/',
   '/privacy/',
   '/support/',
 ];

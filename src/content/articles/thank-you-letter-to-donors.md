@@ -1,13 +1,58 @@
 ---
-title: How Should a Small Nonprofit Thank Donors So They Give Again?
+title: What Should a Thank-You Letter to Donors Say? 3 Free Samples
 date: 2026-12-15T12:00:00Z
-description: "What the research says about thanking donors: why a quick phone call matters, how retention changes, and a simple thank-you routine for a small team."
-summary: "Fewer than half of donors give again the next year. Research from Bloomerang found that one thank-you phone call within 90 days lifted first-time donor retention from about 33% to 41%, and more than one call lifted it to 58%. A short call and a warm note go a long way."
+updated: 2026-12-27T12:00:00Z
+description: "Three thank-you letters to donors you can copy: a first gift, a repeat gift, and a gift in memory of someone. Plus a 30-second phone script and what the research says."
+summary: "Use the donor's name, name the gift, say what it helps do, and sign it with a real name. Keep it short and ask for nothing. Three letters you can copy are below. A phone call helps too: Bloomerang found one thank-you call within 90 days lifted first-time donor retention from about 33% to 41%."
 keyword: thank you letter to donors
 image: /images/articles/thank-you-letter-to-donors.jpg
 imageAlt: 'A man handwriting a thank-you note to a donor at a sunlit desk.'
 ---
 *By Christopher Clarke, founder of The Web3 Family · Inglewood, Los Angeles · December 2026*
+
+## Three thank-you letters you can copy
+
+Change the words in [brackets] and send it.
+
+### For a first gift
+
+> Dear [Donor name],
+>
+> Thank you for your gift of $[amount] on [date]. It is your first gift to [your nonprofit], and it means a lot to us.
+>
+> Your gift helps [one thing it does, such as "feed a family for a week"].
+>
+> We are glad you are with us.
+>
+> With thanks,<br>
+> [Your name], [Your title]<br>
+> [Your phone number]
+
+### For someone who gave again
+
+> Dear [Donor name],
+>
+> You came back, and we noticed. Thank you for your gift of $[amount] on [date].
+>
+> Since your last gift, [one thing that happened, in one sentence]. You helped make that happen.
+>
+> Thank you for staying with us.
+>
+> With thanks,<br>
+> [Your name], [Your title]<br>
+
+### For a gift in memory of someone
+
+> Dear [Donor name],
+>
+> Thank you for your gift of $[amount] in memory of [name]. We are sorry for your loss.
+>
+> Your gift helps [one thing it does]. We are honored to do this work in [name]'s memory.
+>
+> With care,<br>
+> [Your name], [Your title]<br>
+
+For a single gift of $250 or more, the donor also needs a written receipt for their taxes. Copy the free one in <a href="/articles/donation-receipt-template/">What Should a Nonprofit Donation Receipt Say?</a>
 
 ## How many donors give again?
 

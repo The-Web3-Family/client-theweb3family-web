@@ -9,6 +9,7 @@ const { placement } = Astro.props;
   <a class="cta" {...trialLink} data-ph-capture-attribute-placement={placement}>
     <span>Start my free <span class="nowrap">2-week</span> trial</span>
   </a>
+  {!STRIPE_TRIAL_LINK && <p class="call-alt">It starts with a free 15-minute call.</p>}
   {STRIPE_TRIAL_LINK && (
     <p class="call-alt"><a {...callLink} data-ph-capture-attribute-placement={placement}>Book a free 15-minute call</a></p>
   )}

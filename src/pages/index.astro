@@ -1,50 +1,22 @@
 ---
 import Base from '../layouts/Base.astro';
-import { callLink } from '../site';
+import { callLink, GOOGLE_REVIEWS } from '../site';
 import CostCard from '../components/CostCard.astro';
+import WorkGrid from '../components/WorkGrid.astro';
 
 const title = "The Web3 Family | Websites and Donation Pages for LA Nonprofits";
 const description = "Your nonprofit deserves an online presence worth funding. Websites, donation pages, decks, brand books, and videos for small Los Angeles nonprofits. Start with a 2-week free trial.";
 
-const clientQuote = { text: '', name: '', role: '', org: '', googleReviewsUrl: '' };
-
-const clients = [
-  {
-    slug: 'love-aid-foundation',
-    name: 'Love Aid Foundation',
-    tag: 'Website · Crisis resources · Donations',
-    desc: 'Driving impact through music and charity, with crisis help one tap away.',
-    site: 'loveaid.foundation',
-    shot: 'loveaid',
-    alt: 'Love Aid Foundation homepage',
-    center: false,
-  },
-  {
-    slug: 'ask-g-pop',
-    name: 'Ask G-Pop',
-    tag: 'Website · Mentoring app · Video',
-    desc: "Investing in America's future through mentorship for kids.",
-    site: 'askgpop.com',
-    shot: 'askgpop',
-    alt: 'Ask G-Pop homepage',
-    center: false,
-  },
-  {
-    slug: 'rap-frogs',
-    name: 'Rap Frogs',
-    tag: 'Website · Book launch · Music video',
-    desc: 'An upcoming nonprofit teaching kids about drugs and crime through hip-hop.',
-    site: 'rapfrogs.online',
-    shot: 'rapfrogs',
-    alt: 'The Rap Frogs Yo! homepage',
-    center: true,
-  },
-];
+const clientQuote = { text: 'You’re the best, as usual. And I don’t take you for granted.', name: '', role: 'Founder', org: 'Love Aid Foundation', googleReviewsUrl: GOOGLE_REVIEWS };
 
 const faqs = [
   {
     q: 'How does the free trial work?',
-    a: 'You get two weeks free. Your card is saved through Stripe, and billing starts on day 15. Cancel before then and you pay nothing.',
+    a: 'It starts with a free 15-minute call. Then you get two weeks free. Billing starts on day 15. Cancel before then and you pay nothing.',
+  },
+  {
+    q: 'What if our budget is small?',
+    a: 'Show us any quote you have and we will match it. Tell us your budget on the call and we will find a plan that fits.',
   },
   {
     q: 'What do you need from me?',
@@ -57,6 +29,10 @@ const faqs = [
   {
     q: 'How does cancelling work?',
     a: 'Month to month. Cancel anytime and keep everything we made.',
+  },
+  {
+    q: 'What does the Web3 in your name mean?',
+    a: 'It means you own everything we create. We build websites, donation pages, and videos for nonprofits. We do not sell crypto.',
   },
 ].filter((item) => item.a);
 
@@ -80,11 +56,11 @@ const faqLd = JSON.stringify({
       <span><b>Christopher Clarke</b><span>Creative Studio for Your Nonprofit</span></span>
     </a>
 
-    <h1>We help you share your nonprofit&rsquo;s mission.</h1>
+    <h1>Websites and donation pages for small nonprofits.</h1>
 
-    <p class="hero-sub">With progress shared to you and your team every Friday.</p>
+    <p class="hero-sub">We help you share your mission, with something new to show every Friday.</p>
 
-    <p class="hero-price">Plans start at <span class="hero-price-num">$495</span> a month, with a free <span class="nowrap">2-week</span> trial.</p>
+    <p class="hero-price">Plans start at <span class="hero-price-num">$495</span> a month, with a free <span class="nowrap">2-week</span> trial. Tight budget? Show us any quote and we&rsquo;ll match it.</p>
 
     <a class="cta hero-cta" {...callLink} data-ph-capture-attribute-placement="hero" data-hides-bar>
       <span>Book a free 15-minute call</span>
@@ -93,45 +69,27 @@ const faqLd = JSON.stringify({
   </div>
 </div>
 
-{clientQuote.text && (
-  <section class="band quote-band">
-    <div class="wrap">
-      <blockquote>
-        <p>&ldquo;{clientQuote.text}&rdquo;</p>
-        <cite>
-          {[clientQuote.name, clientQuote.role, clientQuote.org].filter(Boolean).join(', ')}
-          {clientQuote.googleReviewsUrl && (
-            <> &middot; <a href={clientQuote.googleReviewsUrl} target="_blank" rel="noopener"><span class="quote-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 5.0 on Google</a></>
-          )}
-        </cite>
-      </blockquote>
-    </div>
-  </section>
-)}
-
 <section class="band work" aria-labelledby="work-heading">
   <div class="wrap">
     <h2 id="work-heading">Some of the nonprofits <span class="work-u">we work with</span></h2>
     <p class="work-sub">These founders share their missions with these sites every day.</p>
-    <div class="work-grid">
-      {clients.map((client) => (
-        <article class="work-card">
-          <a class={`work-shot${client.center ? ' work-shot--center' : ''}`} href={`/case-studies/${client.slug}/`} tabindex="-1" aria-hidden="true">
-            <span class="work-bar"><i></i><i></i><i></i><span>{client.site}</span></span>
-            <img src={`/clients/${client.shot}.jpg`} srcset={`/clients/${client.shot}-800.jpg 800w, /clients/${client.shot}.jpg 1568w`} sizes="(min-width:900px) 330px, 100vw" alt={client.alt} loading="lazy" width="1568" height="980">
-          </a>
-          <p class="work-tag">{client.tag}</p>
-          <h3 class="work-name">{client.name}</h3>
-          <p class="work-desc">{client.desc}</p>
-          <div class="work-links">
-            <a class="work-more" href={`/case-studies/${client.slug}/`} aria-label={`See the full story of the ${client.name} build`}>See the full story<span class="link-arrow" aria-hidden="true">&rarr;</span></a>
-            <a class="work-ext" href={`https://${client.site}`} target="_blank" rel="noopener">{client.site}<span class="link-arrow" aria-hidden="true">&#8599;</span></a>
-          </div>
-        </article>
-      ))}
-    </div>
+    <WorkGrid />
   </div>
 </section>
+
+{clientQuote.text && (
+  <section class="quote-band">
+    <div class="wrap">
+      <blockquote>
+        <p>&ldquo;{clientQuote.text}&rdquo;</p>
+        <cite>{[clientQuote.name, clientQuote.role, clientQuote.org].filter(Boolean).join(', ')}</cite>
+      </blockquote>
+      {clientQuote.googleReviewsUrl && (
+        <p class="quote-rating"><a href={clientQuote.googleReviewsUrl} target="_blank" rel="noopener">See our 5.0 rating on Google</a></p>
+      )}
+    </div>
+  </section>
+)}
 
 <section id="booking" class="ink ink-watermark">
   <div class="wrap">
@@ -174,7 +132,7 @@ const faqLd = JSON.stringify({
         <p>Hand funders something you&rsquo;re proud of.</p>
       </div>
     </div>
-    <p class="section-note">Everything lives in your nonprofit&rsquo;s own Google Drive.</p>
+    <p class="section-note">Everything lives in your nonprofit&rsquo;s own Google Drive. <a href="/nonprofit-website-design-los-angeles/">See how we build nonprofit websites in Los Angeles.</a></p>
   </div>
 </section>
 

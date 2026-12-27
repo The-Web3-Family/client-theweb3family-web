@@ -4,7 +4,7 @@ date: 2026-10-23T12:00:00Z
 description: Views and impressions show who scrolled past. Here’s how to count the moments people truly reach out, starting with a nonprofit phone line I set up this week.
 summary: This week I set up Love Aid Foundation's first phone line, 903-LOVEAID. Watching it come together taught me that connection, not views or impressions, is the real way to measure impact. Someone scrolling past your content hasn't made a deliberate choice the way someone who calls or reaches out has.
 image: /images/articles/how-to-measure-nonprofit-impact-beyond-views.jpg
-imageAlt: 'A nonprofit founder listening to a caller and keeping count in a notebook.'
+imageAlt: 'A woman smiling on a phone call while keeping count in a notebook.'
 ---
 *From the Family Newsletter, my weekly email for nonprofit founders.*
 

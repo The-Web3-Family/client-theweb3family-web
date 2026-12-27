@@ -5,7 +5,7 @@ description: "A simple social media plan for a small nonprofit: how often to pos
 summary: "A small nonprofit can post two to three times a week and stay active in the algorithms. We start with YouTube, because it works with Google search and lets you do real keyword research. Approved nonprofits can also add clickable donation links inside their videos through the free YouTube Nonprofit Program."
 keyword: nonprofit social media management
 image: /images/articles/nonprofit-social-media-management.jpg
-imageAlt: 'A woman on a porch smiling at her phone while posting a community update.'
+imageAlt: 'A woman on her porch laughing with her phone in her hands.'
 ---
 *By Christopher Clarke, founder of The Web3 Family · Inglewood, Los Angeles · December 2026*
 

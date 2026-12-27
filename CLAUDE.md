@@ -953,6 +953,14 @@ set. Keep the whole head in frame and turn screens away from the camera.
 Seven covers were remade this way: donation receipt, December dates, donation
 page, website builder, thank-you letter, YouTube, and measuring impact. The
 last two replaced the old typographic "Friday Letter" cards.
+Same day, second round ("camera aware... they aren't paid actors"): all 12
+covers now look like a friend's snapshot. The person has paused mid-task,
+looks straight into the camera, and is proud, a little bashful and happy.
+Give each person a different expression, with uneven smiles and real skin.
+These people are AI-made, so the pictures stay on article covers, and their
+captions, alt text and nearby words describe the scene only. Calling any of
+them a client, or pairing one with a quote or review, would be a fake
+testimonial (section 12). Real client photos are welcome once they exist.
 
 **Case study pages brought up to Dec 18 2026 (Dec 22 2026, Christopher's
 direct request: "build the right shit" from his EOW emails).** Each weekly

@@ -5,7 +5,7 @@ description: "What the research says about thanking donors: why a quick phone ca
 summary: "Fewer than half of donors give again the next year. Research from Bloomerang found that one thank-you phone call within 90 days lifted first-time donor retention from about 33% to 41%, and more than one call lifted it to 58%. A short call and a warm note go a long way."
 keyword: thank you letter to donors
 image: /images/articles/thank-you-letter-to-donors.jpg
-imageAlt: 'A man handwriting a thank-you note to a donor at a sunlit desk.'
+imageAlt: 'A man looking up with a warm smile while writing a thank-you note to a donor.'
 ---
 *By Christopher Clarke, founder of The Web3 Family · Inglewood, Los Angeles · December 2026*
 

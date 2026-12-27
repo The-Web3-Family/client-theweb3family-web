@@ -4,7 +4,7 @@ date: 2026-12-04T12:00:00Z
 description: "What the 2026 research says about donation pages, phone giving, and fees, and what we set up for the small nonprofits we work with in Los Angeles."
 keyword: nonprofit donation page
 image: /images/articles/nonprofit-donation-page.jpg
-imageAlt: 'A nonprofit founder at a community center trying a donation page on his phone.'
+imageAlt: 'A man at a community center holding his phone and giving a thumbs up.'
 ---
 *By Christopher Clarke, founder of The Web3 Family, 20 years building websites · Inglewood, Los Angeles · Updated December 2026*
 

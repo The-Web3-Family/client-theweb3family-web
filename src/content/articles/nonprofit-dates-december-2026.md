@@ -16,7 +16,7 @@ faq:
   - question: When are Form 990s due for a July 31 fiscal year?
     answer: December 15, 2026.
 image: /images/articles/nonprofit-dates-december-2026.jpg
-imageAlt: 'A nonprofit founder circling a date on her wall calendar with an orange marker.'
+imageAlt: 'A woman laughing toward the camera while marking a date on her wall calendar.'
 ---
 *Nonprofit news, made simple. Here are the five dates small nonprofits should keep in mind between now and the new year, with one action for each.*
 

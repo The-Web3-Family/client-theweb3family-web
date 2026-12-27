@@ -4,7 +4,7 @@ date: 2026-10-09T12:00:00Z
 description: Why I set up YouTube channels for the nonprofits I work with, what short videos do for them, and simple first steps for your own organization.
 summary: I'm setting up YouTube channels for the nonprofits I work with, including my own, so people can find them through search and social media. Short 15 to 30 second videos matter most right now. Two real channels are already live, mine and Ask G-Pop's, both linked inside this letter.
 image: /images/articles/how-a-small-nonprofit-can-start-on-youtube.jpg
-imageAlt: 'A nonprofit founder in a community garden recording a video on a phone and tripod.'
+imageAlt: 'A woman in a community garden with her arms spread wide beside a phone on a tripod.'
 ---
 *From the Family Newsletter, my weekly email for nonprofit founders.*
 

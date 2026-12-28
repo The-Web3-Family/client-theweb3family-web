@@ -446,6 +446,12 @@ footer p:last-child{margin-bottom:0}
 .article-list-item:last-child{border-bottom:1px solid var(--hair)}
 .article-list-item h2{margin-bottom:6px}
 .article-list-item p{margin:0}
+.article-thumb{display:block;margin-bottom:var(--space-4)}
+.article-thumb img{display:block;width:100%;height:auto;border-radius:8px}
+@media (min-width:760px){
+  .article-list-item{display:grid;grid-template-columns:320px minmax(0,1fr);gap:var(--space-6);align-items:center}
+  .article-thumb{margin-bottom:0}
+}
 
 .case-hero{display:grid;gap:var(--space-5);margin:var(--space-6) 0 var(--space-7)}
 .case-hero .work-shot{margin-bottom:0}

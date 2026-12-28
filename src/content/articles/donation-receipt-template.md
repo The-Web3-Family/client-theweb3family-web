@@ -5,7 +5,7 @@ description: "The IRS rules for nonprofit donation receipts in plain words: the 
 summary: "A donor needs a written receipt from you to deduct any single gift of $250 or more. It must show the amount and say whether you gave anything back. For payments over $75 where the donor gets something, like a dinner, you must tell them what it was worth. Email receipts work."
 keyword: donation receipt template
 image: /images/articles/donation-receipt-template.jpg
-imageAlt: 'A printed donation receipt on a wooden desk beside an envelope and an orange pen.'
+imageAlt: 'A woman at her dining table smiling as she slides a donation receipt into an envelope.'
 ---
 *By Christopher Clarke, founder of The Web3 Family · Inglewood, Los Angeles · December 2026*
 

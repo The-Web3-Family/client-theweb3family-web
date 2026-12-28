@@ -944,6 +944,31 @@ sends `robots: index, follow, max-image-preview:large`; and the sitemap lists
 each article's cover under `image:image` and uses `updated` as `lastmod` when
 it is set.
 
+**Covers show the reader (Dec 27 2026, Christopher's direct request: "I want
+them to look more like the people who will be reading").** Every article cover
+shows the article's topic and a person like the founder reading it: 60 or
+older, capable, busy with the task the article is about, in a lived-in home,
+office or community space, with a mix of backgrounds and genders across the
+set. Keep the whole head in frame and turn screens away from the camera.
+Seven covers were remade this way: donation receipt, December dates, donation
+page, website builder, thank-you letter, YouTube, and measuring impact. The
+last two replaced the old typographic "Friday Letter" cards.
+Same day, second round ("camera aware... they aren't paid actors"): all 12
+covers now look like a friend's snapshot. The person has paused mid-task,
+looks straight into the camera, and is proud, a little bashful and happy.
+Give each person a different expression, with uneven smiles and real skin.
+These people are AI-made, so the pictures stay on article covers, and their
+captions, alt text and nearby words describe the scene only. Calling any of
+them a client, or pairing one with a quote or review, would be a fake
+testimonial (section 12). Real client photos are welcome once they exist.
+Christopher's rule for where they go (Dec 27 2026): "They're more like stock
+photos, so go ahead and post them where necessary. Not where the clients
+are." They show on each article and beside each title on `/articles/`. Keep
+them off every section or page that shows clients: the homepage client cards,
+the case studies, and anything near a client quote or the Google rating.
+The website examples article is about three real clients, so its cover is a
+picture of their real homepages from `public/clients/`.
+
 **Case study pages brought up to Dec 18 2026 (Dec 22 2026, Christopher's
 direct request: "build the right shit" from his EOW emails).** Each weekly
 timeline now runs through Dec 18 2026, one line per week, written from his

@@ -1,5 +1,7 @@
 export const STRIPE_TRIAL_LINK = '';
 
+export const GOOGLE_REVIEWS = 'https://www.google.com/maps?cid=12481068227476563618';
+
 export const CALENDLY = 'https://calendly.com/aweb3dad/15-minute-greeting';
 
 export const callLink = {

@@ -268,7 +268,7 @@ margin-bottom:var(--space-3);
 .quote-band blockquote{margin:0}
 .quote-band blockquote p{font-family:var(--font-display);font-size:clamp(22px,3vw,27px);line-height:1.4;color:var(--forest);margin:0}
 .quote-band cite{display:block;margin-top:var(--space-4);font-style:normal;color:var(--muted)}
-.quote-stars{color:var(--rust);letter-spacing:2px}
+.quote-rating{margin:var(--space-4) 0 0}
 
 .closing{text-align:center}
 .closing h2::after{margin-left:auto;margin-right:auto}

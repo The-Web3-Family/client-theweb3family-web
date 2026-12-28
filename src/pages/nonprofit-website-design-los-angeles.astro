@@ -1,0 +1,122 @@
+---
+import Base from '../layouts/Base.astro';
+import CostCard from '../components/CostCard.astro';
+import WorkGrid from '../components/WorkGrid.astro';
+import { callLink, GOOGLE_REVIEWS } from '../site';
+
+const title = 'Nonprofit Website Design in Los Angeles | The Web3 Family';
+const description = 'Websites and donation pages for small Los Angeles nonprofits, from a studio in Inglewood. Plans start at $495 a month with a free 2-week trial, and we match any quote.';
+
+const faqs = [
+  {
+    q: 'How much does a nonprofit website cost in Los Angeles?',
+    a: 'Our plans start at $495 a month, with a free 2-week trial. Show us any quote you have and we will match it.',
+  },
+  {
+    q: 'Do we have to meet in person?',
+    a: 'A phone call is enough. We are in Inglewood, and we work with nonprofits everywhere.',
+  },
+  {
+    q: 'Can people donate on the website?',
+    a: 'Yes. We set up a donation page that works on any phone.',
+  },
+  {
+    q: 'What do you need from us?',
+    a: 'Just your thoughts. You tell us your mission and we handle the rest.',
+  },
+  {
+    q: 'Who owns the website?',
+    a: 'You do. Everything lives in your own accounts and your own Google Drive.',
+  },
+];
+const faqLd = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((item) => ({
+    '@type': 'Question',
+    name: item.q,
+    acceptedAnswer: { '@type': 'Answer', text: item.a },
+  })),
+}).replace(/</g, '\\u003c');
+const serviceLd = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  serviceType: 'Nonprofit website design',
+  areaServed: { '@type': 'City', name: 'Los Angeles' },
+  provider: {
+    '@type': 'ProfessionalService',
+    '@id': 'https://theweb3family.com/#organization',
+    name: 'The Web3 Family',
+    url: 'https://theweb3family.com',
+    telephone: '+1-310-703-6003',
+  },
+});
+---
+<Base title={title} description={description}>
+<script is:inline type="application/ld+json" set:html={faqLd} />
+<script is:inline type="application/ld+json" set:html={serviceLd} />
+<div class="hero hero-home">
+  <div class="wrap">
+    <p class="breadcrumb"><a href="/">Home</a> &rarr; Los Angeles</p>
+    <h1>Nonprofit website design in Los Angeles.</h1>
+    <p class="hero-sub">You tell us your mission. We build the website, the donation page, and the videos that share it.</p>
+    <p class="hero-price">Plans start at <span class="hero-price-num">$495</span> a month, with a free <span class="nowrap">2-week</span> trial. Tight budget? Show us any quote and we&rsquo;ll match it.</p>
+    <a class="cta hero-cta" {...callLink} data-ph-capture-attribute-placement="la_hero" data-hides-bar>
+      <span>Book a free 15-minute call</span>
+    </a>
+    <p class="hero-note"><a href={GOOGLE_REVIEWS} target="_blank" rel="noopener">Rated 5.0 on Google</a>. Based in Inglewood.</p>
+  </div>
+</div>
+
+<section class="band work">
+  <div class="wrap">
+    <h2>Some of the nonprofits <span class="work-u">we work with</span></h2>
+    <p class="work-sub">Tap any picture to see what we build and look after.</p>
+    <WorkGrid />
+  </div>
+</section>
+
+<section>
+  <div class="wrap prose">
+    <h2>What your website does for you</h2>
+    <ul>
+      <li><strong>It explains your mission in one link.</strong> Text it to a donor, a board member, or a funder.</li>
+      <li><strong>It takes donations on a phone.</strong> The give button is easy to find.</li>
+      <li><strong>It shows up on Google.</strong> We write articles that answer what people are searching for.</li>
+      <li><strong>It stays fresh.</strong> Something new is ready every Friday.</li>
+    </ul>
+    <p>Still comparing? Read <a href="/articles/nonprofit-website-cost/">How Much Does a Nonprofit Website Cost in 2026?</a> or <a href="/articles/nonprofit-website-builder/">Should a Nonprofit Use a Website Builder?</a></p>
+  </div>
+</section>
+
+<section class="ink ink-watermark">
+  <div class="wrap">
+    <CostCard placement="la_page" wide />
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Have questions?</h2>
+    <div class="faq-list">
+      {faqs.map((item) => (
+        <div class="faq-item">
+          <h3>{item.q}</h3>
+          <p>{item.a}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="band closing">
+  <div class="wrap">
+    <h2>Ready to share your mission?</h2>
+    <p class="closing-sub">Two weeks free and something new to share every Friday.</p>
+    <a class="cta" {...callLink} data-ph-capture-attribute-placement="la_closing" data-hides-bar>
+      <span>Book a free 15-minute call</span>
+    </a>
+    <p class="call-alt">Or call or text Christopher at <a href="tel:+13107036003" data-ph-capture-attribute-cta="call_tap">(310) 703-6003</a></p>
+  </div>
+</section>
+</Base>

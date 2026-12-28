@@ -5,7 +5,7 @@ description: "Three real small nonprofit websites we built in Los Angeles: Love 
 summary: "A good small nonprofit website tells the story fast, makes giving easy, and gives funders what they need. Here are three we built: Love Aid Foundation pairs artists with charities, Ask G-Pop puts a mentor's wisdom in an app, and Rap Frogs reaches kids through a song and music video."
 keyword: nonprofit website examples
 image: /images/articles/nonprofit-website-examples.jpg
-imageAlt: 'A woman at a cafe smiling proudly over her open laptop.'
+imageAlt: 'The Love Aid Foundation, Ask G-Pop and Rap Frogs homepages side by side.'
 ---
 *By Christopher Clarke, founder of The Web3 Family · Inglewood, Los Angeles · December 2026*
 

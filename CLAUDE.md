@@ -961,6 +961,13 @@ These people are AI-made, so the pictures stay on article covers, and their
 captions, alt text and nearby words describe the scene only. Calling any of
 them a client, or pairing one with a quote or review, would be a fake
 testimonial (section 12). Real client photos are welcome once they exist.
+Christopher's rule for where they go (Dec 27 2026): "They're more like stock
+photos, so go ahead and post them where necessary. Not where the clients
+are." They show on each article and beside each title on `/articles/`. Keep
+them off every section or page that shows clients: the homepage client cards,
+the case studies, and anything near a client quote or the Google rating.
+The website examples article is about three real clients, so its cover is a
+picture of their real homepages from `public/clients/`.
 
 **Case study pages brought up to Dec 18 2026 (Dec 22 2026, Christopher's
 direct request: "build the right shit" from his EOW emails).** Each weekly

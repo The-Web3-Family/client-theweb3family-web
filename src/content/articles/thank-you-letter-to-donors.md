@@ -6,7 +6,7 @@ description: "Three thank-you letters to donors you can copy: a first gift, a re
 summary: "Use the donor's name, name the gift, say what it helps do, and sign it with a real name. Keep it short and ask for nothing. Three letters you can copy are below. A phone call helps too: Bloomerang found one thank-you call within 90 days lifted first-time donor retention from about 33% to 41%."
 keyword: thank you letter to donors
 image: /images/articles/thank-you-letter-to-donors.jpg
-imageAlt: 'A man handwriting a thank-you note to a donor at a sunlit desk.'
+imageAlt: 'A man looking up with a warm smile while writing a thank-you note to a donor.'
 ---
 *By Christopher Clarke, founder of The Web3 Family · Inglewood, Los Angeles · December 2026*
 

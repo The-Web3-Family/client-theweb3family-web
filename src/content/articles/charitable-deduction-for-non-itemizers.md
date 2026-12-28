@@ -5,7 +5,7 @@ description: "Starting with 2026 gifts, donors who take the standard deduction c
 summary: "Starting with gifts made in 2026, people who take the standard deduction can deduct up to $1,000 in cash gifts to qualified charities, or $2,000 for married couples filing jointly. The IRS says it is permanent. Donors need a receipt, canceled check or bank record for each gift."
 keyword: charitable deduction for non itemizers
 image: /images/articles/charitable-deduction-for-non-itemizers.jpg
-imageAlt: 'A woman at her kitchen table reviewing tax papers with a pen and a calculator.'
+imageAlt: 'A woman at her kitchen table holding up her tax papers with a satisfied smile.'
 ---
 *By Christopher Clarke, founder of The Web3 Family · Inglewood, Los Angeles · December 2026*
 

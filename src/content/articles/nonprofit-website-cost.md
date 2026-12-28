@@ -12,7 +12,7 @@ faq:
   - question: Can a nonprofit build its own website?
     answer: Yes. Verified nonprofits get 70% off two years of Wix through TechSoup, and Squarespace gives 10% off the first payment.
 image: /images/articles/nonprofit-website-cost.jpg
-imageAlt: 'A nonprofit founder at his desk reading a website price quote beside an open laptop.'
+imageAlt: 'A man at his desk holding up a price quote with a pleased smile.'
 ---
 *By Christopher Clarke, founder of The Web3 Family, 20 years building websites · Inglewood, Los Angeles · Updated November 2026*
 

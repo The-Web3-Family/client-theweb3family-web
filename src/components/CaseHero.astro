@@ -6,7 +6,7 @@ const { site, shot, alt, center = false, runs } = Astro.props;
 <div class="case-hero">
   <a class={`work-shot${center ? ' work-shot--center' : ''}`} href={`https://${site}`} target="_blank" rel="noopener" aria-label={`Open ${site} in a new tab`}>
     <span class="work-bar"><i></i><i></i><i></i><span>{site}</span></span>
-    <img src={`/clients/${shot}.jpg`} srcset={`/clients/${shot}-800.jpg 800w, /clients/${shot}.jpg 1568w`} sizes="(min-width:900px) 560px, 100vw" alt={alt} width="1568" height="980">
+    <img src={`/clients/${shot}.jpg`} srcset={`/clients/${shot}-800.jpg 800w, /clients/${shot}.jpg 1568w`} sizes="(min-width:900px) 560px, 100vw" alt={alt} width="1568" height="980" fetchpriority="high">
   </a>
   <div class="case-runs">
     <h3>What we look after, every week</h3>

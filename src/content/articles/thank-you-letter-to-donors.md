@@ -1,5 +1,6 @@
 ---
 title: What Should a Thank-You Letter to Donors Say? 3 Free Samples
+titleTag: "Thank-You Letter to Donors: 3 Free Samples to Copy"
 date: 2026-12-15T12:00:00Z
 updated: 2026-12-27T12:00:00Z
 description: "Three thank-you letters to donors you can copy: a first gift, a repeat gift, and a gift in memory of someone. Plus a 30-second phone script and what the research says."
@@ -7,6 +8,10 @@ summary: "Use the donor's name, name the gift, say what it helps do, and sign it
 keyword: thank you letter to donors
 image: /images/articles/thank-you-letter-to-donors.jpg
 imageAlt: 'A man looking up with a warm smile while writing a thank-you note to a donor.'
+related:
+  - donation-receipt-template
+  - charitable-deduction-for-non-itemizers
+  - nonprofit-donation-page
 ---
 *By Christopher Clarke, founder of The Web3 Family · Inglewood, Los Angeles · December 2026*
 

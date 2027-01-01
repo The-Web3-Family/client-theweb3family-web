@@ -1058,3 +1058,23 @@ four competitor pages. Built on a preview; it goes live only on his "merge."
   The Google link says the rating and leaves reviewers' names and words off,
   since written permission from them is still needed.
 - `thank-you-letter-to-donors.md` now holds three letters to copy.
+
+**Behind-the-scenes SEO fixes (Jan 1 2027, Christopher's direct request: "Do
+your thing").** From the full review in `research/seo-plan-2027-01.md`. The
+words on the pages stay as they were.
+- Each article picks its own "More from the Family Newsletter" links with an
+  optional `related` list of article file names in its front matter. An
+  article without one shows the newest three. Drafts are always skipped.
+- The cost guide's hidden `faq` data is gone: those questions never showed on
+  the page. Use `faq` only when the page shows the same questions.
+- The receipt and thank-you articles carry a shorter search title
+  (`titleTag`); their headings are unchanged.
+- The homepage data adds a `WebSite` block, says "a creative studio for
+  nonprofits" in place of "one-person", and lists Los Angeles, Inglewood and
+  the United States as areas served.
+- Article author data and the name in the author note link to `/about/`.
+- The sitemap leaves `lastmod` off fixed pages, since the build time was a
+  false date. `/articles/` uses its newest article's date.
+- The contact page fits phones down to 320px wide.
+- Still waiting on Christopher: the $200 website line in the cost guide
+  against the $495 plan, page titles, and the content changes in the plan.

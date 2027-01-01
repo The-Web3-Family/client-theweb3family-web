@@ -6,6 +6,10 @@ summary: "In 2026, a freelance videographer charges about $600 to $1,200 per fil
 keyword: nonprofit video production
 image: /images/articles/nonprofit-video-production.jpg
 imageAlt: 'A man smiling between takes beside a phone on a small tripod.'
+related:
+  - nonprofit-website-examples
+  - nonprofit-social-media-management
+  - how-a-small-nonprofit-can-start-on-youtube
 ---
 *By Christopher Clarke, founder of The Web3 Family · Inglewood, Los Angeles · December 2026*
 

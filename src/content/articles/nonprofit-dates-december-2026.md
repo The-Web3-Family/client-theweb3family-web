@@ -17,6 +17,10 @@ faq:
     answer: December 15, 2026.
 image: /images/articles/nonprofit-dates-december-2026.jpg
 imageAlt: 'A woman laughing toward the camera while marking a date on her wall calendar.'
+related:
+  - charitable-deduction-for-non-itemizers
+  - donation-receipt-template
+  - nonprofit-donation-page
 ---
 *Nonprofit news, made simple. Here are the five dates small nonprofits should keep in mind between now and the new year, with one action for each.*
 

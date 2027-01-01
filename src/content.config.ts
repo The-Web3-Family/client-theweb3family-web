@@ -1,4 +1,4 @@
-import { defineCollection } from 'astro:content';
+import { defineCollection, reference } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
@@ -19,6 +19,7 @@ const articles = defineCollection({
     schemaType: z.enum(['BlogPosting', 'Article', 'NewsArticle']).nullish(),
     shareImage: z.string().nullish(),
     faq: z.array(z.object({ question: z.string(), answer: z.string() })).nullish(),
+    related: z.array(reference('articles')).nullish(),
     draft: z.boolean().nullish(),
   }),
 });

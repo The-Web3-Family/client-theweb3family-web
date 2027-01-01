@@ -693,6 +693,18 @@ booking links in `CallButton.astro`, `about.astro` and `contact.astro`. They
 are plain HTML attributes and add no script. Any new booking or trial button
 gets the same attribute.
 
+**Finished bookings are counted in PostHog (Jan 1 2027, Christopher's direct
+request).** Taps showed interest only, so a small inline script in
+`Base.astro` listens for Calendly's own "event scheduled" message from the
+popup and sends PostHog one `call_booked` event with the button's `cta` and
+`placement`. It sends zero names, emails or meeting details, and accepts the
+message only from calendly.com. This script is a named exception to the
+zero-JavaScript rule in section 9. Bookings made from a Calendly link in an
+email or on social media happen away from the site, so they stay uncounted
+here. To see where a booker came from, look up the first page view of the same
+visitor that day. The Privacy page's PostHog paragraph says bookings are
+counted.
+
 **Homepage: seven sections, each used once, and the phone bottom bar (Dec 6
 to Dec 8 2026, Christopher's "W3F Site Update Build Brief", approved by him on
 Dec 6 and Dec 7).** This replaces the Nov 25 section order, the "portrait
@@ -1058,3 +1070,23 @@ four competitor pages. Built on a preview; it goes live only on his "merge."
   The Google link says the rating and leaves reviewers' names and words off,
   since written permission from them is still needed.
 - `thank-you-letter-to-donors.md` now holds three letters to copy.
+
+**Behind-the-scenes SEO fixes (Jan 1 2027, Christopher's direct request: "Do
+your thing").** From the full review in `research/seo-plan-2027-01.md`. The
+words on the pages stay as they were.
+- Each article picks its own "More from the Family Newsletter" links with an
+  optional `related` list of article file names in its front matter. An
+  article without one shows the newest three. Drafts are always skipped.
+- The cost guide's hidden `faq` data is gone: those questions never showed on
+  the page. Use `faq` only when the page shows the same questions.
+- The receipt and thank-you articles carry a shorter search title
+  (`titleTag`); their headings are unchanged.
+- The homepage data adds a `WebSite` block, says "a creative studio for
+  nonprofits" in place of "one-person", and lists Los Angeles, Inglewood and
+  the United States as areas served.
+- Article author data and the name in the author note link to `/about/`.
+- The sitemap leaves `lastmod` off fixed pages, since the build time was a
+  false date. `/articles/` uses its newest article's date.
+- The contact page fits phones down to 320px wide.
+- Still waiting on Christopher: the $200 website line in the cost guide
+  against the $495 plan, page titles, and the content changes in the plan.

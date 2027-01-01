@@ -6,10 +6,14 @@ import CallButton from '../../components/CallButton.astro';
 
 export async function getStaticPaths() {
   const articles = (await getCollection('articles')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
-  return articles.map((article) => ({
-    params: { slug: article.id },
-    props: { article, more: articles.filter((other) => other.id !== article.id && !other.data.draft).slice(0, 3) },
-  }));
+  return articles.map((article) => {
+    const others = articles.filter((other) => other.id !== article.id && !other.data.draft);
+    const related = (article.data.related ?? []).flatMap(({ id }) => others.filter((other) => other.id === id));
+    return {
+      params: { slug: article.id },
+      props: { article, more: (related.length > 0 ? related : others).slice(0, 3) },
+    };
+  });
 }
 
 const { article, more } = Astro.props;
@@ -52,7 +56,7 @@ const blogPosting = ld({
     name: 'Christopher Clarke',
     jobTitle: 'Founder, The Web3 Family, Creative Studio for Nonprofits',
     image: 'https://theweb3family.com/christopher.jpg',
-    url: 'https://theweb3family.com',
+    url: 'https://theweb3family.com/about/',
   },
   publisher: {
     '@type': 'Organization',
@@ -114,7 +118,7 @@ const faqPage = faq && faq.length > 0 && ld({
 
     <div class="author-note">
       <img class="portrait portrait-sm" src="/christopher.jpg" alt="Christopher Clarke">
-      <p>Hi, I&rsquo;m Christopher. I run The Web3 Family, a creative studio for nonprofits in Inglewood, California. Every Friday I share what I learn building for founders like you.</p>
+      <p>Hi, I&rsquo;m <a href="/about/">Christopher</a>. I run The Web3 Family, a creative studio for nonprofits in Inglewood, California. Every Friday I share what I learn building for founders like you.</p>
     </div>
 
     <p class="article-letter">Want a new lesson every Friday? <a href="#newsletter-heading">Join the Family Newsletter</a>, it&rsquo;s free.</p>

@@ -28,7 +28,7 @@ const organization = `{
   "@id": "https://theweb3family.com/#organization",
   "name": "The Web3 Family",
   "alternateName": "The Web3 Family, Creative Studio for Nonprofits",
-  "description": "A one-person creative studio in Inglewood, California that builds websites, donation pages, decks, brand books, and videos for small Los Angeles nonprofits, with a finished piece every Friday and a 2-week free trial.",
+  "description": "A creative studio for nonprofits in Inglewood, California that builds websites, donation pages, decks, brand books, and videos for small Los Angeles nonprofits, with a finished piece every Friday and a 2-week free trial.",
   "disambiguatingDescription": "The Web3 Family is a nonprofit-focused design and build studio. It is not a cryptocurrency, blockchain, or Web3 software company.",
   "url": "https://theweb3family.com",
   "email": "christopher@theweb3family.com",
@@ -37,7 +37,11 @@ const organization = `{
   "image": "https://theweb3family.com/christopher.jpg",
   "priceRange": "From $495",
   "founder": { "@id": "https://theweb3family.com/#christopher" },
-  "areaServed": "United States",
+  "areaServed": [
+    { "@type": "City", "name": "Los Angeles" },
+    { "@type": "City", "name": "Inglewood" },
+    { "@type": "Country", "name": "United States" }
+  ],
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Inglewood",
@@ -46,6 +50,15 @@ const organization = `{
   },
   "sameAs": ["https://www.youtube.com/@theweb3family", "https://www.instagram.com/theweb3familystudio", "https://www.facebook.com/profile.php?id=61595722419849"],
   "knowsAbout": ["nonprofit website design", "brand identity", "pitch decks", "donation platforms", "mobile apps", "fundraising strategy"]
+}`;
+const website = `{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://theweb3family.com/#website",
+  "url": "https://theweb3family.com/",
+  "name": "The Web3 Family",
+  "alternateName": "theweb3family.com",
+  "publisher": { "@id": "https://theweb3family.com/#organization" }
 }`;
 const person = `{
   "@context": "https://schema.org",
@@ -113,8 +126,22 @@ const person = `{
     capture_pageview: true,
   });
 </script>
+<script is:inline>
+(function(){
+  var last={};
+  document.addEventListener('click',function(e){
+    var link=e.target.closest&&e.target.closest('a[href*="calendly.com/aweb3dad"]');
+    if(link)last={cta:link.getAttribute('data-ph-capture-attribute-cta'),placement:link.getAttribute('data-ph-capture-attribute-placement')};
+  },true);
+  window.addEventListener('message',function(e){
+    if(e.origin!=='https://calendly.com'||!e.data||e.data.event!=='calendly.event_scheduled')return;
+    if(window.posthog)posthog.capture('call_booked',{cta:last.cta||'unknown',placement:last.placement||'page'});
+  });
+})();
+</script>
 {isHome && <script is:inline type="application/ld+json" set:html={organization} />}
 {isHome && <script is:inline type="application/ld+json" set:html={person} />}
+{isHome && <script is:inline type="application/ld+json" set:html={website} />}
 </head>
 <body>
 

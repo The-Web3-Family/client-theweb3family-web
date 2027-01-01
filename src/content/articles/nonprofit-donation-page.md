@@ -5,6 +5,10 @@ description: "What the 2026 research says about donation pages, phone giving, an
 keyword: nonprofit donation page
 image: /images/articles/nonprofit-donation-page.jpg
 imageAlt: 'A man at a community center holding his phone and giving a thumbs up.'
+related:
+  - donation-receipt-template
+  - thank-you-letter-to-donors
+  - nonprofit-website-cost
 ---
 *By Christopher Clarke, founder of The Web3 Family, 20 years building websites · Inglewood, Los Angeles · Updated December 2026*
 

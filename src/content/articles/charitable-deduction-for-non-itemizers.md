@@ -6,6 +6,10 @@ summary: "Starting with gifts made in 2026, people who take the standard deducti
 keyword: charitable deduction for non itemizers
 image: /images/articles/charitable-deduction-for-non-itemizers.jpg
 imageAlt: 'A woman at her kitchen table holding up her tax papers with a satisfied smile.'
+related:
+  - donation-receipt-template
+  - thank-you-letter-to-donors
+  - nonprofit-donation-page
 ---
 *By Christopher Clarke, founder of The Web3 Family · Inglewood, Los Angeles · December 2026*
 

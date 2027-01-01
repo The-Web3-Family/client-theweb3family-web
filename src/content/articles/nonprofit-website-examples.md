@@ -6,6 +6,10 @@ summary: "A good small nonprofit website tells the story fast, makes giving easy
 keyword: nonprofit website examples
 image: /images/articles/nonprofit-website-examples.jpg
 imageAlt: 'The Love Aid Foundation, Ask G-Pop and Rap Frogs homepages side by side.'
+related:
+  - nonprofit-website-cost
+  - nonprofit-website-builder
+  - nonprofit-video-production
 ---
 *By Christopher Clarke, founder of The Web3 Family · Inglewood, Los Angeles · December 2026*
 

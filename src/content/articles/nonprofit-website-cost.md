@@ -4,15 +4,12 @@ date: 2026-11-24T12:00:00Z
 description: "What the research says a nonprofit website costs in 2026, and what a 20-year web builder actually sees with small nonprofits in Los Angeles."
 keyword: nonprofit website cost
 updated: 2026-12-01T12:00:00Z
-faq:
-  - question: How much does a small nonprofit website cost in 2026?
-    answer: Project Cost Estimator puts a site of up to 5 pages at $3,750–$7,500 with a freelancer and $6,500–$13,000 with an agency. I charge my nonprofit clients as little as $200 for a website.
-  - question: Which donation platform keeps the most money?
-    answer: Zeffy passes the full $100 of a $100 gift to the nonprofit, funded by optional donor tips. Stripe's nonprofit rate keeps about $97.50.
-  - question: Can a nonprofit build its own website?
-    answer: Yes. Verified nonprofits get 70% off two years of Wix through TechSoup, and Squarespace gives 10% off the first payment.
 image: /images/articles/nonprofit-website-cost.jpg
 imageAlt: 'A man at his desk holding up a price quote with a pleased smile.'
+related:
+  - nonprofit-website-builder
+  - nonprofit-website-examples
+  - nonprofit-donation-page
 ---
 *By Christopher Clarke, founder of The Web3 Family, 20 years building websites · Inglewood, Los Angeles · Updated November 2026*
 

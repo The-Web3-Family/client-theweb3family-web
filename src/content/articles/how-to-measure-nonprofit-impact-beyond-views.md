@@ -5,6 +5,10 @@ description: Views and impressions show who scrolled past. Here’s how to count
 summary: This week I set up Love Aid Foundation's first phone line, 903-LOVEAID. Watching it come together taught me that connection, not views or impressions, is the real way to measure impact. Someone scrolling past your content hasn't made a deliberate choice the way someone who calls or reaches out has.
 image: /images/articles/how-to-measure-nonprofit-impact-beyond-views.jpg
 imageAlt: 'A woman smiling on a phone call while keeping count in a notebook.'
+related:
+  - nonprofit-social-media-management
+  - how-a-small-nonprofit-can-start-on-youtube
+  - thank-you-letter-to-donors
 ---
 *From the Family Newsletter, my weekly email for nonprofit founders.*
 

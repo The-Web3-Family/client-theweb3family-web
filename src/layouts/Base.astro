@@ -113,6 +113,19 @@ const person = `{
     capture_pageview: true,
   });
 </script>
+<script is:inline>
+(function(){
+  var last={};
+  document.addEventListener('click',function(e){
+    var link=e.target.closest&&e.target.closest('a[href*="calendly.com/aweb3dad"]');
+    if(link)last={cta:link.getAttribute('data-ph-capture-attribute-cta'),placement:link.getAttribute('data-ph-capture-attribute-placement')};
+  },true);
+  window.addEventListener('message',function(e){
+    if(e.origin!=='https://calendly.com'||!e.data||e.data.event!=='calendly.event_scheduled')return;
+    if(window.posthog)posthog.capture('call_booked',{cta:last.cta||'unknown',placement:last.placement||'page'});
+  });
+})();
+</script>
 {isHome && <script is:inline type="application/ld+json" set:html={organization} />}
 {isHome && <script is:inline type="application/ld+json" set:html={person} />}
 </head>

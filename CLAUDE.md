@@ -693,6 +693,18 @@ booking links in `CallButton.astro`, `about.astro` and `contact.astro`. They
 are plain HTML attributes and add no script. Any new booking or trial button
 gets the same attribute.
 
+**Finished bookings are counted in PostHog (Jan 1 2027, Christopher's direct
+request).** Taps showed interest only, so a small inline script in
+`Base.astro` listens for Calendly's own "event scheduled" message from the
+popup and sends PostHog one `call_booked` event with the button's `cta` and
+`placement`. It sends zero names, emails or meeting details, and accepts the
+message only from calendly.com. This script is a named exception to the
+zero-JavaScript rule in section 9. Bookings made from a Calendly link in an
+email or on social media happen away from the site, so they stay uncounted
+here. To see where a booker came from, look up the first page view of the same
+visitor that day. The Privacy page's PostHog paragraph says bookings are
+counted.
+
 **Homepage: seven sections, each used once, and the phone bottom bar (Dec 6
 to Dec 8 2026, Christopher's "W3F Site Update Build Brief", approved by him on
 Dec 6 and Dec 7).** This replaces the Nov 25 section order, the "portrait
